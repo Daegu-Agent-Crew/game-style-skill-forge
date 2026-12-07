@@ -1,0 +1,23 @@
+:root {
+  /* The Legend of Zelda: Breath of the Wild — measured palette tokens */
+  --style-sky: #84a8b1;
+  --style-haze: #a4aa94;
+  --style-foliage: #aac982;
+  --style-terrain: #86ad8d;
+  --style-shadow: #647970;
+  --style-highlight: #d9e4c9;
+  --style-accent: #83ad53;
+  --style-region-sky: #a1bbb4;
+  --style-region-mid: #93a88d;
+  --style-region-ground: #9dab80;
+
+  --style-cel-bands: 4;
+  --style-rim: 0.54;
+  --style-bloom-threshold: 0.71;
+  --style-bloom-strength: 0.33;
+  --style-haze-strength: 0.19;
+  --style-horizon: 0.37;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #84a8b1 0%, #a4aa94 37%);
+}

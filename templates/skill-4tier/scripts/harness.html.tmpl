@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>{{GAME}} — style harness</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #101214; display: grid; place-items: center; }
+  canvas#scene { width: min(100vw, 1280px); height: auto; display: block; box-shadow: 0 0 40px rgba(0,0,0,.5); }
+  .hint { position: fixed; left: 12px; bottom: 10px; font: 12px/1.4 system-ui, sans-serif; color: #9aa; opacity: .7; }
+</style>
+</head>
+<body>
+<canvas id="scene" width="1280" height="720"></canvas>
+<div class="hint">{{GAME}} · style harness · measure with scripts/measure.py</div>
+<script src="./harness.js"></script>
+</body>
+</html>

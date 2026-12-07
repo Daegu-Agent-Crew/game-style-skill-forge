@@ -1,0 +1,206 @@
+{
+  "skill": "zelda-botw",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "verified_at": "2026-12-07T15:14:00+00:00",
+  "passed": true,
+  "score": 81.7,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 9.38,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 11.62,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": true,
+      "value": 7.34,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 1.56,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": true,
+      "value": 0.046,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": true,
+      "value": 0.4962,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.858,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 9.38,
+    "accent_target": "#83ad53",
+    "accent_render": "#83ad53",
+    "accent_de": 0.0,
+    "palette_de_p90": 11.62,
+    "region_de": {
+      "sky": 4.49,
+      "mid": 7.34,
+      "ground": 6.24
+    },
+    "region_de_max": 7.34,
+    "luminance_mean": 71.58,
+    "luminance_target": 70.02,
+    "luminance_diff": 1.56,
+    "saturation_mean": 0.1878,
+    "saturation_target": 0.2338,
+    "saturation_diff": 0.046,
+    "hist_l1": 0.4962,
+    "contrast_ratio": 2.72,
+    "contrast_target": 3.17,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#a5c18c",
+        "share": 0.2262
+      },
+      {
+        "hex": "#8ca67e",
+        "share": 0.1519
+      },
+      {
+        "hex": "#a0bbbd",
+        "share": 0.1423
+      },
+      {
+        "hex": "#778e76",
+        "share": 0.1396
+      },
+      {
+        "hex": "#c3d4cd",
+        "share": 0.1256
+      },
+      {
+        "hex": "#9cb393",
+        "share": 0.1239
+      },
+      {
+        "hex": "#bac5b0",
+        "share": 0.0904
+      }
+    ],
+    "render_regions": {
+      "sky": "#a8c0c0",
+      "mid": "#94b089",
+      "ground": "#8ba47f"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#84a8b1",
+        "nearest_render": "#a0bbbd",
+        "de": 8.79,
+        "share": 0.1119
+      },
+      {
+        "role": "foliage",
+        "target": "#aac982",
+        "nearest_render": "#a5c18c",
+        "de": 9.42,
+        "share": 0.2152
+      },
+      {
+        "role": "terrain",
+        "target": "#86ad8d",
+        "nearest_render": "#8ca67e",
+        "de": 6.65,
+        "share": 0.2068
+      },
+      {
+        "role": "highlight",
+        "target": "#d9e4c9",
+        "nearest_render": "#bac5b0",
+        "de": 11.34,
+        "share": 0.1159
+      },
+      {
+        "role": "shadow",
+        "target": "#647970",
+        "nearest_render": "#778e76",
+        "de": 11.9,
+        "share": 0.1791
+      },
+      {
+        "role": "haze",
+        "target": "#a4aa94",
+        "nearest_render": "#9cb393",
+        "de": 8.66,
+        "share": 0.0734
+      }
+    ]
+  },
+  "render": {
+    "path": "/workspace/work/game-style-skill-forge/gallery/zelda-botw/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "4d23c496a9e88bc7ad67458db50e5f83f2b06b746ab207f7449cd78d10a18347",
+    "elapsed_ms": 1933
+  },
+  "harness": {
+    "game": "The Legend of Zelda: Breath of the Wild",
+    "slug": "zelda-botw",
+    "width": 1280,
+    "height": 720,
+    "bands": 4,
+    "horizon": 0.3674,
+    "palette": {
+      "sky": "#84a8b1",
+      "haze": "#a4aa94",
+      "foliage": "#aac982",
+      "terrain": "#86ad8d",
+      "shadow": "#647970",
+      "highlight": "#d9e4c9",
+      "accent": "#83ad53"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

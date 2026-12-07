@@ -1,0 +1,1 @@
+"""Visual decomposer package."""
