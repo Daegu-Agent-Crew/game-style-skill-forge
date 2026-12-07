@@ -112,7 +112,7 @@ python3 forge.py run --game "Test" --slug test --input-dir ./my-screenshots
 | `contrast_ratio` | 0.55~1.85× | p95/p5 명암비 비율 |
 | `console_errors` | 0 | 렌더 중 콘솔/페이지 에러 |
 
-PASS는 위 전부를 만족할 때만 기록됩니다. 실패하면 `verification.json`에 `"passed": false`와 실패 항목이 남습니다.
+PASS일 때만 `verification.json`이 기록됩니다. 실패하면 `verification.json.failed`에 실패 항목이 남고 gallery에는 확정되지 않습니다.
 
 ## 첫 MVP — 젤다: 야생의 숨결
 

@@ -83,8 +83,11 @@ def verify(
         "measure_version": measure_mod.VERSION,
     }
     if out_json:
-        Path(out_json).parent.mkdir(parents=True, exist_ok=True)
-        Path(out_json).write_text(json.dumps(result, indent=2, ensure_ascii=False, default=float), encoding="utf-8")
+        # A PASS is the only thing that becomes the skill's verification record;
+        # a failure is kept beside it for debugging, clearly marked.
+        target = Path(out_json) if result["passed"] else Path(str(out_json) + ".failed")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(result, indent=2, ensure_ascii=False, default=float), encoding="utf-8")
     return result
 
 
@@ -107,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
     for c in result["checks"]:
         print(f"  {'ok  ' if c['ok'] else 'FAIL'} {c['name']:<16} value={c['value']} limit={c['limit']}")
     print(f"  render: {result['render']['path']}")
-    print(f"  report: {out}")
+    print(f"  report: {out}" if result["passed"] else f"  report: {out}.failed (not published)")
     return 0 if result["passed"] else 1
 
 

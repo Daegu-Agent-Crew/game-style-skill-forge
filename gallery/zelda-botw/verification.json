@@ -1,7 +1,7 @@
 {
   "skill": "zelda-botw",
   "game": "The Legend of Zelda: Breath of the Wild",
-  "verified_at": "2026-12-07T15:14:00+00:00",
+  "verified_at": "2026-12-07T15:15:39+00:00",
   "passed": true,
   "score": 81.7,
   "checks": [
@@ -182,7 +182,7 @@
     "width": 1280,
     "height": 720,
     "sha256": "4d23c496a9e88bc7ad67458db50e5f83f2b06b746ab207f7449cd78d10a18347",
-    "elapsed_ms": 1933
+    "elapsed_ms": 1872
   },
   "harness": {
     "game": "The Legend of Zelda: Breath of the Wild",
