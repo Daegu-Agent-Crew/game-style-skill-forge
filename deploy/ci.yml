@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: 의존성 설치 (브라우저 바이너리는 받지 않음)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 문법 검사
+        run: python -m compileall -q collector extractor synthesizer verifier pipeline forge.py
+      - name: 단위 테스트 (Chromium 없으면 E2E는 자동 skip)
+        run: python -m pytest -q
+      - name: 갤러리 스킬 패키지 검증
+        run: python scripts/check_gallery.py
