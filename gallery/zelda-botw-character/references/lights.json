@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "game": "The Legend of Zelda: Breath of the Wild",
+    "character": "Link",
+    "slug": "zelda-botw-character",
+    "generated_at": "2026-12-08T00:02:55+00:00"
+  },
+  "key": {
+    "azimuth_deg": 315,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#f7d2b1",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#7e664c",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#fdfefc",
+    "strength": 0.9,
+    "width": 0.42,
+    "side": "left"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 2,
+    "softness": 0.055,
+    "shadow_hex": "#7e664c"
+  },
+  "outline": {
+    "color": "#4a4843",
+    "thickness_ratio": 0.0126,
+    "enabled": true
+  },
+  "background": {
+    "top": "#fefefe",
+    "bottom": "#e5e5e5"
+  },
+  "palette": {
+    "skin_lit": "#f7d2b1",
+    "skin_shadow": "#7e664c",
+    "hair": "#e3b578",
+    "outfit_primary": "#009ed1",
+    "outfit_secondary": "#745b40",
+    "trim_accent": "#ce901a",
+    "eye_accent": "#4b3d2d"
+  },
+  "proportions": {
+    "head_to_body": 6.51,
+    "head_height_ratio": 0.1536,
+    "head_width_ratio": 1.285,
+    "shoulder_head_ratio": 1.906,
+    "segment_ratios": {
+      "head": 0.1536,
+      "torso": 0.2864,
+      "legs": 0.56
+    },
+    "silhouette_margin": {
+      "top": 0.0625,
+      "bottom": 0.0667,
+      "left": 0.1195,
+      "right": 0.1278
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.01,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 5.67,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 800
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.2,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 816
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.51,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 840
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.56,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 764
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 4.03,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 940
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 824
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 928
+      }
+    ],
+    "geometry_frames": [
+      "frame-08.png",
+      "frame-03.png",
+      "frame-02.png",
+      "frame-04.png",
+      "frame-05.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#f7d2b1",
+      "skin_shadow": "#7e664c",
+      "hair": "#e3b578",
+      "outfit_primary": "#009ed1",
+      "outfit_secondary": "#745b40",
+      "trim_accent": "#ce901a",
+      "eye_accent": "#4b3d2d"
+    },
+    "head_to_body": 6.51,
+    "head_height_ratio": 0.1536,
+    "head_width_ratio": 1.285,
+    "shoulder_head_ratio": 1.906,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0126,
+      "tone_hex": "#4a4843"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#fdfefc",
+      "side": "left"
+    }
+  }
+}

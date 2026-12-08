@@ -1,0 +1,250 @@
+{
+  "skill": "zelda-botw-character",
+  "mode": "character",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "character": "Link",
+  "verified_at": "2026-12-08T00:02:58+00:00",
+  "passed": true,
+  "score": 87.8,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 4.87,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 3.86,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 8.07,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.42,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.33,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 4.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 4.87,
+    "palette": {
+      "skin_lit": {
+        "target": "#f7d2b1",
+        "render": "#ebc8a6",
+        "de": 3.86
+      },
+      "skin_shadow": {
+        "target": "#7e664c",
+        "render": "#755e46",
+        "de": 3.56
+      },
+      "hair": {
+        "target": "#e3b578",
+        "render": "#cda470",
+        "de": 8.07
+      },
+      "outfit_primary": {
+        "target": "#009ed1",
+        "render": "#179ccd",
+        "de": 1.46
+      },
+      "outfit_secondary": {
+        "target": "#745b40",
+        "render": "#755e46",
+        "de": 2.41
+      },
+      "trim_accent": {
+        "target": "#ce901a",
+        "render": "#c38929",
+        "de": 8.17
+      },
+      "eye_accent": {
+        "target": "#4b3d2d",
+        "render": "#54493f",
+        "de": 6.58
+      }
+    },
+    "skin_de": 3.86,
+    "hair_de": 8.07,
+    "head_to_body_render": 6.93,
+    "head_to_body_target": 6.51,
+    "head_to_body_err": 0.42,
+    "shoulder_render": 1.58,
+    "shoulder_target": 1.91,
+    "shoulder_err": 0.33,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      60.4
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 4.0,
+      "coverage": 0.537,
+      "tone": "#49413d"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 7.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.29350000619888306
+      },
+      {
+        "hex": "#755e46",
+        "share": 0.20090000331401825
+      },
+      {
+        "hex": "#179ccd",
+        "share": 0.15150000154972076
+      },
+      {
+        "hex": "#3d87a2",
+        "share": 0.11509999632835388
+      },
+      {
+        "hex": "#e5e5e5",
+        "share": 0.05079999938607216
+      },
+      {
+        "hex": "#ebc8a6",
+        "share": 0.04919999837875366
+      },
+      {
+        "hex": "#cda470",
+        "share": 0.03700000047683716
+      },
+      {
+        "hex": "#b59b7f",
+        "share": 0.02969999983906746
+      },
+      {
+        "hex": "#54493f",
+        "share": 0.027799999341368675
+      },
+      {
+        "hex": "#8d9695",
+        "share": 0.02070000022649765
+      },
+      {
+        "hex": "#2b505d",
+        "share": 0.013799999840557575
+      },
+      {
+        "hex": "#c38929",
+        "share": 0.009999999776482582
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.51,
+    "outline": {
+      "present": true,
+      "thickness_px": 7.0,
+      "thickness_ratio": 0.0126,
+      "tone_hex": "#4a4843",
+      "tint": "tinted",
+      "frames_with_outline": 5,
+      "hull_scale": 1.0176
+    },
+    "palette": {
+      "skin_lit": "#f7d2b1",
+      "skin_shadow": "#7e664c",
+      "hair": "#e3b578",
+      "outfit_primary": "#009ed1",
+      "outfit_secondary": "#745b40",
+      "trim_accent": "#ce901a",
+      "eye_accent": "#4b3d2d"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/workspace/work/game-style-skill-forge/gallery/zelda-botw-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "81c5e2e8b8777895f1992c2d37297dc3b222e8e94c1e96b7cb138673a89bc158",
+    "elapsed_ms": 1326
+  },
+  "harness": {
+    "game": "The Legend of Zelda: Breath of the Wild",
+    "character": "Link",
+    "slug": "zelda-botw-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.51,
+    "shoulder_head_ratio": 1.906,
+    "cel_bands": 4,
+    "outline": 0.019530000000000002,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#f7d2b1",
+      "skin_shadow": "#7e664c",
+      "hair": "#e3b578",
+      "outfit_primary": "#009ed1",
+      "outfit_secondary": "#745b40",
+      "trim_accent": "#ce901a",
+      "eye_accent": "#4b3d2d"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

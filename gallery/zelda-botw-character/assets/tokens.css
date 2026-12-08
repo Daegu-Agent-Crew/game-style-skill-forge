@@ -1,0 +1,20 @@
+:root {
+  /* The Legend of Zelda: Breath of the Wild — Link character tokens (measured) */
+  --char-skin-lit: #f7d2b1;
+  --char-skin-shadow: #7e664c;
+  --char-hair: #e3b578;
+  --char-outfit-primary: #009ed1;
+  --char-outfit-secondary: #745b40;
+  --char-trim-accent: #ce901a;
+  --char-eye-accent: #4b3d2d;
+
+  --char-outline: #4a4843;
+  --char-outline-width: 7.0px;
+  --char-rim: #fdfefc;
+  --char-bg-top: #fefefe;
+  --char-bg-bottom: #e5e5e5;
+
+  --char-head-to-body: 6.51;
+  --char-shoulder-ratio: 1.91;
+  --char-cel-bands: 4;
+}

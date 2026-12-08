@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "game": "The Legend of Zelda: Breath of the Wild",
+    "character": "Link",
+    "slug": "zelda-botw-character",
+    "generated_at": "2026-12-08T00:02:55+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 8,
+    "frames_used": 8,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-08.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/7/73/BotW_Link_Model.png/revision/latest?cb=20210809002747",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link_Model.png",
+        "caption": "File:BotW Link Model.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 960,
+        "head_to_body": 7.01,
+        "ratio_valid": true,
+        "coverage": 0.2914,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-03.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/8/83/BotW_Link_Concept_Artwork.jpg/revision/latest?cb=20161216213127",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link_Concept_Artwork.jpg",
+        "caption": "File:BotW Link Concept Artwork.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 800,
+        "head_to_body": 5.67,
+        "ratio_valid": true,
+        "coverage": 0.2398,
+        "background_hex": "#fdfdfd"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/e/e1/BotW_Link_Concept_Artwork_2.jpg/revision/latest?cb=20161216213143",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link_Concept_Artwork_2.jpg",
+        "caption": "File:BotW Link Concept Artwork 2.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 816,
+        "head_to_body": 5.2,
+        "ratio_valid": true,
+        "coverage": 0.2299,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/2/21/BotW_Link_Wearing_Well-Worn_Outfit.png/revision/latest?cb=20250816182813",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link_Wearing_Well-Worn_Outfit.png",
+        "caption": "File:BotW Link Wearing Well-Worn Outfit.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 840,
+        "head_to_body": 6.51,
+        "ratio_valid": true,
+        "coverage": 0.2433,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/e/ec/HWDE_Link_BotW_Costume_3.png/revision/latest?cb=20180618035750",
+        "page_url": "https://zelda.fandom.com/wiki/File%3AHWDE_Link_BotW_Costume_3.png",
+        "caption": "File:HWDE Link BotW Costume 3.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 764,
+        "head_to_body": 7.56,
+        "ratio_valid": true,
+        "coverage": 0.2997,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/9/9c/Nintendo_TOKYO_BotW_Link_Render.png/revision/latest?cb=20250128232608",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ANintendo_TOKYO_BotW_Link_Render.png",
+        "caption": "File:Nintendo TOKYO BotW Link Render.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 940,
+        "head_to_body": 4.03,
+        "ratio_valid": true,
+        "coverage": 0.3696,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-06.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/5/55/BotW_Link%27s_Father_Concept_Art.jpg/revision/latest?cb=20220921145548",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link%27s_Father_Concept_Art.jpg",
+        "caption": "File:BotW Link's Father Concept Art.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 824,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.4342,
+        "background_hex": "#f7e7af"
+      },
+      {
+        "frame": "frame-07.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/a/a3/BotW_Link_Riding_Deer_Model.png/revision/latest?cb=20170226124404",
+        "page_url": "https://zelda.fandom.com/wiki/File%3ABotW_Link_Riding_Deer_Model.png",
+        "caption": "File:BotW Link Riding Deer Model.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 928,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3042,
+        "background_hex": "#29422e"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 6.51,
+    "head_height_ratio": 0.1536,
+    "head_width_ratio": 1.285,
+    "shoulder_head_ratio": 1.906,
+    "segment_ratios": {
+      "head": 0.1536,
+      "torso": 0.2864,
+      "legs": 0.56
+    },
+    "silhouette_margin": {
+      "top": 0.0625,
+      "bottom": 0.0667,
+      "left": 0.1195,
+      "right": 0.1278
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.01,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 5.67,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 800
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.2,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 816
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.51,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 840
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.56,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 764
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 4.03,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 940
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 824
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 928
+      }
+    ],
+    "geometry_frames": [
+      "frame-08.png",
+      "frame-03.png",
+      "frame-02.png",
+      "frame-04.png",
+      "frame-05.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 7.0,
+    "thickness_ratio": 0.0126,
+    "tone_hex": "#4a4843",
+    "tint": "tinted",
+    "frames_with_outline": 5,
+    "hull_scale": 1.0176
+  },
+  "palette": {
+    "skin_lit": "#f7d2b1",
+    "skin_shadow": "#7e664c",
+    "hair": "#e3b578",
+    "outfit_primary": "#009ed1",
+    "outfit_secondary": "#745b40",
+    "trim_accent": "#ce901a",
+    "eye_accent": "#4b3d2d"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#f7d2b1",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#f7d2b1",
+        "#b88e16",
+        "#f8c17c"
+      ],
+      "source": "face band (median)",
+      "n_px": 4968
+    },
+    "skin_shadow": {
+      "hex": "#7e664c",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#7e664c",
+        "#584612",
+        "#bd8e0a"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 4968
+    },
+    "hair": {
+      "hex": "#e3b578",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#e3b578",
+        "#c0920c",
+        "#514828"
+      ],
+      "source": "crown band (median)",
+      "n_px": 3216
+    },
+    "outfit_primary": {
+      "hex": "#009ed1",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#009ed1",
+        "#ded292",
+        "#03b5fc"
+      ],
+      "source": "torso band (median)",
+      "n_px": 102128
+    },
+    "outfit_secondary": {
+      "hex": "#745b40",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#745b40",
+        "#3d372d",
+        "#d0cdc3"
+      ],
+      "source": "torso band (median)",
+      "n_px": 102128
+    },
+    "trim_accent": {
+      "hex": "#ce901a",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#ce901a",
+        "#a98220",
+        "#fe9204"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 1022
+    },
+    "eye_accent": {
+      "hex": "#4b3d2d",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      37.5,
+      48.2,
+      55.4,
+      58.9,
+      62.5,
+      66.1,
+      66.1,
+      69.6
+    ],
+    "shadow_lift": 0.519,
+    "shadow_hex": "#7e664c"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#fdfefc",
+    "side": "left",
+    "frames_with_rim": 5
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#f7d2b1",
+      "skin_shadow": "#7e664c",
+      "hair": "#e3b578",
+      "outfit_primary": "#009ed1",
+      "outfit_secondary": "#745b40",
+      "trim_accent": "#ce901a",
+      "eye_accent": "#4b3d2d"
+    },
+    "head_to_body": 6.51,
+    "head_height_ratio": 0.1536,
+    "head_width_ratio": 1.285,
+    "shoulder_head_ratio": 1.906,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0126,
+      "tone_hex": "#4a4843"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#fdfefc",
+      "side": "left"
+    }
+  }
+}

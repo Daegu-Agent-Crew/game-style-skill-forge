@@ -1,0 +1,41 @@
+{
+  "slug": "zelda-botw-character",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "character": "Link",
+  "mode": "character",
+  "generated_at": "2026-12-08T00:02:56+00:00",
+  "files": [
+    "SKILL.md",
+    "assets/palette-sheet.png",
+    "assets/shader-tokens.glsl",
+    "assets/tokens.css",
+    "assets/tokens.json",
+    "references/SOURCES.md",
+    "references/character.json",
+    "references/character.md",
+    "references/lights.json",
+    "scripts/character-harness.html",
+    "scripts/character-harness.js",
+    "scripts/character_measure.py"
+  ],
+  "tiers": {
+    "skill": "SKILL.md",
+    "references": [
+      "references/SOURCES.md",
+      "references/character.json",
+      "references/character.md",
+      "references/lights.json"
+    ],
+    "assets": [
+      "assets/palette-sheet.png",
+      "assets/shader-tokens.glsl",
+      "assets/tokens.css",
+      "assets/tokens.json"
+    ],
+    "scripts": [
+      "scripts/character-harness.html",
+      "scripts/character-harness.js",
+      "scripts/character_measure.py"
+    ]
+  }
+}
