@@ -1,0 +1,72 @@
+# {{GAME}} — 아이템 · 프롭 · 아이콘 생성 프롬프트
+
+`{{SLUG}}` 패키지의 측정 팔레트·외곽선·셀 밴드를 그대로 주입한 프롭/아이콘 프롬프트입니다.
+기계용 원본은 `prompts/prompts.json`의 `categories.items`.
+
+## 0. 공통 스타일 잠금
+
+```text
+{{STYLE_LOCK}}
+```
+
+재질은 이 네 색으로만 나눕니다: 나무·가죽 `{{MAT_WOOD}}`, 금속 `{{MAT_METAL}}`, 천 `{{MAT_CLOTH}}` / `{{MAT_CLOTH2}}`, 강조·발광 `{{ACCENT}}`.
+그림자는 `{{MAT_DARK}}`, 하이라이트는 `{{MAT_LIGHT}}`로 클램프. 외곽선: {{OUTLINE_HEX}}.
+
+## 1. 3D 프롭 (Meshy / Tripo)
+
+### 무기
+
+```text
+{{P_ITEMS_PROP_WEAPON_3D}}
+```
+
+### 포션 · 소모품
+
+```text
+{{P_ITEMS_PROP_POTION_3D}}
+```
+
+### 보물상자 · 컨테이너
+
+```text
+{{P_ITEMS_PROP_CHEST_3D}}
+```
+
+### 수집품
+
+```text
+{{P_ITEMS_PROP_COLLECTIBLE_3D}}
+```
+
+**Negative (3D 공통)**
+
+```text
+{{NEGATIVE_3D}}
+```
+
+파라미터는 프롭마다 `target_polygons`만 다릅니다(무기 3k · 상자 2.5k · 포션 1.5k · 수집품 0.8k). 텍스처는 512~1024 hand-painted cel, 포맷 glb.
+
+## 2. 인벤토리 · 상점 2D 아이콘 시트
+
+```text
+{{P_ITEMS_ICON_SHEET_2D}}
+```
+
+**Negative**
+
+```text
+{{NEGATIVE}}
+```
+
+권장 파라미터: `{{PARAMS_ICON_SHEET}}`
+
+시트를 잘라 쓸 때: 셀 192×192, 아이콘은 셀 안쪽 80%에 들어오게 그리고, 배경은 `{{MAT_DARK}}` 단색 또는 투명으로 다시 뽑습니다.
+같은 시트에서 뽑은 아이콘은 광학 크기가 같아야 상점 목록에서 흔들리지 않습니다.
+
+## 3. 검수
+
+- [ ] 팔레트가 표의 7색(+투명) 안에 있는가
+- [ ] 외곽선이 `{{OUTLINE_HEX}}` 계열 단색이고 내부 색경계에는 없는가
+- [ ] 금속 하이라이트가 `{{MAT_LIGHT}}`를 넘지 않는가 (순백 금지)
+- [ ] 그림자가 `{{MAT_DARK}}` 쪽으로 틴트되었는가 (검정 금지)
+- [ ] 64px로 줄여도 실루엣이 읽히는가

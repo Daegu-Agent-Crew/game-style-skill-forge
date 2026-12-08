@@ -55,8 +55,20 @@ def test_forge_run_end_to_end(synthetic_dir, tmp_path):
     assert proc.returncode == 0, proc.stdout + proc.stderr
 
     skill = work / "gallery" / "test-game"
-    for rel in ("SKILL.md", "references/lights.json", "scripts/harness.js", "verification.json"):
+    for rel in (
+        "SKILL.md",
+        "references/lights.json",
+        "scripts/harness.js",
+        "verification.json",
+        "prompts/prompts.json",
+        "prompts/character.md",
+        "prompts/environment.md",
+    ):
         assert (skill / rel).exists(), rel
+
+    prompts = json.loads((skill / "prompts" / "prompts.json").read_text())
+    assert prompts["mode"] == "env"
+    assert prompts["style_lock"]["text"]
 
     verification = json.loads((skill / "verification.json").read_text())
     assert verification["passed"] is True

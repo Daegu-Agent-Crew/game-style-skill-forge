@@ -277,6 +277,11 @@ def test_forge_character_end_to_end(character_dir, tmp_path):
         "scripts/character-harness.html",
         "scripts/character-harness.js",
         "verification.json",
+        "prompts/prompts.json",
+        "prompts/character.md",
+        "prompts/items.md",
+        "prompts/ui_elements.md",
+        "prompts/environment.md",
     ):
         assert (skill / rel).exists(), rel
 
@@ -287,6 +292,11 @@ def test_forge_character_end_to_end(character_dir, tmp_path):
     assert verification["harness"]["views"] and len(verification["harness"]["views"]) == 4
     assert all(c["ok"] for c in verification["checks"])
     assert verification["console_errors"] == []
+
+    prompts = json.loads((skill / "prompts" / "prompts.json").read_text())
+    assert prompts["mode"] == "character"
+    assert prompts["character"] == "Test Hero"
+    assert set(prompts["categories"]) == {"character", "items", "ui_elements", "environment"}
 
     render = Image.open(skill / "verification" / "render.png")
     assert render.size == (1280, 720)

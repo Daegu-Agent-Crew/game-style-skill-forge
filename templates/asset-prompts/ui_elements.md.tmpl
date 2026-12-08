@@ -1,0 +1,78 @@
+# {{GAME}} — UI 요소 · HUD · VFX 생성 프롬프트
+
+`{{SLUG}}` 패키지의 HUD 점유율·안전 여백·강조색을 그대로 반영한 UI 프롬프트입니다.
+기계용 원본은 `prompts/prompts.json`의 `categories.ui_elements`.
+
+## 0. HUD 예산 (측정값)
+
+| 항목 | 값 |
+| --- | --- |
+| HUD 점유율 | {{HUD}} (1080p에서 약 {{HUD_PX}} px²) |
+| 안전 여백 | {{MARGIN}} (1080p에서 약 {{MARGIN_PX}} px) |
+| 강조색 | `{{ACCENT}}` — 한 화면에 한 곳만 |
+| 아이콘 높이 | 프레임 높이의 2.2% ≈ {{ICON_PX}} px |
+| 아이콘 간격 | 0.4% ≈ {{GAP_PX}} px |
+| 원형 게이지 반지름 | 프레임 폭의 3.5% ≈ {{GAUGE_PX}} px |
+| 강조색 외 채움 | `{{MAT_DARK}}`(어두운 트랙) · `{{MAT_LIGHT}}`(1px 내부 하이라이트) |
+
+```text
+{{STYLE_LOCK}}
+```
+
+## 1. 체력 · 스태미나 바
+
+```text
+{{P_UI_ELEMENTS_HEALTH_BAR}}
+```
+
+## 2. 원형 게이지
+
+```text
+{{P_UI_ELEMENTS_STAMINA_GAUGE}}
+```
+
+## 3. 패널 프레임 (9-slice)
+
+```text
+{{P_UI_ELEMENTS_PANEL_FRAME}}
+```
+
+## 4. 버튼 (기본 / 눌림)
+
+```text
+{{P_UI_ELEMENTS_BUTTON}}
+```
+
+## 5. 미니맵 테두리
+
+```text
+{{P_UI_ELEMENTS_MINIMAP_FRAME}}
+```
+
+## 6. 카드 슬롯 (인벤토리 · 파티)
+
+```text
+{{P_UI_ELEMENTS_CARD_SLOT}}
+```
+
+## 7. 파티클 · 히트 이펙트
+
+```text
+{{P_UI_ELEMENTS_HIT_VFX}}
+```
+
+**Negative (2D 공통)**
+
+```text
+{{NEGATIVE}}
+```
+
+권장 파라미터: `{{PARAMS_VFX}}`
+
+## 8. 붙일 때 지키는 규칙
+
+- HUD 전체 면적이 {{HUD}}를 넘으면 이 스타일이 아닙니다. 프레임을 줄이지 말고 요소를 빼세요.
+- 안전 여백 {{MARGIN}} 안쪽에는 아무것도 앵커하지 않습니다.
+- 강조색 `{{ACCENT}}`은 체력·스태미나·목표 마커 중 **한 번에 하나**만.
+- 아이콘 안에 그라디언트 금지. 텍스트는 12~16px 상당, `{{MAT_LIGHT}}` 85% 불투명도, 그림자 1px 이하.
+- 상태가 바뀔 때만 나타납니다. 등장은 150~250ms 페이드, 바운스 금지.

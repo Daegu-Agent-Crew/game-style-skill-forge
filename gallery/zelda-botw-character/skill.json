@@ -10,6 +10,11 @@
     "assets/shader-tokens.glsl",
     "assets/tokens.css",
     "assets/tokens.json",
+    "prompts/character.md",
+    "prompts/environment.md",
+    "prompts/items.md",
+    "prompts/prompts.json",
+    "prompts/ui_elements.md",
     "references/SOURCES.md",
     "references/character.json",
     "references/character.md",
@@ -36,6 +41,13 @@
       "scripts/character-harness.html",
       "scripts/character-harness.js",
       "scripts/character_measure.py"
+    ],
+    "prompts": [
+      "prompts/character.md",
+      "prompts/environment.md",
+      "prompts/items.md",
+      "prompts/prompts.json",
+      "prompts/ui_elements.md"
     ]
   }
 }

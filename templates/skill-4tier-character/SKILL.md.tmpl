@@ -70,6 +70,12 @@ python scripts/character_measure.py --render shot.png --target references/charac
 - 등신을 임의로 늘리거나 줄이지 않습니다. {{H2B}}가 이 캐릭터의 정체성입니다.
 - 검증 없이 "비슷하다"고 말하지 않습니다. `character_measure.py`가 PASS여야 완료입니다.
 
+<!-- asset-prompts:start -->
+## 에셋 생성 프롬프트 (`prompts/`)
+`python3 forge.py prompts --slug {{SLUG}}` 로 이 패키지의 생성 프롬프트 — `prompts/character.md`·`items.md`·`ui_elements.md`·`environment.md`·`prompts.json` — 을 만든다.
+측정된 팔레트 hex·셀 밴드·외곽선·비율이 이미지/3D 생성 모델 프롬프트로 주입된다.
+<!-- asset-prompts:end -->
+
 ---
 
 생성: game-style-skill-forge (character mode) · {{GENERATED_AT}} · 레퍼런스 출처는 `references/SOURCES.md`

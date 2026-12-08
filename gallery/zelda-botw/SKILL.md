@@ -91,5 +91,46 @@ python scripts/measure.py --render shot.png --target references/lights.json
 - 검증 없이 "비슷하다"고 말하지 않는다. `measure.py`가 PASS여야 완료다.
 - 팔레트를 임의로 늘리지 않는다. 5~8개 토큰이 이 스타일의 전부다.
 
+<!-- asset-prompts:start -->
+## 에셋 생성 프롬프트 (`prompts/`)
+
+측정값을 이미지·3D 생성 모델 프롬프트로 바로 쓸 수 있게 뽑아 둔 폴더입니다.
+`scripts/`가 장면을 **재현**하는 하네스라면, `prompts/`는 새 에셋을 **생성**하는 쪽입니다.
+
+| 파일 | 내용 |
+| --- | --- |
+| `prompts/character.md` | 2D 스프라이트 · 정면·측면·후면 캐릭터 시트 · Meshy/Tripo 3D (A-pose) |
+| `prompts/items.md` | 무기·포션·상자·수집품 3D 프롭 + 인벤토리/상점 2D 아이콘 시트 |
+| `prompts/ui_elements.md` | 체력·스태미나 바, 프레임, 버튼, 미니맵 테두리, 카드 슬롯, 히트 VFX |
+| `prompts/environment.md` | 스카이박스, 지형 타일, 풀·나무 프롭 |
+| `prompts/prompts.json` | 위 전부의 기계용 원본 — 에이전트·스크립트가 파싱해 바로 호출 |
+
+```bash
+# 이미 만든 패키지에서 프롬프트만 다시 뽑기
+python3 forge.py prompts --slug zelda-botw
+```
+
+`prompts.json` 구조:
+
+```json
+{
+  "style_lock": {"text": "...", "keywords": ["..."], "palette_hex": {"...": "#..."}},
+  "negative_prompt": "...",
+  "palette_hex": {"...": "#..."},
+  "constraints": {"cel_bands": 4, "outline": {}, "hud": {}, "atmosphere": {}},
+  "categories": {
+    "character": [{"id": "character.sprite_2d", "kind": "image", "prompt": "...", "negative_prompt": "...", "params": {}}],
+    "items": [],
+    "ui_elements": [],
+    "environment": []
+  }
+}
+```
+
+- 모든 프롬프트에 `style_lock.text`를 뒤에 붙이면 팔레트·셀 밴드·외곽선이 고정됩니다.
+- 3D 항목은 `kind: "mesh"`이고 `params`에 자세(A-pose)·폴리곤 목표·텍스처·포맷이 들어 있습니다.
+- 측정하지 않은 값(캐릭터 패키지의 HUD·환경 비율 등)은 `provenance`에 `suggested`로 표시됩니다. 측정값으로 취급하지 마세요.
+- 팔레트 hex `#83ad53`는 HUD 강조색입니다. 에셋 전체를 이 색으로 칠하지 않습니다.
+<!-- asset-prompts:end -->
 ---
 생성: game-style-skill-forge · 2026-12-07T15:13:03+00:00 · 프레임 출처는 `references/SOURCES.md`

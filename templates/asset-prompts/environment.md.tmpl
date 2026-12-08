@@ -1,0 +1,85 @@
+# {{GAME}} — 배경 · 타일 · 스카이박스 생성 프롬프트
+
+`{{SLUG}}` 패키지의 수평선 비율·안개·셀 밴드·팔레트를 그대로 주입한 환경 프롬프트입니다.
+기계용 원본은 `prompts/prompts.json`의 `categories.environment`.
+
+{{ENV_NOTE}}
+
+## 0. 원경을 세우는 규칙
+
+| 항목 | 값 | 의미 |
+| --- | --- | --- |
+| 수평선 | {{HORIZON_PCT}} | 화면 높이 기준, 스카이박스에서도 같은 위치 |
+| 안개색 · 강도 | `{{HAZE}}` · {{HAZE_STRENGTH}} | 원경은 채도·대비부터 빠지고 밝기가 마지막에 빠짐 |
+| 레이어 디테일 | far {{LAYER_FAR}} / mid {{LAYER_MID}} / near {{LAYER_NEAR}} | 디테일은 근경에만 |
+| 셀 밴드 | {{BANDS}}단 | 지형도 같은 램프 |
+| 카메라 FOV | {{FOV}}° | 65~75 밖이면 원경이 뭉개지거나 복도가 됨 |
+| 캐릭터 화면 비중 | {{SUBJECT_PCT}} | 하단 3분면 배치 |
+
+```text
+{{STYLE_LOCK}}
+```
+
+## 1. 스카이박스 (360° equirectangular)
+
+```text
+{{P_ENVIRONMENT_SKYBOX}}
+```
+
+**Negative**
+
+```text
+{{NEGATIVE}}
+```
+
+권장 파라미터: `{{PARAMS_SKYBOX}}`
+
+## 2. 지형 텍스처 타일 (seamless)
+
+```text
+{{P_ENVIRONMENT_TERRAIN_TILE}}
+```
+
+**Negative**
+
+```text
+{{NEGATIVE_TILE}}
+```
+
+- 1024×1024를 4~8회 반복해도 이음매가 보이지 않아야 합니다. 원본의 타일감은 **색 단차**로 만들고 노이즈로 덮지 않습니다.
+- 원경에 같은 타일을 쓰되, 안개 `{{HAZE}}` 쪽으로 채도를 빼고 밝기를 올립니다(채도 먼저, 밝기 나중).
+
+## 3. 식생 프롭 (알파 컷아웃)
+
+### 풀
+
+```text
+{{P_ENVIRONMENT_VEGETATION_GRASS}}
+```
+
+### 나무
+
+```text
+{{P_ENVIRONMENT_VEGETATION_TREE}}
+```
+
+**Negative**
+
+```text
+{{NEGATIVE}}
+```
+
+## 4. 씬 조립 순서
+
+1. 스카이박스 — 수평선 {{HORIZON_PCT}}, 안개 `{{HAZE}}`.
+2. 원경 능선 2~3겹 — 채도·대비를 먼저 빼고, 밝기는 마지막에 올린다.
+3. 중경 — 지형 타일 + 바위, far/mid/near 비율 {{LAYER_FAR}} / {{LAYER_MID}} / {{LAYER_NEAR}} 유지.
+4. 근경 — 풀·나무 프롭, 디테일은 여기에만.
+5. 포스트 — 안개 페이드, 블룸은 하이라이트 경계에만, 비네트 5% 이하.
+
+## 5. 검수
+
+- [ ] 수평선이 {{HORIZON_PCT}}에 있는가
+- [ ] 원경이 근경과 같은 채도로 그려지지 않았는가
+- [ ] 타일 이음매가 보이지 않는가
+- [ ] 순흑·순백이 없는가 (그림자 `{{MAT_DARK}}`, 하이라이트 `{{MAT_LIGHT}}`)

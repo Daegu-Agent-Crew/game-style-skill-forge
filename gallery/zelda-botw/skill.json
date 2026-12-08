@@ -9,6 +9,11 @@
     "assets/shader-tokens.glsl",
     "assets/tokens.css",
     "assets/tokens.json",
+    "prompts/character.md",
+    "prompts/environment.md",
+    "prompts/items.md",
+    "prompts/prompts.json",
+    "prompts/ui_elements.md",
     "references/SOURCES.md",
     "references/camera.md",
     "references/lights.json",
@@ -41,6 +46,13 @@
       "scripts/harness.html",
       "scripts/harness.js",
       "scripts/measure.py"
+    ],
+    "prompts": [
+      "prompts/character.md",
+      "prompts/environment.md",
+      "prompts/items.md",
+      "prompts/prompts.json",
+      "prompts/ui_elements.md"
     ]
   }
 }

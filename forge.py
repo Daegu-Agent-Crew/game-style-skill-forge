@@ -10,7 +10,9 @@ Character mode:
     python forge.py run --game "The Legend of Zelda: Breath of the Wild" \
         --character "Link" --mode character --slug zelda-botw-character
 
-Also: collect / extract / synthesize / verify as separate steps.
+Also: collect / extract / synthesize / prompts / verify as separate steps.
+
+    python forge.py prompts --slug zelda-botw      # asset prompts from an existing package
 """
 from __future__ import annotations
 
@@ -86,6 +88,19 @@ def step_synthesize(slug: str, out_dir: Path) -> dict:
         analysis["docs"][name] = (_analysis_dir(slug) / name).read_text(encoding="utf-8")
     meta = synthesize(analysis, out_dir)
     print(f"[synthesize] {len(meta['files'])} files -> {out_dir}")
+    return meta
+
+
+def step_prompts(skill_dir: Path) -> dict:
+    """Asset generation prompts from an already-built package (gallery/<slug>/)."""
+    from synthesizer.asset_prompts import write_prompts
+
+    skill_dir = Path(skill_dir)
+    if not skill_dir.exists():
+        raise SystemExit(f"no skill package at {skill_dir} — run `synthesize` first")
+    meta = write_prompts(skill_dir)
+    cats = ", ".join(f"{k}:{v}" for k, v in meta["categories"].items())
+    print(f"[prompts] {len(meta['files'])} files -> {skill_dir / 'prompts'} ({cats})")
     return meta
 
 
@@ -172,10 +187,12 @@ def cmd_run(args) -> int:
     if args.mode == "character":
         step_extract_character(slug)
         step_synthesize_character(slug, out_dir)
+        step_prompts(out_dir)
         result = step_verify_character(slug, out_dir, Path(args.shot) if args.shot else None, strict=not args.allow_fail)
     else:
         step_extract(slug)
         step_synthesize(slug, out_dir)
+        step_prompts(out_dir)
         result = step_verify(slug, out_dir, Path(args.shot) if args.shot else None, strict=not args.allow_fail)
     print(
         f"\n{slug}: {result['score']}/100 {'PASS' if result['passed'] else 'FAIL'} — {out_dir}/SKILL.md"
@@ -231,6 +248,11 @@ def main(argv: list[str] | None = None) -> int:
             0,
         )[1]
     )
+
+    prm = sub.add_parser("prompts", help="asset generation prompts from an existing package")
+    prm.add_argument("--slug", required=True)
+    prm.add_argument("--out-dir", default="gallery")
+    prm.set_defaults(func=lambda a: (step_prompts(Path(a.out_dir) / a.slug), 0)[1])
 
     ver = sub.add_parser("verify")
     ver.add_argument("--slug", required=True)
