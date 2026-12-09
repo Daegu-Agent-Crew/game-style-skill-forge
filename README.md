@@ -85,6 +85,7 @@ verifier/                Closed-Loop Verifier
   capture.py             헤드리스 크로미움 렌더·스크린샷·콘솔 에러 수집
   verify.py              measure.py 채점 → verification.json
   measure_character.py   캐릭터 하네스 캡처 → 등신/팔레트/밴드/외곽선 채점
+scripts/export_failure_trace.py 검증 실패 → 운영 메모리 레코드 (노이즈 필터·signature 중복 제거·배치 집계)
 gallery/                 생성된 스킬 패키지 (공개 축적)
 tests/                   단위 + E2E 테스트
 ```
@@ -238,6 +239,25 @@ PASS일 때만 `verification.json`이 기록됩니다. 실패하면 `verificatio
 - 셀 밴드: 측정 2단 → 하네스는 4단 램프로 양자화(부드러운 셀 셰이딩)
 - Verifier: **PASS 87.8/100** (등신 오차 0.42, 어깨 오차 0.33, 팔레트 ΔE 4.9, 윤곽선 4px, 콘솔 에러 0)
 - 렌더: `gallery/zelda-botw-character/verification/render.png` (정면·3/4·측면·후면)
+
+## 실패 학습 루프 (`failure-trace`)
+
+검증 실패는 그때마다 커밋하지 않습니다. `scripts/export_failure_trace.py`가 `gallery/*/verification.json(.failed)`와
+3층 QA 리포트를 모아 **동일 signature 중복 제거 → 해결 동반/반복 임계 필터 → 배치 레코드**로 승격하고,
+운영 메모리 저장소에 넣을 `memory-ingest` 실행 계획을 만듭니다. 원본 로그·렌더는 이 저장소에만 두고
+`team-memory-kit`(1층 범용 도구)에는 아무것도 쓰지 않습니다.
+
+```bash
+# 해결이 확인된 실패만 (기본)
+python3 scripts/export_failure_trace.py --out-dir .cache/failure-traces/resolved
+
+# 해결 전 반복 실패 트리아지 (3회 이상)
+python3 scripts/export_failure_trace.py --mode aggregate --min-occurrences 3 \
+  --out-dir .cache/failure-traces/batch
+```
+
+규격: [`docs/failure-trace-contract.md`](docs/failure-trace-contract.md) · 소비 계층 규격:
+`game-studio-infra`의 `docs/style-pipeline-contract.md`.
 
 ## 테스트
 
