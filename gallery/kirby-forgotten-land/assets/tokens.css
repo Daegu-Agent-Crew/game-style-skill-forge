@@ -1,0 +1,23 @@
+:root {
+  /* Kirby and the Forgotten Land — measured palette tokens */
+  --style-sky: #95b3b7;
+  --style-haze: #b4b887;
+  --style-foliage: #556748;
+  --style-terrain: #91b553;
+  --style-shadow: #4c5543;
+  --style-highlight: #dee5c5;
+  --style-accent: #bea350;
+  --style-region-sky: #a4bcb4;
+  --style-region-mid: #9ba57e;
+  --style-region-ground: #747f61;
+
+  --style-cel-bands: 5;
+  --style-rim: 0.60;
+  --style-bloom-threshold: 0.69;
+  --style-bloom-strength: 0.36;
+  --style-haze-strength: 0.28;
+  --style-horizon: 0.36;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #95b3b7 0%, #b4b887 36%);
+}

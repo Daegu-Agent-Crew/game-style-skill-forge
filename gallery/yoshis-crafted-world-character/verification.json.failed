@@ -1,0 +1,251 @@
+{
+  "skill": "yoshis-crafted-world-character",
+  "mode": "character",
+  "game": "Yoshi's Crafted World",
+  "character": "Yoshi",
+  "verified_at": "2026-12-09T06:46:20+00:00",
+  "passed": false,
+  "score": 68.0,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.8,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 5.53,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 7.74,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": false,
+      "value": 2.55,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": false,
+      "value": 0.97,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 5.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.8,
+    "palette": {
+      "skin_lit": {
+        "target": "#f08aaf",
+        "render": "#e57aa2",
+        "de": 5.53
+      },
+      "skin_shadow": {
+        "target": "#c92377",
+        "render": "#eb3e8e",
+        "de": 10.31
+      },
+      "hair": {
+        "target": "#fa3496",
+        "render": "#eb3e8e",
+        "de": 7.74
+      },
+      "outfit_primary": {
+        "target": "#8f1051",
+        "render": "#932057",
+        "de": 3.5
+      },
+      "outfit_secondary": {
+        "target": "#b9b5fe",
+        "render": "#b8adf5",
+        "de": 3.31
+      },
+      "trim_accent": {
+        "target": "#cab102",
+        "render": "#c4a123",
+        "de": 13.02
+      },
+      "eye_accent": {
+        "target": "#741845",
+        "render": "#932057",
+        "de": 11.18
+      }
+    },
+    "skin_de": 5.53,
+    "hair_de": 7.74,
+    "head_to_body_render": 4.23,
+    "head_to_body_target": 6.78,
+    "head_to_body_err": 2.55,
+    "shoulder_render": 1.22,
+    "shoulder_target": 0.25,
+    "shoulder_err": 0.97,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      31.2,
+      64.6
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 5.0,
+      "coverage": 0.67,
+      "tone": "#5b5450"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 7.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#932057",
+        "share": 0.2775000035762787
+      },
+      {
+        "hex": "#29201b",
+        "share": 0.25619998574256897
+      },
+      {
+        "hex": "#b8adf5",
+        "share": 0.13040000200271606
+      },
+      {
+        "hex": "#e57aa2",
+        "share": 0.0835999995470047
+      },
+      {
+        "hex": "#b481c3",
+        "share": 0.05260000005364418
+      },
+      {
+        "hex": "#583942",
+        "share": 0.04450000077486038
+      },
+      {
+        "hex": "#ededed",
+        "share": 0.04280000180006027
+      },
+      {
+        "hex": "#eb3e8e",
+        "share": 0.03869999945163727
+      },
+      {
+        "hex": "#a85c6e",
+        "share": 0.03400000184774399
+      },
+      {
+        "hex": "#8a7f8b",
+        "share": 0.019300000742077827
+      },
+      {
+        "hex": "#c4a123",
+        "share": 0.011599999852478504
+      },
+      {
+        "hex": "#bdbabb",
+        "share": 0.008899999782443047
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.78,
+    "outline": {
+      "present": true,
+      "thickness_px": 7.0,
+      "thickness_ratio": 0.0115,
+      "tone_hex": "#596647",
+      "tint": "tinted",
+      "frames_with_outline": 4,
+      "hull_scale": 1.0161
+    },
+    "palette": {
+      "skin_lit": "#f08aaf",
+      "skin_shadow": "#c92377",
+      "hair": "#fa3496",
+      "outfit_primary": "#8f1051",
+      "outfit_secondary": "#b9b5fe",
+      "trim_accent": "#cab102",
+      "eye_accent": "#741845"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/yoshis-crafted-world-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "afa7f408b7c7ba09f45c2c99cb2bd15561e8b06d0b7ad5ca05ac7913dd49b75f",
+    "elapsed_ms": 3740
+  },
+  "harness": {
+    "game": "Yoshi's Crafted World",
+    "character": "Yoshi",
+    "slug": "yoshis-crafted-world-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.78,
+    "shoulder_head_ratio": 0.25,
+    "cel_bands": 4,
+    "outline": 0.017825,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#f08aaf",
+      "skin_shadow": "#c92377",
+      "hair": "#fa3496",
+      "outfit_primary": "#8f1051",
+      "outfit_secondary": "#b9b5fe",
+      "trim_accent": "#cab102",
+      "eye_accent": "#741845"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

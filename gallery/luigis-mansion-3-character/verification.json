@@ -1,0 +1,251 @@
+{
+  "skill": "luigis-mansion-3-character",
+  "mode": "character",
+  "game": "Luigi's Mansion 3",
+  "character": "Luigi",
+  "verified_at": "2026-12-09T06:45:28+00:00",
+  "passed": true,
+  "score": 86.6,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 10.83,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 2.26,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 5.89,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.07,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.03,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 1,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 5.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 10.83,
+    "palette": {
+      "skin_lit": {
+        "target": "#e7c39d",
+        "render": "#dfbf9a",
+        "de": 2.26
+      },
+      "skin_shadow": {
+        "target": "#34896b",
+        "render": "#898670",
+        "de": 30.48
+      },
+      "hair": {
+        "target": "#e1c367",
+        "render": "#d4ba67",
+        "de": 5.89
+      },
+      "outfit_primary": {
+        "target": "#3868a8",
+        "render": "#3d6aa4",
+        "de": 3.23
+      },
+      "outfit_secondary": {
+        "target": "#bb8e6c",
+        "render": "#b38d6d",
+        "de": 3.63
+      },
+      "trim_accent": {
+        "target": "#d8b053",
+        "render": "#d4ba67",
+        "de": 9.13
+      },
+      "eye_accent": {
+        "target": "#22503e",
+        "render": "#524c41",
+        "de": 21.17
+      }
+    },
+    "skin_de": 2.26,
+    "hair_de": 5.89,
+    "head_to_body_render": 6.47,
+    "head_to_body_target": 6.54,
+    "head_to_body_err": 0.07,
+    "shoulder_render": 1.08,
+    "shoulder_target": 1.11,
+    "shoulder_err": 0.03,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 3,
+    "band_positions": [
+      39.6,
+      47.9
+    ],
+    "bands_diff": 1,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 5.0,
+      "coverage": 0.55,
+      "tone": "#4d4540"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 3.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.2741999924182892
+      },
+      {
+        "hex": "#3d6aa4",
+        "share": 0.1776999980211258
+      },
+      {
+        "hex": "#437191",
+        "share": 0.13429999351501465
+      },
+      {
+        "hex": "#b38d6d",
+        "share": 0.10819999873638153
+      },
+      {
+        "hex": "#dfbf9a",
+        "share": 0.053199999034404755
+      },
+      {
+        "hex": "#dfddd8",
+        "share": 0.052000001072883606
+      },
+      {
+        "hex": "#898670",
+        "share": 0.048500001430511475
+      },
+      {
+        "hex": "#afa882",
+        "share": 0.043800000101327896
+      },
+      {
+        "hex": "#d4ba67",
+        "share": 0.043699998408555984
+      },
+      {
+        "hex": "#524c41",
+        "share": 0.03319999948143959
+      },
+      {
+        "hex": "#343d4c",
+        "share": 0.017400000244379044
+      },
+      {
+        "hex": "#806e54",
+        "share": 0.01360000018030405
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.54,
+    "outline": {
+      "present": true,
+      "thickness_px": 3.0,
+      "thickness_ratio": 0.014,
+      "tone_hex": "#3a302c",
+      "tint": "tinted",
+      "frames_with_outline": 4,
+      "hull_scale": 1.0196
+    },
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "cel_bands": 3
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/luigis-mansion-3-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "df9b80d6cee174fb9f286acb93c6e65bda7405a2542e7367000562efe324e8fb",
+    "elapsed_ms": 3300
+  },
+  "harness": {
+    "game": "Luigi's Mansion 3",
+    "character": "Luigi",
+    "slug": "luigis-mansion-3-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.54,
+    "shoulder_head_ratio": 1.114,
+    "cel_bands": 4,
+    "outline": 0.0217,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

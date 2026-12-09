@@ -1,0 +1,206 @@
+{
+  "skill": "mario-kart-8-deluxe",
+  "game": "Mario Kart 8 Deluxe",
+  "verified_at": "2026-12-09T06:45:31+00:00",
+  "passed": false,
+  "score": 77.0,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.27,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 10.18,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": true,
+      "value": 10.66,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.46000000834465027,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 4.14,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": true,
+      "value": 0.0042,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": false,
+      "value": 0.9461,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.594,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.27,
+    "accent_target": "#be9e5d",
+    "accent_render": "#bd9e5d",
+    "accent_de": 0.46000000834465027,
+    "palette_de_p90": 10.18,
+    "region_de": {
+      "sky": 5.83,
+      "mid": 10.66,
+      "ground": 9.59
+    },
+    "region_de_max": 10.66,
+    "luminance_mean": 63.34,
+    "luminance_target": 67.48,
+    "luminance_diff": 4.14,
+    "saturation_mean": 0.2663,
+    "saturation_target": 0.2621,
+    "saturation_diff": 0.0042,
+    "hist_l1": 0.9461,
+    "contrast_ratio": 2.57,
+    "contrast_target": 4.33,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#9ac9c5",
+        "share": 0.2298
+      },
+      {
+        "hex": "#70845e",
+        "share": 0.2012
+      },
+      {
+        "hex": "#798853",
+        "share": 0.1635
+      },
+      {
+        "hex": "#869867",
+        "share": 0.1115
+      },
+      {
+        "hex": "#86a391",
+        "share": 0.1055
+      },
+      {
+        "hex": "#819876",
+        "share": 0.101
+      },
+      {
+        "hex": "#9bbba7",
+        "share": 0.0875
+      }
+    ],
+    "render_regions": {
+      "sky": "#9ac8c5",
+      "mid": "#7b916d",
+      "ground": "#76885d"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#93c7c6",
+        "nearest_render": "#9ac9c5",
+        "de": 2.32,
+        "share": 0.1854
+      },
+      {
+        "role": "foliage",
+        "target": "#778240",
+        "nearest_render": "#798853",
+        "de": 7.72,
+        "share": 0.045
+      },
+      {
+        "role": "terrain",
+        "target": "#789b9a",
+        "nearest_render": "#86a391",
+        "de": 10.44,
+        "share": 0.1356
+      },
+      {
+        "role": "highlight",
+        "target": "#b6d6be",
+        "nearest_render": "#9bbba7",
+        "de": 9.93,
+        "share": 0.1145
+      },
+      {
+        "role": "shadow",
+        "target": "#6a826a",
+        "nearest_render": "#70845e",
+        "de": 7.81,
+        "share": 0.0311
+      },
+      {
+        "role": "haze",
+        "target": "#94ac8d",
+        "nearest_render": "#86a391",
+        "de": 7.58,
+        "share": 0.4715
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/mario-kart-8-deluxe/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "388a8942d2f28a8bdcc7b1c6561843cd335fa156161721c32ab19d48c890d5f7",
+    "elapsed_ms": 1419
+  },
+  "harness": {
+    "game": "Mario Kart 8 Deluxe",
+    "slug": "mario-kart-8-deluxe",
+    "width": 1280,
+    "height": 720,
+    "bands": 4,
+    "horizon": 0.3244,
+    "palette": {
+      "sky": "#93c7c6",
+      "haze": "#94ac8d",
+      "foliage": "#778240",
+      "terrain": "#789b9a",
+      "shadow": "#6a826a",
+      "highlight": "#b6d6be",
+      "accent": "#be9e5d"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

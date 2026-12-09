@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "game": "Mario Kart 8 Deluxe",
+    "character": "Princess Peach",
+    "slug": "mario-kart-8-deluxe-character",
+    "generated_at": "2026-12-09T06:45:57+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 8,
+    "frames_used": 8,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-03.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/5/57/Artwork_of_Princess_Peach%2C_from_Mario_Golf_on_the_Nintendo_64..png/revision/latest?cb=20180421011837",
+        "page_url": "https://mario.fandom.com/wiki/File%3AArtwork_of_Princess_Peach%2C_from_Mario_Golf_on_the_Nintendo_64..png",
+        "caption": "File:Artwork of Princess Peach, from Mario Golf on the Nintendo 64..png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 948,
+        "head_to_body": 5.12,
+        "ratio_valid": true,
+        "coverage": 0.2175,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/e/e5/Princess_Peach_Artwork_-_Mario_%26_Sonic_at_the_Olympic_Games.png/revision/latest?cb=20230420024805",
+        "page_url": "https://mario.fandom.com/wiki/File%3APrincess_Peach_Artwork_-_Mario_%26_Sonic_at_the_Olympic_Games.png",
+        "caption": "File:Princess Peach Artwork - Mario & Sonic at the Olympic Games.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 960,
+        "head_to_body": 5.19,
+        "ratio_valid": true,
+        "coverage": 0.2107,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-07.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/6/64/SPP_Princess_Peach_idle_artwork.png/revision/latest?cb=20170819201648",
+        "page_url": "https://mario.fandom.com/wiki/File%3ASPP_Princess_Peach_idle_artwork.png",
+        "caption": "File:SPP Princess Peach idle artwork.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 908,
+        "head_to_body": 4.52,
+        "ratio_valid": true,
+        "coverage": 0.3682,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-08.png",
+        "provider": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/1/16/Princess_Peach_Stock_Art.png",
+        "page_url": "https://en.wikipedia.org/wiki/Princess_Peach",
+        "caption": "File:Princess Peach Stock Art.png",
+        "license": "fair-use / public encyclopedia media — analysis use only, never redistributed",
+        "height_px": 896,
+        "head_to_body": 7.93,
+        "ratio_valid": true,
+        "coverage": 0.4041,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/5/5a/Princess_Peach_MPT_artwork.png/revision/latest?cb=20230605125534",
+        "page_url": "https://mario.fandom.com/wiki/File%3APrincess_Peach_MPT_artwork.png",
+        "caption": "File:Princess Peach MPT artwork.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 864,
+        "head_to_body": 4.48,
+        "ratio_valid": true,
+        "coverage": 0.3256,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/2/2b/Princess_Peach_Artwork_-_Mario_Golf_World_Tour.png/revision/latest?cb=20260813140745",
+        "page_url": "https://mario.fandom.com/wiki/File%3APrincess_Peach_Artwork_-_Mario_Golf_World_Tour.png",
+        "caption": "File:Princess Peach Artwork - Mario Golf World Tour.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 960,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.2439,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-06.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/5/52/MLPJ_Artwork_-_Princess_Peach.png/revision/latest?cb=20230427010056",
+        "page_url": "https://mario.fandom.com/wiki/File%3AMLPJ_Artwork_-_Princess_Peach.png",
+        "caption": "File:MLPJ Artwork - Princess Peach.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 952,
+        "head_to_body": 5.91,
+        "ratio_valid": true,
+        "coverage": 0.4189,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/1/17/Princess_peach_full_body_TSMBM.png/revision/latest?cb=20230126201440",
+        "page_url": "https://mario.fandom.com/wiki/File%3APrincess_peach_full_body_TSMBM.png",
+        "caption": "File:Princess peach full body TSMBM.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 916,
+        "head_to_body": 4.75,
+        "ratio_valid": true,
+        "coverage": 0.368,
+        "background_hex": "#000000"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 5.12,
+    "head_height_ratio": 0.1951,
+    "head_width_ratio": 1.514,
+    "shoulder_head_ratio": 1.119,
+    "segment_ratios": {
+      "head": 0.1951,
+      "torso": 0.3249,
+      "legs": 0.48
+    },
+    "silhouette_margin": {
+      "top": 0.0167,
+      "bottom": 0.0042,
+      "left": 0.1694,
+      "right": 0.1195
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 5.12,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 948
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.19,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 4.52,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 908
+      },
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.93,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 896
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 4.48,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 5.91,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 952
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 4.75,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 916
+      }
+    ],
+    "geometry_frames": [
+      "frame-03.png",
+      "frame-02.png",
+      "frame-07.png",
+      "frame-05.png",
+      "frame-06.png",
+      "frame-04.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 6.0,
+    "thickness_ratio": 0.0124,
+    "tone_hex": "#654146",
+    "tint": "tinted",
+    "frames_with_outline": 6,
+    "hull_scale": 1.0174
+  },
+  "palette": {
+    "skin_lit": "#e7b220",
+    "skin_shadow": "#8a431b",
+    "hair": "#909090",
+    "outfit_primary": "#eb91b7",
+    "outfit_secondary": "#362c2c",
+    "trim_accent": "#f8ca3d",
+    "eye_accent": "#fede36"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#e7b220",
+      "frames_found": 4,
+      "confidence": 0.67,
+      "sample": [
+        "#e7b220",
+        "#efce9b",
+        "#e1b42a",
+        "#e7d2c6"
+      ],
+      "source": "face band (median)",
+      "n_px": 11887
+    },
+    "skin_shadow": {
+      "hex": "#8a431b",
+      "frames_found": 3,
+      "confidence": 0.5,
+      "sample": [
+        "#8a431b",
+        "#dda366",
+        "#8b7c72"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 11887
+    },
+    "hair": {
+      "hex": "#909090",
+      "frames_found": 6,
+      "confidence": 1.0,
+      "sample": [
+        "#909090",
+        "#fbdd44",
+        "#fde24c",
+        "#ce7a4a"
+      ],
+      "source": "crown band (median)",
+      "n_px": 10383
+    },
+    "outfit_primary": {
+      "hex": "#eb91b7",
+      "frames_found": 6,
+      "confidence": 1.0,
+      "sample": [
+        "#eb91b7",
+        "#d35e94",
+        "#f45d89",
+        "#b79090"
+      ],
+      "source": "torso band (median)",
+      "n_px": 81528
+    },
+    "outfit_secondary": {
+      "hex": "#362c2c",
+      "frames_found": 6,
+      "confidence": 1.0,
+      "sample": [
+        "#362c2c",
+        "#f3e8f1",
+        "#5f1e2e",
+        "#75565e"
+      ],
+      "source": "torso band (median)",
+      "n_px": 81528
+    },
+    "trim_accent": {
+      "hex": "#f8ca3d",
+      "frames_found": 6,
+      "confidence": 1.0,
+      "sample": [
+        "#f8ca3d",
+        "#fdf102",
+        "#f52467",
+        "#fbf302"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 816
+    },
+    "eye_accent": {
+      "hex": "#fede36",
+      "frames_found": 2,
+      "confidence": 0.33,
+      "sample": [
+        "#fede36",
+        "#fdff06"
+      ],
+      "source": "eye band chroma tail",
+      "n_px": 46
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      5.4,
+      5.4,
+      37.5,
+      41.1,
+      55.4,
+      55.4,
+      62.5,
+      69.6
+    ],
+    "shadow_lift": 0.49,
+    "shadow_hex": "#8a431b"
+  },
+  "rim_light": {
+    "strength": 0.65,
+    "color": "#fffefe",
+    "side": "left",
+    "frames_with_rim": 6
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#e7b220",
+      "skin_shadow": "#8a431b",
+      "hair": "#909090",
+      "outfit_primary": "#eb91b7",
+      "outfit_secondary": "#362c2c",
+      "trim_accent": "#f8ca3d",
+      "eye_accent": "#fede36"
+    },
+    "head_to_body": 5.12,
+    "head_height_ratio": 0.1951,
+    "head_width_ratio": 1.514,
+    "shoulder_head_ratio": 1.119,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0124,
+      "tone_hex": "#654146"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 0.65,
+      "color": "#fffefe",
+      "side": "left"
+    }
+  }
+}

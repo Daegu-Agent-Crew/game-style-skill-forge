@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "game": "Paper Mario: The Thousand-Year Door",
+    "character": "Paper Mario",
+    "slug": "paper-mario-ttyd-character",
+    "generated_at": "2026-12-09T06:47:00+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 5,
+    "frames_used": 5,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-03.png",
+        "provider": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Blue_iPod_Nano.jpg",
+        "page_url": "https://en.wikipedia.org/wiki/Paper_Mario%3A_The_Thousand-Year_Door",
+        "caption": "File:Blue iPod Nano.jpg",
+        "license": "fair-use / public encyclopedia media — analysis use only, never redistributed",
+        "height_px": 856,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3581,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/6/65/Mario_and_Parakarry_Artwork_-_Paper_Mario.png/revision/latest?cb=20230417010433",
+        "page_url": "https://mario.fandom.com/wiki/File%3AMario_and_Parakarry_Artwork_-_Paper_Mario.png",
+        "caption": "File:Mario and Parakarry Artwork - Paper Mario.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 852,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3617,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/paper-mario-ttyd-character/synthetic-src/synthetic-character-01.png",
+        "caption": "procedural character stand-in 1",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 844,
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "coverage": 0.1224,
+        "background_hex": "#f3eee6"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/paper-mario-ttyd-character/synthetic-src/synthetic-character-06.png",
+        "caption": "procedural character stand-in 6",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 864,
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "coverage": 0.1297,
+        "background_hex": "#f2eee5"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/4/42/Paper_Mario_Series_EU_Art.png/revision/latest?cb=20260430011623",
+        "page_url": "https://mario.fandom.com/wiki/File%3APaper_Mario_Series_EU_Art.png",
+        "caption": "File:Paper Mario Series EU Art.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 952,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.2145,
+        "background_hex": "#ffffff"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.083,
+    "shoulder_head_ratio": 1.111,
+    "segment_ratios": {
+      "head": 0.1539,
+      "torso": 0.4294,
+      "legs": 0.4167
+    },
+    "silhouette_margin": {
+      "top": 0.0417,
+      "bottom": 0.0542,
+      "left": 0.3111,
+      "right": 0.3
+    },
+    "confidence": 0.0,
+    "per_frame": [
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 856
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 844
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 952
+      }
+    ],
+    "geometry_frames": [
+      "frame-04.png",
+      "frame-05.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 4.0,
+    "thickness_ratio": 0.019,
+    "tone_hex": "#443d36",
+    "tint": "tinted",
+    "frames_with_outline": 5,
+    "hull_scale": 1.0267
+  },
+  "palette": {
+    "skin_lit": "#e7c39d",
+    "skin_shadow": "#34896b",
+    "hair": "#e1c367",
+    "outfit_primary": "#3764a1",
+    "outfit_secondary": "#bb8e6c",
+    "trim_accent": "#d8b053",
+    "eye_accent": "#22503e"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#e7c39d",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#e7c39d",
+        "#e7c39d"
+      ],
+      "source": "face band (median)",
+      "n_px": 3253
+    },
+    "skin_shadow": {
+      "hex": "#34896b",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#34896b",
+        "#b08c3e"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 3253
+    },
+    "hair": {
+      "hex": "#e1c367",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#e1c367",
+        "#e2c468"
+      ],
+      "source": "crown band (median)",
+      "n_px": 3496
+    },
+    "outfit_primary": {
+      "hex": "#3764a1",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#3767a7",
+        "#36629c"
+      ],
+      "source": "torso band (median)",
+      "n_px": 48504
+    },
+    "outfit_secondary": {
+      "hex": "#bb8e6c",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#bb8e6c",
+        "#6485ae"
+      ],
+      "source": "torso band (median)",
+      "n_px": 48504
+    },
+    "trim_accent": {
+      "hex": "#d8b053",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#d8b052",
+        "#d8b053"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 565
+    },
+    "eye_accent": {
+      "hex": "#22503e",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 3,
+    "band_positions": [
+      30.4,
+      30.4,
+      58.9,
+      58.9,
+      94.6,
+      94.6
+    ],
+    "shadow_lift": 0.636,
+    "shadow_hex": "#34896b"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#f3efe6",
+    "side": "right",
+    "frames_with_rim": 2
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3764a1",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.083,
+    "shoulder_head_ratio": 1.111,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.019,
+      "tone_hex": "#443d36"
+    },
+    "cel_bands": 3,
+    "rim": {
+      "strength": 1.0,
+      "color": "#f3efe6",
+      "side": "right"
+    }
+  }
+}

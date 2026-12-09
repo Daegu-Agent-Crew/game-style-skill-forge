@@ -1,0 +1,206 @@
+{
+  "skill": "yoshis-crafted-world",
+  "game": "Yoshi's Crafted World",
+  "verified_at": "2026-12-09T06:45:50+00:00",
+  "passed": false,
+  "score": 77.5,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 6.31,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 9.96,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 14.44,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 3.02,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": false,
+      "value": 0.0707,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": false,
+      "value": 0.5693,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.705,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 6.31,
+    "accent_target": "#83ad53",
+    "accent_render": "#83ad53",
+    "accent_de": 0.0,
+    "palette_de_p90": 9.96,
+    "region_de": {
+      "sky": 4.19,
+      "mid": 8.34,
+      "ground": 14.44
+    },
+    "region_de_max": 14.44,
+    "luminance_mean": 74.62,
+    "luminance_target": 71.6,
+    "luminance_diff": 3.02,
+    "saturation_mean": 0.1842,
+    "saturation_target": 0.2549,
+    "saturation_diff": 0.0707,
+    "hist_l1": 0.5693,
+    "contrast_ratio": 2.13,
+    "contrast_target": 3.02,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#adc897",
+        "share": 0.2127
+      },
+      {
+        "hex": "#bed4c9",
+        "share": 0.1787
+      },
+      {
+        "hex": "#97b48c",
+        "share": 0.1426
+      },
+      {
+        "hex": "#99b9b3",
+        "share": 0.1388
+      },
+      {
+        "hex": "#83a386",
+        "share": 0.1313
+      },
+      {
+        "hex": "#a7b996",
+        "share": 0.1118
+      },
+      {
+        "hex": "#b1c8ae",
+        "share": 0.0842
+      }
+    ],
+    "render_regions": {
+      "sky": "#a2bfb7",
+      "mid": "#a4b893",
+      "ground": "#94b28c"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#79a2a1",
+        "nearest_render": "#99b9b3",
+        "de": 9.9,
+        "share": 0.1281
+      },
+      {
+        "role": "foliage",
+        "target": "#accd90",
+        "nearest_render": "#adc897",
+        "de": 6.76,
+        "share": 0.099
+      },
+      {
+        "role": "terrain",
+        "target": "#b5b692",
+        "nearest_render": "#a7b996",
+        "de": 6.56,
+        "share": 0.0845
+      },
+      {
+        "role": "highlight",
+        "target": "#cde4c6",
+        "nearest_render": "#b1c8ae",
+        "de": 10.03,
+        "share": 0.1495
+      },
+      {
+        "role": "shadow",
+        "target": "#729382",
+        "nearest_render": "#83a386",
+        "de": 8.69,
+        "share": 0.1378
+      },
+      {
+        "role": "haze",
+        "target": "#89a88a",
+        "nearest_render": "#83a386",
+        "de": 2.08,
+        "share": 0.3334
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/yoshis-crafted-world/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "7497215287c17e04478f6ec97a32cd44dad088bbad8585a29ffc4436ea6e8181",
+    "elapsed_ms": 1713
+  },
+  "harness": {
+    "game": "Yoshi's Crafted World",
+    "slug": "yoshis-crafted-world",
+    "width": 1280,
+    "height": 720,
+    "bands": 3,
+    "horizon": 0.4166,
+    "palette": {
+      "sky": "#79a2a1",
+      "haze": "#89a88a",
+      "foliage": "#accd90",
+      "terrain": "#b5b692",
+      "shadow": "#729382",
+      "highlight": "#cde4c6",
+      "accent": "#83ad53"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

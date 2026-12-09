@@ -1,0 +1,23 @@
+:root {
+  /* Pikmin 4 — measured palette tokens */
+  --style-sky: #83acc8;
+  --style-haze: #99bcc1;
+  --style-foliage: #83ad91;
+  --style-terrain: #bac4ab;
+  --style-shadow: #71897c;
+  --style-highlight: #d0e2b4;
+  --style-accent: #97c459;
+  --style-region-sky: #94b9c4;
+  --style-region-mid: #95b08f;
+  --style-region-ground: #9ec574;
+
+  --style-cel-bands: 4;
+  --style-rim: 0.53;
+  --style-bloom-threshold: 0.70;
+  --style-bloom-strength: 0.36;
+  --style-haze-strength: 0.27;
+  --style-horizon: 0.25;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #83acc8 0%, #99bcc1 25%);
+}

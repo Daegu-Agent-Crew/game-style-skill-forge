@@ -1,0 +1,23 @@
+:root {
+  /* Animal Crossing: New Horizons — measured palette tokens */
+  --style-sky: #809c96;
+  --style-haze: #8cac8d;
+  --style-foliage: #b2b496;
+  --style-terrain: #87aec4;
+  --style-shadow: #769383;
+  --style-highlight: #cce2bd;
+  --style-accent: #b9d385;
+  --style-region-sky: #98bab6;
+  --style-region-mid: #97b59a;
+  --style-region-ground: #9cbf77;
+
+  --style-cel-bands: 3;
+  --style-rim: 0.54;
+  --style-bloom-threshold: 0.71;
+  --style-bloom-strength: 0.40;
+  --style-haze-strength: 0.38;
+  --style-horizon: 0.41;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #809c96 0%, #8cac8d 41%);
+}

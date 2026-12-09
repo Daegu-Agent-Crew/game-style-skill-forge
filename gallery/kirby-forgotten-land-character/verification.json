@@ -1,0 +1,251 @@
+{
+  "skill": "kirby-forgotten-land-character",
+  "mode": "character",
+  "game": "Kirby and the Forgotten Land",
+  "character": "Kirby",
+  "verified_at": "2026-12-09T06:45:04+00:00",
+  "passed": true,
+  "score": 89.6,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 6.26,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 4.79,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 4.45,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.6,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.05,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 1.5
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 6.26,
+    "palette": {
+      "skin_lit": {
+        "target": "#f5b2c8",
+        "render": "#e6a9bb",
+        "de": 4.79
+      },
+      "skin_shadow": {
+        "target": "#a08889",
+        "render": "#b77d8e",
+        "de": 15.84
+      },
+      "hair": {
+        "target": "#ed87b4",
+        "render": "#e889af",
+        "de": 4.45
+      },
+      "outfit_primary": {
+        "target": "#e85076",
+        "render": "#e55477",
+        "de": 2.58
+      },
+      "outfit_secondary": {
+        "target": "#ffe43b",
+        "render": "#fde245",
+        "de": 3.79
+      },
+      "trim_accent": {
+        "target": "#ffe635",
+        "render": "#fde245",
+        "de": 6.17
+      },
+      "eye_accent": {
+        "target": "#5e504f",
+        "render": "#6f5d5a",
+        "de": 6.21
+      }
+    },
+    "skin_de": 4.79,
+    "hair_de": 4.45,
+    "head_to_body_render": 6.4,
+    "head_to_body_target": 7.0,
+    "head_to_body_err": 0.6,
+    "shoulder_render": 1.24,
+    "shoulder_target": 1.29,
+    "shoulder_err": 0.05,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      52.1,
+      60.4
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 1.5,
+      "coverage": 0.426,
+      "tone": "#847a79"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 3.5
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#e55477",
+        "share": 0.2071000039577484
+      },
+      {
+        "hex": "#c65f74",
+        "share": 0.15240000188350677
+      },
+      {
+        "hex": "#fde245",
+        "share": 0.12999999523162842
+      },
+      {
+        "hex": "#2b211c",
+        "share": 0.12120000272989273
+      },
+      {
+        "hex": "#e6a9bb",
+        "share": 0.09730000048875809
+      },
+      {
+        "hex": "#d9c055",
+        "share": 0.09309999644756317
+      },
+      {
+        "hex": "#e3e3e2",
+        "share": 0.06960000097751617
+      },
+      {
+        "hex": "#6f5d5a",
+        "share": 0.046799998730421066
+      },
+      {
+        "hex": "#e889af",
+        "share": 0.03959999978542328
+      },
+      {
+        "hex": "#b77d8e",
+        "share": 0.020999999716877937
+      },
+      {
+        "hex": "#928342",
+        "share": 0.016899999231100082
+      },
+      {
+        "hex": "#e4876a",
+        "share": 0.004900000058114529
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 7.0,
+    "outline": {
+      "present": true,
+      "thickness_px": 3.5,
+      "thickness_ratio": 0.0051,
+      "tone_hex": "#6d5e61",
+      "tint": "tinted",
+      "frames_with_outline": 4,
+      "hull_scale": 1.0071
+    },
+    "palette": {
+      "skin_lit": "#f5b2c8",
+      "skin_shadow": "#a08889",
+      "hair": "#ed87b4",
+      "outfit_primary": "#e85076",
+      "outfit_secondary": "#ffe43b",
+      "trim_accent": "#ffe635",
+      "eye_accent": "#5e504f"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/kirby-forgotten-land-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "bd612b6e428fcdafc74a0caceb48d3db255c6c9019c7d6f14996cb12383c8cd3",
+    "elapsed_ms": 2250
+  },
+  "harness": {
+    "game": "Kirby and the Forgotten Land",
+    "character": "Kirby",
+    "slug": "kirby-forgotten-land-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 7,
+    "shoulder_head_ratio": 1.286,
+    "cel_bands": 4,
+    "outline": 0.007905,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#f5b2c8",
+      "skin_shadow": "#a08889",
+      "hair": "#ed87b4",
+      "outfit_primary": "#e85076",
+      "outfit_secondary": "#ffe43b",
+      "trim_accent": "#ffe635",
+      "eye_accent": "#5e504f"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

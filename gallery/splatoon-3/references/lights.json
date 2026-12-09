@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "game": "Splatoon 3",
+    "slug": "splatoon-3",
+    "generated_at": "2026-12-09T06:46:20+00:00",
+    "extractor_version": "1.0.0",
+    "method": "CIELAB k-means (k=7) + region statistics over normalised 1280x720 frames",
+    "frames_total": 8,
+    "frames_used": 3,
+    "variant_frames": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "style_family": "temperate-grassland",
+    "palette_frames": [
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      {
+        "index": 1,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/7/77/BotW_Hyrule_Field.png/revision/latest?cb=20140610182454",
+        "file": "frames/frame-05.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.6978,
+        "caption": "File:BotW Hyrule Field.png"
+      },
+      {
+        "index": 2,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/31/BotW_Hyrule_Field_Korok_7.png/revision/latest?cb=20220914040605",
+        "file": "frames/frame-04.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.5963,
+        "caption": "File:BotW Hyrule Field Korok 7.png"
+      },
+      {
+        "index": 3,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/49/BotW_Hyrule_Field_Korok_3.png/revision/latest?cb=20220801044625",
+        "file": "frames/frame-02.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.5485,
+        "caption": "File:BotW Hyrule Field Korok 3.png"
+      }
+    ]
+  },
+  "style_summary": {
+    "time_of_day": "day",
+    "weather": "hazy",
+    "look": "stylised painterly realism, soft cel banding, strong aerial perspective",
+    "family": "temperate-grassland",
+    "keywords": [
+      "open-air",
+      "soft cel shading",
+      "aerial perspective",
+      "luminescent accents",
+      "minimal HUD"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#d7efea",
+      "rgb": [
+        214.8,
+        239.5,
+        233.6
+      ],
+      "lab": [
+        92.73,
+        -9.15,
+        0.07
+      ],
+      "share": 0.1248,
+      "chroma": 9.15,
+      "hue": 179.5,
+      "row": 0.105,
+      "role": "sky"
+    },
+    {
+      "hex": "#86a55c",
+      "rgb": [
+        134.0,
+        164.5,
+        92.3
+      ],
+      "lab": [
+        63.83,
+        -23.1,
+        33.96
+      ],
+      "share": 0.2427,
+      "chroma": 41.08,
+      "hue": 124.2,
+      "row": 0.482,
+      "role": "foliage"
+    },
+    {
+      "hex": "#9ec655",
+      "rgb": [
+        158.2,
+        197.8,
+        84.6
+      ],
+      "lab": [
+        74.97,
+        -30.66,
+        51.48
+      ],
+      "share": 0.1471,
+      "chroma": 59.92,
+      "hue": 120.8,
+      "row": 0.721,
+      "role": "terrain"
+    },
+    {
+      "hex": "#88adc9",
+      "rgb": [
+        136.1,
+        173.4,
+        200.9
+      ],
+      "lab": [
+        69.12,
+        -6.04,
+        -18.05
+      ],
+      "share": 0.1122,
+      "chroma": 19.03,
+      "hue": 251.5,
+      "row": 0.576,
+      "role": "accent"
+    },
+    {
+      "hex": "#dfe2cd",
+      "rgb": [
+        223.0,
+        226.0,
+        205.0
+      ],
+      "lab": [
+        89.15,
+        -4.64,
+        9.92
+      ],
+      "share": 0.0964,
+      "chroma": 10.95,
+      "hue": 114.6,
+      "row": 0.539,
+      "role": "highlight"
+    },
+    {
+      "hex": "#4c5f50",
+      "rgb": [
+        76.0,
+        95.0,
+        80.0
+      ],
+      "lab": [
+        38.38,
+        -10.6,
+        6.22
+      ],
+      "share": 0.1564,
+      "chroma": 12.29,
+      "hue": 160.3,
+      "row": 0.532,
+      "role": "shadow"
+    },
+    {
+      "hex": "#969c8e",
+      "rgb": [
+        149.6,
+        155.5,
+        142.2
+      ],
+      "lab": [
+        63.36,
+        -4.65,
+        6.21
+      ],
+      "share": 0.1202,
+      "chroma": 7.76,
+      "hue": 126.8,
+      "row": 0.533,
+      "role": "haze"
+    }
+  ],
+  "luminance": {
+    "mean": 66.96,
+    "p05": 41.24,
+    "p50": 70.25,
+    "p95": 80.22,
+    "contrast_ratio": 7.22,
+    "hist16": [
+      0.0,
+      0.0001,
+      0.0005,
+      0.0016,
+      0.0062,
+      0.0137,
+      0.0775,
+      0.0725,
+      0.0646,
+      0.0755,
+      0.1418,
+      0.2538,
+      0.1309,
+      0.0549,
+      0.0362,
+      0.0702
+    ]
+  },
+  "saturation": {
+    "mean": 0.3128,
+    "p10": 0.0867,
+    "p90": 0.5849,
+    "hist10": [
+      0.1525,
+      0.2395,
+      0.1249,
+      0.1453,
+      0.1492,
+      0.1182,
+      0.0474,
+      0.013,
+      0.0091,
+      0.0009
+    ]
+  },
+  "regions": {
+    "sky": {
+      "hex": "#a7c3cc",
+      "lab": [
+        76.98,
+        -7.22,
+        -7.76
+      ],
+      "luminance": 189.53
+    },
+    "mid": {
+      "hex": "#879976",
+      "lab": [
+        61.03,
+        -12.82,
+        16.18
+      ],
+      "luminance": 146.74
+    },
+    "ground": {
+      "hex": "#87aa52",
+      "lab": [
+        65.34,
+        -26.73,
+        41.07
+      ],
+      "luminance": 156.13
+    }
+  },
+  "atmosphere": {
+    "horizon_ratio": 0.2028,
+    "haze_strength": 0.6086,
+    "haze_color": "#a7c3cc",
+    "horizon_color": "#879976",
+    "depth_layers": {
+      "far": 0.05,
+      "mid": 0.137,
+      "near": 0.262
+    },
+    "depth_band_energy": [
+      1.164,
+      3.169,
+      6.054,
+      7.373,
+      5.344
+    ]
+  },
+  "shadow": {
+    "hex": "#4c5f50",
+    "lab": [
+      38.38,
+      -10.6,
+      6.22
+    ],
+    "temperature_k": 7157
+  },
+  "highlight": {
+    "hex": "#dfe2cd",
+    "lab": [
+      89.15,
+      -4.64,
+      9.92
+    ]
+  },
+  "lighting": {
+    "key_azimuth_deg": 45,
+    "cel_bands": 4,
+    "rim_strength": 0.556,
+    "bloom_threshold": 0.658,
+    "bloom_strength": 0.493,
+    "shadow_softness": 0.743,
+    "contrast": 0.902
+  },
+  "camera": {
+    "horizon_ratio": 0.2028,
+    "fov_deg": 70,
+    "offset": {
+      "x": 0.0,
+      "y": 1.7,
+      "z": 4.5
+    },
+    "pitch_deg": -8,
+    "subject_screen_ratio": 0.18,
+    "layer_ratios": {
+      "far": 0.05,
+      "mid": 0.137,
+      "near": 0.262
+    }
+  },
+  "ui": {
+    "hud_area_ratio": 0.0172,
+    "safe_margin_ratio": 0.035,
+    "accent_hex": "#88adc9",
+    "accent_source": "cluster",
+    "minimalism": "high"
+  },
+  "frame_stats": [
+    {
+      "index": 1,
+      "horizon_ratio": 0.1972,
+      "luminance_mean": 72.38,
+      "saturation_mean": 0.3128,
+      "contrast_ratio": 8.66,
+      "shadow_hex": "#3e5a37",
+      "sky_hex": "#d6efeb",
+      "ground_hex": "#658b42"
+    },
+    {
+      "index": 2,
+      "horizon_ratio": 0.2028,
+      "luminance_mean": 63.85,
+      "saturation_mean": 0.2769,
+      "contrast_ratio": 4.43,
+      "shadow_hex": "#506058",
+      "sky_hex": "#98aeb5",
+      "ground_hex": "#9ab15e"
+    },
+    {
+      "index": 3,
+      "horizon_ratio": 0.25,
+      "luminance_mean": 66.96,
+      "saturation_mean": 0.3301,
+      "contrast_ratio": 4.27,
+      "shadow_hex": "#576261",
+      "sky_hex": "#88abc4",
+      "ground_hex": "#95c256"
+    }
+  ],
+  "signature": {
+    "palette": [
+      {
+        "role": "sky",
+        "hex": "#d7efea",
+        "share": 0.1248
+      },
+      {
+        "role": "foliage",
+        "hex": "#86a55c",
+        "share": 0.2427
+      },
+      {
+        "role": "terrain",
+        "hex": "#9ec655",
+        "share": 0.1471
+      },
+      {
+        "role": "accent",
+        "hex": "#88adc9",
+        "share": 0.1122
+      },
+      {
+        "role": "highlight",
+        "hex": "#dfe2cd",
+        "share": 0.0964
+      },
+      {
+        "role": "shadow",
+        "hex": "#4c5f50",
+        "share": 0.1564
+      },
+      {
+        "role": "haze",
+        "hex": "#969c8e",
+        "share": 0.1202
+      }
+    ],
+    "luminance_mean": 66.96,
+    "saturation_mean": 0.3128,
+    "contrast_ratio": 7.22,
+    "lum_hist16": [
+      0.0,
+      0.0001,
+      0.0005,
+      0.0016,
+      0.0062,
+      0.0137,
+      0.0775,
+      0.0725,
+      0.0646,
+      0.0755,
+      0.1418,
+      0.2538,
+      0.1309,
+      0.0549,
+      0.0362,
+      0.0702
+    ],
+    "regions": {
+      "sky": "#a7c3cc",
+      "mid": "#879976",
+      "ground": "#87aa52"
+    }
+  },
+  "docs": {
+    "look.md": "# Look — material & shader rules\n\nDerived from 3 reference frames of **Splatoon 3**\n(style family: `temperate-grassland`). Numbers are measured, not invented;\nre-measure after changes with `scripts/measure.py`.\n\n## 1. Palette targets\n\n| role | hex | share | L* | chroma | where it lives |\n| --- | --- | --- | --- | --- | --- |\n| sky | `#d7efea` | 12% | 93 | 9 | upper band, gradient base |\n| foliage | `#86a55c` | 24% | 64 | 41 | grass and canopy mid tones |\n| terrain | `#9ec655` | 15% | 75 | 60 | ground plane, rock, path |\n| accent | `#88adc9` | 11% | 69 | 19 | HUD marks, luminous props |\n| highlight | `#dfe2cd` | 10% | 89 | 11 | sun-lit edges, bloom core |\n| shadow | `#4c5f50` | 16% | 38 | 12 | form shadows, contact areas |\n| haze | `#969c8e` | 12% | 63 | 8 | distance fog, horizon band |\n\n- The image sits at **L* 67** on average (`p05 41` / `p50 70` / `p95 80`).\n  Keep the midtone mass in that band; do not crush it with a global multiply.\n- Mean saturation **0.31** (p10 0.09, p90 0.58). Colour is carried by\n  local hue shifts, not by global saturation boosts.\n- Absolute white for highlights: `#dfe2cd` — bloom and speculars clamp here, never pure `#ffffff`.\n- Darkest meaningful tone: `#4c5f50` (shadow temperature ≈ 7157 K, i.e. cool/blue-leaning\n  relative to the key light). Shadows shift **toward `#d7efea` and away from black**.\n\n## 2. Shading model\n\n- **Cel banding: 4 steps** across the lit hemisphere. Implement as a stepped\n  `dot(N, L)` ramp, not as a texture: `t = floor(t * 4) / (4 - 1)`,\n  then smooth only the terminator with a 2-3 px equivalent of `smoothstep`.\n- **Shadow softness 0.74** — terminators are soft; hard 1-bit cel outlines are wrong for this look.\n- **Rim light strength 0.56** on silhouettes facing away from the key, tinted with\n  `#969c8e` at 30-50% opacity.\n- **Key direction** ≈ 45° azimuth (0 = straight ahead). Keep one dominant key;\n  fill comes from the sky colour `#d7efea`.\n- **Bloom threshold 0.66** of the luma range, **strength 0.49**.\n  Bloom only the highlight/sky boundary; the ground plane must stay clean.\n- **Local contrast 0.90** (measured global contrast ratio ≈ 7.2:1).\n  Prefer gentle S-curve grading over strong vignettes.\n\n## 3. Atmospheric perspective (the signature move)\n\n- Horizon sits at **20%** of frame height; haze colour `#969c8e`.\n- **Haze strength 0.61**: distance fog is present but light — far geometry keeps\n  readable silhouettes. Fade factor by depth: `f = 1 - exp(-d * 0.213)`.\n- Depth layers measured (detail energy): far **5%**, mid **14%**,\n  near **26%**. Distant layers lose saturation and contrast before they lose luminance.\n- Rule: **far = low chroma + high value**, **near = higher chroma + darker shadows**. Never draw a far ridge at\n  the same saturation as the foreground.\n\n## 4. Material recipes\n\n- **Grass / ground**: base `#86a55c`, lit side toward `#9ec655`, shadowed clumps toward\n  `#4c5f50`. Break the surface with 2-3 chromatic steps, not with noise; add wind only in the near\n  third of the frame.\n- **Rock**: `#9ec655` desaturated 10-15%, top faces pick up `#dfe2cd`, undersides fall to\n  `#4c5f50`.\n- **Water**: hue between `#d7efea` and `#9ec655`, high roughness variance, foam only near\n  intersections.\n- **Luminous props** (shrine, HUD, malice): `#88adc9` with bloom at threshold 0.66.\n  This is the only place saturated colour is allowed to dominate a small area.\n\n## 5. Post\n\n1. Render with the 4-band ramp.\n2. Apply distance fog toward `#969c8e`.\n3. Bloom at 0.66 / 0.49.\n4. Gentle grade: lift shadows toward `#4c5f50`, keep highlights under `#dfe2cd`.\n5. Optional 0.5-1.0 px chromatic aberration at frame edges only; vignette ≤ 5%.\n\n## 6. Don't\n\n- Don't crush blacks to `#000` or push whites to `#fff`.\n- Don't apply uniform saturation; hue separation does the work.\n- Don't outline objects with black — silhouettes are separated by value and haze instead.\n- Don't let the HUD use more than the accent colour above; see `ui.md`.\n",
+    "camera.md": "# Camera — framing rules\n\n- **FOV ≈ 70°** horizontal. Wider than 80° flattens the mountains; narrower than 60° turns the\n  scene into a corridor. Keep it in 65-75°.\n- **Third-person rig**: target offset `(x 0.0, y 1.7, z 4.5)`,\n  pitch **-8°**. The camera looks slightly down so the ground plane owns the lower half.\n- **Horizon at 20% of frame height** (measured). Compose the sky band to\n  20%, the horizon band to 42%-60%,\n  foreground ground to the bottom 22%.\n- **Depth layers**: far 5%, mid 14%,\n  near 26% of visual detail energy. Every frame should read as three planes:\n  a hazed silhouette, a readable middle, a detailed foreground.\n- **Subject scale**: character occupies ~18% of frame height, placed on the\n  lower-left or lower-right third — never dead centre unless it is a story beat.\n- **Height**: camera eye ~1.7 m, looking at terrain that rises into the distance; keep the far ridge line\n  inside the upper third.\n- Near plane 0.1 m, far plane ≥ 2000 m so the fog curve has room.\n- For cutaways: tilt to keep the horizon stable; the horizon line is the anchor, not the subject.\n",
+    "ui.md": "# UI — HUD rules\n\n- **HUD footprint 2%** of the frame; minimalism is `high`.\n  If the HUD covers more than ~5% of the frame, it is not this style.\n- **Safe margin 4%** on every edge. Nothing anchors closer.\n- **Accent colour `#88adc9`** (source: `cluster`). Use it for one thing at a time:\n  hearts/health, stamina, or an objective marker — not two of them in the same corner.\n- **Icon language**: rounded, single-weight, no gradients inside icons; a thin `#dfe2cd` outline\n  keeps them legible over grass and sky.\n- **Health row**: top-left, icon height ≈ 2.2% of frame height, 0.4% gaps, max one row.\n- **Gauges**: bottom-centre, radius ≈ 3.5% of frame width, arc stroke 3-4 px, fill colour = accent.\n- **Typography**: sentence case, 12-16 px equivalent, `#dfe2cd` at 85% opacity, no drop shadows\n  heavier than 1 px.\n- **Motion**: fade in over 150-250 ms, never bounce. HUD is present only when it changes state.\n"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "skill": "splatoon-3-character",
+  "mode": "character",
+  "game": "Splatoon 3",
+  "character": "Inkling",
+  "verified_at": "2026-12-09T06:46:44+00:00",
+  "passed": true,
+  "score": 88.4,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.5,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 6.14,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 6.66,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.15,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.24,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 7.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.5,
+    "palette": {
+      "skin_lit": {
+        "target": "#4363bc",
+        "render": "#465fae",
+        "de": 6.14
+      },
+      "skin_shadow": {
+        "target": "#022a86",
+        "render": "#283c8b",
+        "de": 12.41
+      },
+      "hair": {
+        "target": "#1c3288",
+        "render": "#283c8b",
+        "de": 6.66
+      },
+      "outfit_primary": {
+        "target": "#d1bfb1",
+        "render": "#ccbbaf",
+        "de": 2.04
+      },
+      "outfit_secondary": {
+        "target": "#4c67b6",
+        "render": "#465fae",
+        "de": 3.12
+      },
+      "trim_accent": {
+        "target": "#0130c6",
+        "render": "#1635bc",
+        "de": 8.93
+      },
+      "eye_accent": {
+        "target": "#071c4d",
+        "render": "#2b345e",
+        "de": 13.2
+      }
+    },
+    "skin_de": 6.14,
+    "hair_de": 6.66,
+    "head_to_body_render": 5.57,
+    "head_to_body_target": 5.42,
+    "head_to_body_err": 0.15,
+    "shoulder_render": 1.24,
+    "shoulder_target": 1.48,
+    "shoulder_err": 0.24,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      18.8,
+      77.1
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 7.0,
+      "coverage": 0.49,
+      "tone": "#413935"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 7.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.3626999855041504
+      },
+      {
+        "hex": "#465fae",
+        "share": 0.22120000422000885
+      },
+      {
+        "hex": "#ccbbaf",
+        "share": 0.1371999979019165
+      },
+      {
+        "hex": "#848190",
+        "share": 0.05959999933838844
+      },
+      {
+        "hex": "#a79d9e",
+        "share": 0.051500000059604645
+      },
+      {
+        "hex": "#283c8b",
+        "share": 0.04309999942779541
+      },
+      {
+        "hex": "#ececec",
+        "share": 0.033900000154972076
+      },
+      {
+        "hex": "#464047",
+        "share": 0.0284000001847744
+      },
+      {
+        "hex": "#737eb7",
+        "share": 0.023099999874830246
+      },
+      {
+        "hex": "#2b345e",
+        "share": 0.015599999576807022
+      },
+      {
+        "hex": "#434f8b",
+        "share": 0.015300000086426735
+      },
+      {
+        "hex": "#1635bc",
+        "share": 0.008500000461935997
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 5.42,
+    "outline": {
+      "present": true,
+      "thickness_px": 7.0,
+      "thickness_ratio": 0.0202,
+      "tone_hex": "#856360",
+      "tint": "tinted",
+      "frames_with_outline": 2,
+      "hull_scale": 1.0283
+    },
+    "palette": {
+      "skin_lit": "#4363bc",
+      "skin_shadow": "#022a86",
+      "hair": "#1c3288",
+      "outfit_primary": "#d1bfb1",
+      "outfit_secondary": "#4c67b6",
+      "trim_accent": "#0130c6",
+      "eye_accent": "#071c4d"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/splatoon-3-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "0efd316ba6004661ecdf3b7aac01c3ba52d92143b99120002947cf25b2817c79",
+    "elapsed_ms": 1852
+  },
+  "harness": {
+    "game": "Splatoon 3",
+    "character": "Inkling",
+    "slug": "splatoon-3-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 5.42,
+    "shoulder_head_ratio": 1.476,
+    "cel_bands": 4,
+    "outline": 0.031000000000000003,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#4363bc",
+      "skin_shadow": "#022a86",
+      "hair": "#1c3288",
+      "outfit_primary": "#d1bfb1",
+      "outfit_secondary": "#4c67b6",
+      "trim_accent": "#0130c6",
+      "eye_accent": "#071c4d"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "game": "Animal Crossing: New Horizons",
+    "character": "Isabelle",
+    "slug": "animal-crossing-nh-character",
+    "generated_at": "2026-12-09T06:43:51+00:00"
+  },
+  "key": {
+    "azimuth_deg": 45,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#fec61d",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#ff4762",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#f3f0e7",
+    "strength": 0.9,
+    "width": 0.42,
+    "side": "right"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 2,
+    "softness": 0.055,
+    "shadow_hex": "#ff4762"
+  },
+  "outline": {
+    "color": "#3f3732",
+    "thickness_ratio": 0.0139,
+    "enabled": true
+  },
+  "background": {
+    "top": "#f7f4ee",
+    "bottom": "#dbd6ce"
+  },
+  "palette": {
+    "skin_lit": "#fec61d",
+    "skin_shadow": "#ff4762",
+    "hair": "#ffe926",
+    "outfit_primary": "#f5f2ca",
+    "outfit_secondary": "#fffe8d",
+    "trim_accent": "#ffe225",
+    "eye_accent": "#922c3a"
+  },
+  "proportions": {
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "segment_ratios": {
+      "head": 0.1539,
+      "torso": 0.433,
+      "legs": 0.4131
+    },
+    "silhouette_margin": {
+      "top": 0.0667,
+      "bottom": 0.0396,
+      "left": 0.3166,
+      "right": 0.3111
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 844
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 5.39,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 932
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.82,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      }
+    ],
+    "geometry_frames": [
+      "frame-04.png",
+      "frame-05.png",
+      "frame-03.png",
+      "frame-06.png",
+      "frame-01.png",
+      "frame-02.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#fec61d",
+      "skin_shadow": "#ff4762",
+      "hair": "#ffe926",
+      "outfit_primary": "#f5f2ca",
+      "outfit_secondary": "#fffe8d",
+      "trim_accent": "#ffe225",
+      "eye_accent": "#922c3a"
+    },
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0139,
+      "tone_hex": "#3f3732"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#f3f0e7",
+      "side": "right"
+    }
+  }
+}

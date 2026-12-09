@@ -1,0 +1,474 @@
+{
+  "meta": {
+    "game": "Kirby and the Forgotten Land",
+    "slug": "kirby-forgotten-land",
+    "generated_at": "2026-12-09T06:44:33+00:00",
+    "extractor_version": "1.0.0",
+    "method": "CIELAB k-means (k=7) + region statistics over normalised 1280x720 frames",
+    "frames_total": 6,
+    "frames_used": 5,
+    "variant_frames": [
+      5
+    ],
+    "style_family": "temperate-grassland",
+    "palette_frames": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "sources": [
+      {
+        "index": 1,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/f/fd/SSBU_Kirby_Treasure_Chest.png/revision/latest?cb=20180612181931",
+        "file": "frames/frame-01.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.7373,
+        "caption": "File:SSBU Kirby Treasure Chest.png"
+      },
+      {
+        "index": 2,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/5/5e/TotK_Seres_Scablands.png/revision/latest?cb=20210621214254",
+        "file": "frames/frame-02.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.4889,
+        "caption": "File:TotK Seres Scablands.png"
+      },
+      {
+        "index": 3,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/9/9e/Capture_d%27%C3%A9cran_2023-10-05_202507.png/revision/latest?cb=20231006144444",
+        "file": "frames/frame-05.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.4178,
+        "caption": "File:Capture d'écran 2023-10-05 202507.png"
+      },
+      {
+        "index": 4,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/8/8c/BotW_Trilby_Plain_Korok.png/revision/latest?cb=20220803021254",
+        "file": "frames/frame-04.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.3823,
+        "caption": "File:BotW Trilby Plain Korok.png"
+      },
+      {
+        "index": 6,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/d/dc/BotW_Millennio_Sandbar_Korok.png/revision/latest?cb=20220809043232",
+        "file": "frames/frame-06.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.2813,
+        "caption": "File:BotW Millennio Sandbar Korok.png"
+      }
+    ]
+  },
+  "style_summary": {
+    "time_of_day": "day",
+    "weather": "clear",
+    "look": "stylised painterly realism, soft cel banding, strong aerial perspective",
+    "family": "temperate-grassland",
+    "keywords": [
+      "open-air",
+      "soft cel shading",
+      "aerial perspective",
+      "luminescent accents",
+      "minimal HUD"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#95b3b7",
+      "rgb": [
+        149.3,
+        179.1,
+        183.0
+      ],
+      "lab": [
+        70.94,
+        -9.26,
+        -5.4
+      ],
+      "share": 0.2318,
+      "chroma": 10.72,
+      "hue": 210.3,
+      "row": 0.359,
+      "role": "sky"
+    },
+    {
+      "hex": "#556748",
+      "rgb": [
+        84.5,
+        102.7,
+        72.3
+      ],
+      "lab": [
+        41.26,
+        -13.11,
+        14.97
+      ],
+      "share": 0.2211,
+      "chroma": 19.9,
+      "hue": 131.2,
+      "row": 0.698,
+      "role": "foliage"
+    },
+    {
+      "hex": "#91b553",
+      "rgb": [
+        145.3,
+        180.6,
+        83.3
+      ],
+      "lab": [
+        69.15,
+        -27.61,
+        45.15
+      ],
+      "share": 0.0887,
+      "chroma": 52.92,
+      "hue": 121.4,
+      "row": 0.833,
+      "role": "terrain"
+    },
+    {
+      "hex": "#bea350",
+      "rgb": [
+        190.0,
+        163.0,
+        80.0
+      ],
+      "lab": [
+        67.82,
+        -0.24,
+        46.07
+      ],
+      "share": 0.0295,
+      "chroma": 46.07,
+      "hue": 71.3,
+      "row": 0.35,
+      "role": "accent"
+    },
+    {
+      "hex": "#dee5c5",
+      "rgb": [
+        222.0,
+        229.0,
+        197.0
+      ],
+      "lab": [
+        89.67,
+        -7.81,
+        14.83
+      ],
+      "share": 0.1455,
+      "chroma": 16.76,
+      "hue": 123.5,
+      "row": 0.282,
+      "role": "highlight"
+    },
+    {
+      "hex": "#4c5543",
+      "rgb": [
+        76.0,
+        85.0,
+        67.0
+      ],
+      "lab": [
+        34.88,
+        -7.34,
+        9.33
+      ],
+      "share": 0.0691,
+      "chroma": 11.87,
+      "hue": 106.3,
+      "row": 0.361,
+      "role": "shadow"
+    },
+    {
+      "hex": "#b4b887",
+      "rgb": [
+        180.0,
+        184.1,
+        134.6
+      ],
+      "lab": [
+        73.39,
+        -9.59,
+        24.75
+      ],
+      "share": 0.1672,
+      "chroma": 26.55,
+      "hue": 111.2,
+      "row": 0.574,
+      "role": "haze"
+    }
+  ],
+  "luminance": {
+    "mean": 60.6,
+    "p05": 33.23,
+    "p50": 67.27,
+    "p95": 84.68,
+    "contrast_ratio": 12.01,
+    "hist16": [
+      0.0009,
+      0.0067,
+      0.0163,
+      0.0251,
+      0.0344,
+      0.0619,
+      0.0685,
+      0.0579,
+      0.0685,
+      0.0715,
+      0.1208,
+      0.1662,
+      0.1376,
+      0.0795,
+      0.064,
+      0.0201
+    ]
+  },
+  "saturation": {
+    "mean": 0.281,
+    "p10": 0.0945,
+    "p90": 0.4331,
+    "hist10": [
+      0.1069,
+      0.2204,
+      0.2576,
+      0.1937,
+      0.1239,
+      0.0558,
+      0.0218,
+      0.0118,
+      0.0063,
+      0.0017
+    ]
+  },
+  "regions": {
+    "sky": {
+      "hex": "#a4bcb4",
+      "lab": [
+        74.37,
+        -9.73,
+        1.4
+      ],
+      "luminance": 182.55
+    },
+    "mid": {
+      "hex": "#9ba57e",
+      "lab": [
+        65.9,
+        -10.42,
+        18.99
+      ],
+      "luminance": 159.67
+    },
+    "ground": {
+      "hex": "#747f61",
+      "lab": [
+        51.52,
+        -9.55,
+        14.83
+      ],
+      "luminance": 122.41
+    }
+  },
+  "atmosphere": {
+    "horizon_ratio": 0.3625,
+    "haze_strength": 0.2822,
+    "haze_color": "#a4bcb4",
+    "horizon_color": "#9ba57e",
+    "depth_layers": {
+      "far": 0.076,
+      "mid": 0.158,
+      "near": 0.281
+    },
+    "depth_band_energy": [
+      1.183,
+      2.449,
+      4.362,
+      3.931,
+      3.605
+    ]
+  },
+  "shadow": {
+    "hex": "#4c5543",
+    "lab": [
+      34.88,
+      -7.34,
+      9.33
+    ],
+    "temperature_k": 5409
+  },
+  "highlight": {
+    "hex": "#dee5c5",
+    "lab": [
+      89.67,
+      -7.81,
+      14.83
+    ]
+  },
+  "lighting": {
+    "key_azimuth_deg": 315,
+    "cel_bands": 5,
+    "rim_strength": 0.596,
+    "bloom_threshold": 0.694,
+    "bloom_strength": 0.363,
+    "shadow_softness": 0.613,
+    "contrast": 1.0
+  },
+  "camera": {
+    "horizon_ratio": 0.3625,
+    "fov_deg": 70,
+    "offset": {
+      "x": 0.0,
+      "y": 1.7,
+      "z": 4.5
+    },
+    "pitch_deg": -8,
+    "subject_screen_ratio": 0.18,
+    "layer_ratios": {
+      "far": 0.076,
+      "mid": 0.158,
+      "near": 0.281
+    }
+  },
+  "ui": {
+    "hud_area_ratio": 0.0138,
+    "safe_margin_ratio": 0.035,
+    "accent_hex": "#bea350",
+    "accent_source": "hud",
+    "minimalism": "high"
+  },
+  "frame_stats": [
+    {
+      "index": 1,
+      "horizon_ratio": 0.3625,
+      "luminance_mean": 60.6,
+      "saturation_mean": 0.2992,
+      "contrast_ratio": 15.91,
+      "shadow_hex": "#262118",
+      "sky_hex": "#9db3be",
+      "ground_hex": "#605742"
+    },
+    {
+      "index": 2,
+      "horizon_ratio": 0.3569,
+      "luminance_mean": 72.99,
+      "saturation_mean": 0.173,
+      "contrast_ratio": 5.03,
+      "shadow_hex": "#616a54",
+      "sky_hex": "#cfdbce",
+      "ground_hex": "#98a28d"
+    },
+    {
+      "index": 3,
+      "horizon_ratio": null,
+      "luminance_mean": 58.96,
+      "saturation_mean": 0.281,
+      "contrast_ratio": 5.9,
+      "shadow_hex": "#435036",
+      "sky_hex": "#94af9e",
+      "ground_hex": "#516143"
+    },
+    {
+      "index": 4,
+      "horizon_ratio": 0.3653,
+      "luminance_mean": 74.73,
+      "saturation_mean": 0.2179,
+      "contrast_ratio": 2.85,
+      "shadow_hex": "#878c7c",
+      "sky_hex": "#98b6cb",
+      "ground_hex": "#adaf99"
+    },
+    {
+      "index": 6,
+      "horizon_ratio": null,
+      "luminance_mean": 57.29,
+      "saturation_mean": 0.3974,
+      "contrast_ratio": 7.56,
+      "shadow_hex": "#2b442f",
+      "sky_hex": "#9eba8f",
+      "ground_hex": "#4f713b"
+    }
+  ],
+  "signature": {
+    "palette": [
+      {
+        "role": "sky",
+        "hex": "#95b3b7",
+        "share": 0.2318
+      },
+      {
+        "role": "foliage",
+        "hex": "#556748",
+        "share": 0.2211
+      },
+      {
+        "role": "terrain",
+        "hex": "#91b553",
+        "share": 0.0887
+      },
+      {
+        "role": "accent",
+        "hex": "#bea350",
+        "share": 0.0295
+      },
+      {
+        "role": "highlight",
+        "hex": "#dee5c5",
+        "share": 0.1455
+      },
+      {
+        "role": "shadow",
+        "hex": "#4c5543",
+        "share": 0.0691
+      },
+      {
+        "role": "haze",
+        "hex": "#b4b887",
+        "share": 0.1672
+      }
+    ],
+    "luminance_mean": 60.6,
+    "saturation_mean": 0.281,
+    "contrast_ratio": 12.01,
+    "lum_hist16": [
+      0.0009,
+      0.0067,
+      0.0163,
+      0.0251,
+      0.0344,
+      0.0619,
+      0.0685,
+      0.0579,
+      0.0685,
+      0.0715,
+      0.1208,
+      0.1662,
+      0.1376,
+      0.0795,
+      0.064,
+      0.0201
+    ],
+    "regions": {
+      "sky": "#a4bcb4",
+      "mid": "#9ba57e",
+      "ground": "#747f61"
+    }
+  },
+  "docs": {
+    "look.md": "# Look — material & shader rules\n\nDerived from 5 reference frames of **Kirby and the Forgotten Land**\n(style family: `temperate-grassland`). Numbers are measured, not invented;\nre-measure after changes with `scripts/measure.py`.\n\n## 1. Palette targets\n\n| role | hex | share | L* | chroma | where it lives |\n| --- | --- | --- | --- | --- | --- |\n| sky | `#95b3b7` | 23% | 71 | 11 | upper band, gradient base |\n| foliage | `#556748` | 22% | 41 | 20 | grass and canopy mid tones |\n| terrain | `#91b553` | 9% | 69 | 53 | ground plane, rock, path |\n| accent | `#bea350` | 3% | 68 | 46 | HUD marks, luminous props |\n| highlight | `#dee5c5` | 15% | 90 | 17 | sun-lit edges, bloom core |\n| shadow | `#4c5543` | 7% | 35 | 12 | form shadows, contact areas |\n| haze | `#b4b887` | 17% | 73 | 27 | distance fog, horizon band |\n\n- The image sits at **L* 61** on average (`p05 33` / `p50 67` / `p95 85`).\n  Keep the midtone mass in that band; do not crush it with a global multiply.\n- Mean saturation **0.28** (p10 0.09, p90 0.43). Colour is carried by\n  local hue shifts, not by global saturation boosts.\n- Absolute white for highlights: `#dee5c5` — bloom and speculars clamp here, never pure `#ffffff`.\n- Darkest meaningful tone: `#4c5543` (shadow temperature ≈ 5409 K, i.e. cool/blue-leaning\n  relative to the key light). Shadows shift **toward `#95b3b7` and away from black**.\n\n## 2. Shading model\n\n- **Cel banding: 5 steps** across the lit hemisphere. Implement as a stepped\n  `dot(N, L)` ramp, not as a texture: `t = floor(t * 5) / (5 - 1)`,\n  then smooth only the terminator with a 2-3 px equivalent of `smoothstep`.\n- **Shadow softness 0.61** — terminators are soft; hard 1-bit cel outlines are wrong for this look.\n- **Rim light strength 0.60** on silhouettes facing away from the key, tinted with\n  `#b4b887` at 30-50% opacity.\n- **Key direction** ≈ 315° azimuth (0 = straight ahead). Keep one dominant key;\n  fill comes from the sky colour `#95b3b7`.\n- **Bloom threshold 0.69** of the luma range, **strength 0.36**.\n  Bloom only the highlight/sky boundary; the ground plane must stay clean.\n- **Local contrast 1.00** (measured global contrast ratio ≈ 12.0:1).\n  Prefer gentle S-curve grading over strong vignettes.\n\n## 3. Atmospheric perspective (the signature move)\n\n- Horizon sits at **36%** of frame height; haze colour `#b4b887`.\n- **Haze strength 0.28**: distance fog is present but light — far geometry keeps\n  readable silhouettes. Fade factor by depth: `f = 1 - exp(-d * 0.099)`.\n- Depth layers measured (detail energy): far **8%**, mid **16%**,\n  near **28%**. Distant layers lose saturation and contrast before they lose luminance.\n- Rule: **far = low chroma + high value**, **near = higher chroma + darker shadows**. Never draw a far ridge at\n  the same saturation as the foreground.\n\n## 4. Material recipes\n\n- **Grass / ground**: base `#556748`, lit side toward `#91b553`, shadowed clumps toward\n  `#4c5543`. Break the surface with 2-3 chromatic steps, not with noise; add wind only in the near\n  third of the frame.\n- **Rock**: `#91b553` desaturated 10-15%, top faces pick up `#dee5c5`, undersides fall to\n  `#4c5543`.\n- **Water**: hue between `#95b3b7` and `#91b553`, high roughness variance, foam only near\n  intersections.\n- **Luminous props** (shrine, HUD, malice): `#bea350` with bloom at threshold 0.69.\n  This is the only place saturated colour is allowed to dominate a small area.\n\n## 5. Post\n\n1. Render with the 5-band ramp.\n2. Apply distance fog toward `#b4b887`.\n3. Bloom at 0.69 / 0.36.\n4. Gentle grade: lift shadows toward `#4c5543`, keep highlights under `#dee5c5`.\n5. Optional 0.5-1.0 px chromatic aberration at frame edges only; vignette ≤ 5%.\n\n## 6. Don't\n\n- Don't crush blacks to `#000` or push whites to `#fff`.\n- Don't apply uniform saturation; hue separation does the work.\n- Don't outline objects with black — silhouettes are separated by value and haze instead.\n- Don't let the HUD use more than the accent colour above; see `ui.md`.\n",
+    "camera.md": "# Camera — framing rules\n\n- **FOV ≈ 70°** horizontal. Wider than 80° flattens the mountains; narrower than 60° turns the\n  scene into a corridor. Keep it in 65-75°.\n- **Third-person rig**: target offset `(x 0.0, y 1.7, z 4.5)`,\n  pitch **-8°**. The camera looks slightly down so the ground plane owns the lower half.\n- **Horizon at 36% of frame height** (measured). Compose the sky band to\n  20%, the horizon band to 42%-60%,\n  foreground ground to the bottom 22%.\n- **Depth layers**: far 8%, mid 16%,\n  near 28% of visual detail energy. Every frame should read as three planes:\n  a hazed silhouette, a readable middle, a detailed foreground.\n- **Subject scale**: character occupies ~18% of frame height, placed on the\n  lower-left or lower-right third — never dead centre unless it is a story beat.\n- **Height**: camera eye ~1.7 m, looking at terrain that rises into the distance; keep the far ridge line\n  inside the upper third.\n- Near plane 0.1 m, far plane ≥ 2000 m so the fog curve has room.\n- For cutaways: tilt to keep the horizon stable; the horizon line is the anchor, not the subject.\n",
+    "ui.md": "# UI — HUD rules\n\n- **HUD footprint 1%** of the frame; minimalism is `high`.\n  If the HUD covers more than ~5% of the frame, it is not this style.\n- **Safe margin 4%** on every edge. Nothing anchors closer.\n- **Accent colour `#bea350`** (source: `hud`). Use it for one thing at a time:\n  hearts/health, stamina, or an objective marker — not two of them in the same corner.\n- **Icon language**: rounded, single-weight, no gradients inside icons; a thin `#dee5c5` outline\n  keeps them legible over grass and sky.\n- **Health row**: top-left, icon height ≈ 2.2% of frame height, 0.4% gaps, max one row.\n- **Gauges**: bottom-centre, radius ≈ 3.5% of frame width, arc stroke 3-4 px, fill colour = accent.\n- **Typography**: sentence case, 12-16 px equivalent, `#dee5c5` at 85% opacity, no drop shadows\n  heavier than 1 px.\n- **Motion**: fade in over 150-250 ms, never bounce. HUD is present only when it changes state.\n"
+  }
+}

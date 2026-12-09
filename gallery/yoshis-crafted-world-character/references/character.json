@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "game": "Yoshi's Crafted World",
+    "character": "Yoshi",
+    "slug": "yoshis-crafted-world-character",
+    "generated_at": "2026-12-09T06:46:15+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 5,
+    "frames_used": 5,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-04.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/1/1b/FULL_HD_Yoshi_Artwork.jpg/revision/latest?cb=20210512014831",
+        "page_url": "https://mario.fandom.com/wiki/File%3AFULL_HD_Yoshi_Artwork.jpg",
+        "caption": "File:FULL HD Yoshi Artwork.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 584,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.1524,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/7/74/Yoshi%27s_cookie_artwork.jpg/revision/latest?cb=20260323040233",
+        "page_url": "https://mario.fandom.com/wiki/File%3AYoshi%27s_cookie_artwork.jpg",
+        "caption": "File:Yoshi's cookie artwork.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 836,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3609,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-03.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/c/ce/Yoshi_artwork_2022.png/revision/latest?cb=20230522193958",
+        "page_url": "https://mario.fandom.com/wiki/File%3AYoshi_artwork_2022.png",
+        "caption": "File:Yoshi artwork 2022.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 960,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.4442,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/9/95/Yoshi_MSS_artwork.jpg/revision/latest?cb=20260327141933",
+        "page_url": "https://mario.fandom.com/wiki/File%3AYoshi_MSS_artwork.jpg",
+        "caption": "File:Yoshi MSS artwork.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 956,
+        "head_to_body": 6.78,
+        "ratio_valid": true,
+        "coverage": 0.2592,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/mario/images/a/a9/Purple_Baby_Yoshi_Artwork_-_New_Super_Mario_Bros._U.png/revision/latest?cb=20120630174836",
+        "page_url": "https://mario.fandom.com/wiki/File%3APurple_Baby_Yoshi_Artwork_-_New_Super_Mario_Bros._U.png",
+        "caption": "File:Purple Baby Yoshi Artwork - New Super Mario Bros. U.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 948,
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "coverage": 0.4325,
+        "background_hex": "#ffffff"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 6.78,
+    "head_height_ratio": 0.1475,
+    "head_width_ratio": 0.681,
+    "shoulder_head_ratio": 0.25,
+    "segment_ratios": {
+      "head": 0.1475,
+      "torso": 0.363,
+      "legs": 0.4895
+    },
+    "silhouette_margin": {
+      "top": 0.0083,
+      "bottom": 0.0042,
+      "left": 0.1,
+      "right": 0.1722
+    },
+    "confidence": 0.0,
+    "per_frame": [
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 584
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 836
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 6.78,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 956
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 948
+      }
+    ],
+    "geometry_frames": [
+      "frame-02.png",
+      "frame-01.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 7.0,
+    "thickness_ratio": 0.0115,
+    "tone_hex": "#596647",
+    "tint": "tinted",
+    "frames_with_outline": 4,
+    "hull_scale": 1.0161
+  },
+  "palette": {
+    "skin_lit": "#f08aaf",
+    "skin_shadow": "#c92377",
+    "hair": "#fa3496",
+    "outfit_primary": "#8f1051",
+    "outfit_secondary": "#b9b5fe",
+    "trim_accent": "#cab102",
+    "eye_accent": "#741845"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#f08aaf",
+      "frames_found": 1,
+      "confidence": 0.5,
+      "sample": [
+        "#f08aaf"
+      ],
+      "source": "face band (median)",
+      "n_px": 9026
+    },
+    "skin_shadow": {
+      "hex": "#c92377",
+      "frames_found": 1,
+      "confidence": 0.5,
+      "sample": [
+        "#c92377"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 9026
+    },
+    "hair": {
+      "hex": "#fa3496",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#fa3496",
+        "#cfd2cd"
+      ],
+      "source": "crown band (median)",
+      "n_px": 5896
+    },
+    "outfit_primary": {
+      "hex": "#8f1051",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#8f1051",
+        "#69e961"
+      ],
+      "source": "torso band (median)",
+      "n_px": 110840
+    },
+    "outfit_secondary": {
+      "hex": "#b9b5fe",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#b9b5fe",
+        "#cbcdca"
+      ],
+      "source": "torso band (median)",
+      "n_px": 110840
+    },
+    "trim_accent": {
+      "hex": "#cab102",
+      "frames_found": 2,
+      "confidence": 1.0,
+      "sample": [
+        "#cab102",
+        "#32ca1c"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 1111
+    },
+    "eye_accent": {
+      "hex": "#741845",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      44.6,
+      58.9,
+      87.5,
+      94.6
+    ],
+    "shadow_lift": 0.657,
+    "shadow_hex": "#c92377"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#ffffff",
+    "side": "left",
+    "frames_with_rim": 2
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#f08aaf",
+      "skin_shadow": "#c92377",
+      "hair": "#fa3496",
+      "outfit_primary": "#8f1051",
+      "outfit_secondary": "#b9b5fe",
+      "trim_accent": "#cab102",
+      "eye_accent": "#741845"
+    },
+    "head_to_body": 6.78,
+    "head_height_ratio": 0.1475,
+    "head_width_ratio": 0.681,
+    "shoulder_head_ratio": 0.25,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0115,
+      "tone_hex": "#596647"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#ffffff",
+      "side": "left"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+:root {
+  /* Animal Crossing: New Horizons — Isabelle character tokens (measured) */
+  --char-skin-lit: #fec61d;
+  --char-skin-shadow: #ff4762;
+  --char-hair: #ffe926;
+  --char-outfit-primary: #f5f2ca;
+  --char-outfit-secondary: #fffe8d;
+  --char-trim-accent: #ffe225;
+  --char-eye-accent: #922c3a;
+
+  --char-outline: #3f3732;
+  --char-outline-width: 3.0px;
+  --char-rim: #f3f0e7;
+  --char-bg-top: #f7f4ee;
+  --char-bg-bottom: #dbd6ce;
+
+  --char-head-to-body: 6.50;
+  --char-shoulder-ratio: 1.11;
+  --char-cel-bands: 4;
+}

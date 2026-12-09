@@ -1,0 +1,23 @@
+:root {
+  /* Super Mario Odyssey — measured palette tokens */
+  --style-sky: #bfe3dd;
+  --style-haze: #94c4d6;
+  --style-foliage: #8cbe55;
+  --style-terrain: #a5cf8e;
+  --style-shadow: #4e7765;
+  --style-highlight: #e3f3ea;
+  --style-accent: #5e8642;
+  --style-region-sky: #b9dce2;
+  --style-region-mid: #88af8e;
+  --style-region-ground: #7cac4e;
+
+  --style-cel-bands: 3;
+  --style-rim: 0.52;
+  --style-bloom-threshold: 0.76;
+  --style-bloom-strength: 0.51;
+  --style-haze-strength: 0.65;
+  --style-horizon: 0.41;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #bfe3dd 0%, #94c4d6 41%);
+}

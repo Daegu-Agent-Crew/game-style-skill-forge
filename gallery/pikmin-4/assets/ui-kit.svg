@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420">
+  <rect width="840" height="420" rx="16" fill="#2b303a"/>
+  <rect x="16" y="16" width="808" height="388" rx="12" fill="none" stroke="#f4f6f0" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="36" y="54" fill="#f4f6f0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold">Pikmin 4 — UI Kit</text>
+
+  <!-- Health & Stamina Bars -->
+  <text x="36" y="96" fill="#f4f6f0" fill-opacity="0.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">HP / STAMINA GAUGE</text>
+  <rect x="36" y="110" width="340" height="26" rx="13" fill="#2b303a" stroke="#f4f6f0" stroke-width="2"/>
+  <rect x="40" y="114" width="265" height="18" rx="9" fill="#7cc47f"/>
+  <rect x="36" y="148" width="260" height="16" rx="8" fill="#2b303a" stroke="#f4f6f0" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect x="39" y="151" width="195" height="10" rx="5" fill="#99b87c"/>
+
+  <!-- Circular Gauge -->
+  <circle cx="465" cy="140" r="42" fill="none" stroke="#7d938a" stroke-opacity="0.35" stroke-width="10"/>
+  <circle cx="465" cy="140" r="42" fill="none" stroke="#7cc47f" stroke-width="10" stroke-dasharray="198 264" stroke-linecap="round" transform="rotate(-90 465 140)"/>
+  <text x="465" y="145" text-anchor="middle" fill="#f4f6f0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">75%</text>
+
+  <!-- Primary Action Button -->
+  <rect x="560" y="112" width="210" height="52" rx="26" fill="#7cc47f" stroke="#f4f6f0" stroke-width="2.5"/>
+  <text x="665" y="144" text-anchor="middle" fill="#2b303a" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold">START / ACTION</text>
+
+  <!-- 9-Slice Dialogue / Info Panel -->
+  <rect x="36" y="210" width="440" height="164" rx="14" fill="#4a6572" fill-opacity="0.88" stroke="#f4f6f0" stroke-width="2.5"/>
+  <rect x="44" y="218" width="424" height="148" rx="10" fill="none" stroke="#7cc47f" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="60" y="250" fill="#f4f6f0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold">Dialogue / Quest Panel</text>
+  <rect x="60" y="270" width="360" height="12" rx="6" fill="#f4f6f0" fill-opacity="0.55"/>
+  <rect x="60" y="294" width="300" height="12" rx="6" fill="#f4f6f0" fill-opacity="0.38"/>
+  <rect x="60" y="318" width="220" height="12" rx="6" fill="#f4f6f0" fill-opacity="0.28"/>
+
+  <!-- Inventory Item Slots -->
+  <text x="510" y="226" fill="#f4f6f0" fill-opacity="0.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">ITEM SLOTS</text>
+  <rect x="510" y="242" width="76" height="76" rx="12" fill="#4a6572" stroke="#7cc47f" stroke-width="3"/>
+  <rect x="602" y="242" width="76" height="76" rx="12" fill="#4a6572" stroke="#f4f6f0" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="694" y="242" width="76" height="76" rx="12" fill="#4a6572" stroke="#f4f6f0" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="548" cy="280" r="18" fill="#7cc47f"/>
+  <polygon points="640,260 658,296 622,296" fill="#99b87c"/>
+  <rect x="716" y="264" width="32" height="32" rx="6" fill="#f4f6f0" fill-opacity="0.8"/>
+</svg>

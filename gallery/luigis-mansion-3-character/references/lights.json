@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "game": "Luigi's Mansion 3",
+    "character": "Luigi",
+    "slug": "luigis-mansion-3-character",
+    "generated_at": "2026-12-09T06:45:23+00:00"
+  },
+  "key": {
+    "azimuth_deg": 45,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#e7c39d",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#34896b",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#f3f0e7",
+    "strength": 0.9,
+    "width": 0.42,
+    "side": "right"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 3,
+    "softness": 0.055,
+    "shadow_hex": "#34896b"
+  },
+  "outline": {
+    "color": "#3a302c",
+    "thickness_ratio": 0.014,
+    "enabled": true
+  },
+  "background": {
+    "top": "#f8f6f3",
+    "bottom": "#dcd9d4"
+  },
+  "palette": {
+    "skin_lit": "#e7c39d",
+    "skin_shadow": "#34896b",
+    "hair": "#e1c367",
+    "outfit_primary": "#3868a8",
+    "outfit_secondary": "#bb8e6c",
+    "trim_accent": "#d8b053",
+    "eye_accent": "#22503e"
+  },
+  "proportions": {
+    "head_to_body": 6.54,
+    "head_height_ratio": 0.1528,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "segment_ratios": {
+      "head": 0.1528,
+      "torso": 0.4305,
+      "legs": 0.4167
+    },
+    "silhouette_margin": {
+      "top": 0.0667,
+      "bottom": 0.0458,
+      "left": 0.2916,
+      "right": 0.3
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 676
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 844
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 3.18,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 640
+      },
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 928
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 3.19,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      }
+    ],
+    "geometry_frames": [
+      "frame-06.png",
+      "frame-07.png",
+      "frame-05.png",
+      "frame-08.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "head_to_body": 6.54,
+    "head_height_ratio": 0.1528,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.014,
+      "tone_hex": "#3a302c"
+    },
+    "cel_bands": 3,
+    "rim": {
+      "strength": 1.0,
+      "color": "#f3f0e7",
+      "side": "right"
+    }
+  }
+}

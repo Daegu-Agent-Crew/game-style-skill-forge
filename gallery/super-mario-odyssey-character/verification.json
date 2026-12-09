@@ -1,0 +1,251 @@
+{
+  "skill": "super-mario-odyssey-character",
+  "mode": "character",
+  "game": "Super Mario Odyssey",
+  "character": "Mario",
+  "verified_at": "2026-12-09T06:45:06+00:00",
+  "passed": true,
+  "score": 87.8,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.19,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 4.86,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 3.08,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.07,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.03,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 1,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 5.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.19,
+    "palette": {
+      "skin_lit": {
+        "target": "#e7c39d",
+        "render": "#d7bb96",
+        "de": 4.86
+      },
+      "skin_shadow": {
+        "target": "#34896b",
+        "render": "#2d5343",
+        "de": 24.57
+      },
+      "hair": {
+        "target": "#e1c367",
+        "render": "#ddbe68",
+        "de": 3.08
+      },
+      "outfit_primary": {
+        "target": "#3868a8",
+        "render": "#3d6aa5",
+        "de": 3.12
+      },
+      "outfit_secondary": {
+        "target": "#bb8e6c",
+        "render": "#b28d6c",
+        "de": 3.76
+      },
+      "trim_accent": {
+        "target": "#d8b053",
+        "render": "#ddbe68",
+        "de": 7.65
+      },
+      "eye_accent": {
+        "target": "#22503e",
+        "render": "#2d5343",
+        "de": 3.28
+      }
+    },
+    "skin_de": 4.86,
+    "hair_de": 3.08,
+    "head_to_body_render": 6.47,
+    "head_to_body_target": 6.54,
+    "head_to_body_err": 0.07,
+    "shoulder_render": 1.08,
+    "shoulder_target": 1.11,
+    "shoulder_err": 0.03,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 3,
+    "band_positions": [
+      39.6,
+      47.9
+    ],
+    "bands_diff": 1,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 5.0,
+      "coverage": 0.55,
+      "tone": "#4d453f"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 3.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29211c",
+        "share": 0.2824000120162964
+      },
+      {
+        "hex": "#3d6aa5",
+        "share": 0.17430000007152557
+      },
+      {
+        "hex": "#447292",
+        "share": 0.13040000200271606
+      },
+      {
+        "hex": "#b28d6c",
+        "share": 0.11060000211000443
+      },
+      {
+        "hex": "#d7bb96",
+        "share": 0.07370000332593918
+      },
+      {
+        "hex": "#8d8970",
+        "share": 0.07199999690055847
+      },
+      {
+        "hex": "#dedad3",
+        "share": 0.05180000141263008
+      },
+      {
+        "hex": "#564d41",
+        "share": 0.034299999475479126
+      },
+      {
+        "hex": "#ddbe68",
+        "share": 0.032099999487400055
+      },
+      {
+        "hex": "#b0a864",
+        "share": 0.02019999921321869
+      },
+      {
+        "hex": "#38506e",
+        "share": 0.015599999576807022
+      },
+      {
+        "hex": "#2d5343",
+        "share": 0.0024999999441206455
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.54,
+    "outline": {
+      "present": true,
+      "thickness_px": 3.0,
+      "thickness_ratio": 0.014,
+      "tone_hex": "#3a302c",
+      "tint": "tinted",
+      "frames_with_outline": 4,
+      "hull_scale": 1.0196
+    },
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "cel_bands": 3
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/super-mario-odyssey-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "b5f7073aff6e37ec248c4c03922a537934abc7c4ddadb2f956bd4b81501d273d",
+    "elapsed_ms": 1344
+  },
+  "harness": {
+    "game": "Super Mario Odyssey",
+    "character": "Mario",
+    "slug": "super-mario-odyssey-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.54,
+    "shoulder_head_ratio": 1.114,
+    "cel_bands": 4,
+    "outline": 0.0217,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

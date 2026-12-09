@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "game": "Animal Crossing: New Horizons",
+    "character": "Isabelle",
+    "slug": "animal-crossing-nh-character",
+    "generated_at": "2026-12-09T06:43:51+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 6,
+    "frames_used": 6,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-04.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/animal-crossing-nh-character/synthetic-src/synthetic-character-02.png",
+        "caption": "procedural character stand-in 2",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 852,
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "coverage": 0.1256,
+        "background_hex": "#f2efe5"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/animal-crossing-nh-character/synthetic-src/synthetic-character-05.png",
+        "caption": "procedural character stand-in 5",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 852,
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "coverage": 0.1257,
+        "background_hex": "#f3eee5"
+      },
+      {
+        "frame": "frame-03.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/animal-crossing-nh-character/synthetic-src/synthetic-character-01.png",
+        "caption": "procedural character stand-in 1",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 844,
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "coverage": 0.1224,
+        "background_hex": "#f3eee6"
+      },
+      {
+        "frame": "frame-06.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/animal-crossing-nh-character/synthetic-src/synthetic-character-06.png",
+        "caption": "procedural character stand-in 6",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 864,
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "coverage": 0.1297,
+        "background_hex": "#f2eee5"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/animalcrossing/images/6/68/Isabelle_AmF.png/revision/latest?cb=20161008142729",
+        "page_url": "https://animalcrossing.fandom.com/wiki/File%3AIsabelle_AmF.png",
+        "caption": "File:Isabelle AmF.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 932,
+        "head_to_body": 5.39,
+        "ratio_valid": true,
+        "coverage": 0.3931,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/animalcrossing/images/2/22/Isabelle_NH_3.png/revision/latest?cb=20200819122311",
+        "page_url": "https://animalcrossing.fandom.com/wiki/File%3AIsabelle_NH_3.png",
+        "caption": "File:Isabelle NH 3.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 960,
+        "head_to_body": 5.82,
+        "ratio_valid": true,
+        "coverage": 0.4253,
+        "background_hex": "#000000"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "segment_ratios": {
+      "head": 0.1539,
+      "torso": 0.433,
+      "legs": 0.4131
+    },
+    "silhouette_margin": {
+      "top": 0.0667,
+      "bottom": 0.0396,
+      "left": 0.3166,
+      "right": 0.3111
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 844
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 5.39,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 932
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.82,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      }
+    ],
+    "geometry_frames": [
+      "frame-04.png",
+      "frame-05.png",
+      "frame-03.png",
+      "frame-06.png",
+      "frame-01.png",
+      "frame-02.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 3.0,
+    "thickness_ratio": 0.0139,
+    "tone_hex": "#3f3732",
+    "tint": "tinted",
+    "frames_with_outline": 6,
+    "hull_scale": 1.0194
+  },
+  "palette": {
+    "skin_lit": "#fec61d",
+    "skin_shadow": "#ff4762",
+    "hair": "#ffe926",
+    "outfit_primary": "#f5f2ca",
+    "outfit_secondary": "#fffe8d",
+    "trim_accent": "#ffe225",
+    "eye_accent": "#922c3a"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#fec61d",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#fec61d",
+        "#e7c39d",
+        "#e7c39d",
+        "#e7c39d"
+      ],
+      "source": "face band (median)",
+      "n_px": 8144
+    },
+    "skin_shadow": {
+      "hex": "#ff4762",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#ff4762",
+        "#34896b",
+        "#b08c3e",
+        "#bc8e6c"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 8144
+    },
+    "hair": {
+      "hex": "#ffe926",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#ffe926",
+        "#e1c367",
+        "#e1c367",
+        "#e1c367"
+      ],
+      "source": "crown band (median)",
+      "n_px": 6508
+    },
+    "outfit_primary": {
+      "hex": "#f5f2ca",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#f5f2ca",
+        "#3767a7",
+        "#3969a8",
+        "#3665a5"
+      ],
+      "source": "torso band (median)",
+      "n_px": 213060
+    },
+    "outfit_secondary": {
+      "hex": "#fffe8d",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#fffe8d",
+        "#bb8e6c",
+        "#1f3e74",
+        "#6485ae"
+      ],
+      "source": "torso band (median)",
+      "n_px": 213060
+    },
+    "trim_accent": {
+      "hex": "#ffe225",
+      "frames_found": 5,
+      "confidence": 1.0,
+      "sample": [
+        "#ffe225",
+        "#d8b052",
+        "#d8b053",
+        "#d8b052"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 2131
+    },
+    "eye_accent": {
+      "hex": "#922c3a",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      5.4,
+      30.4,
+      30.4,
+      30.4,
+      30.4,
+      41.1,
+      58.9,
+      58.9
+    ],
+    "shadow_lift": 0.709,
+    "shadow_hex": "#ff4762"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#f3f0e7",
+    "side": "right",
+    "frames_with_rim": 6
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#fec61d",
+      "skin_shadow": "#ff4762",
+      "hair": "#ffe926",
+      "outfit_primary": "#f5f2ca",
+      "outfit_secondary": "#fffe8d",
+      "trim_accent": "#ffe225",
+      "eye_accent": "#922c3a"
+    },
+    "head_to_body": 6.5,
+    "head_height_ratio": 0.1539,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0139,
+      "tone_hex": "#3f3732"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#f3f0e7",
+      "side": "right"
+    }
+  }
+}

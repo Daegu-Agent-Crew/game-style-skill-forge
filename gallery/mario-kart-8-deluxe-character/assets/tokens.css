@@ -1,0 +1,20 @@
+:root {
+  /* Mario Kart 8 Deluxe — Princess Peach character tokens (measured) */
+  --char-skin-lit: #e7b220;
+  --char-skin-shadow: #8a431b;
+  --char-hair: #909090;
+  --char-outfit-primary: #eb91b7;
+  --char-outfit-secondary: #362c2c;
+  --char-trim-accent: #f8ca3d;
+  --char-eye-accent: #fede36;
+
+  --char-outline: #654146;
+  --char-outline-width: 6.0px;
+  --char-rim: #fffefe;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 5.12;
+  --char-shoulder-ratio: 1.12;
+  --char-cel-bands: 4;
+}

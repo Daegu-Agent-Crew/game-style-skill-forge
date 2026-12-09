@@ -1,0 +1,364 @@
+{
+  "schema": "game-style-skill-forge/prompts@1",
+  "generator": {
+    "name": "game-style-skill-forge",
+    "version": "1.0.0"
+  },
+  "slug": "yoshis-crafted-world-character",
+  "game": "Yoshi's Crafted World",
+  "character": "Yoshi",
+  "mode": "character",
+  "generated_at": "2026-12-09T06:46:15+00:00",
+  "source": {
+    "lights": "references/lights.json",
+    "character": "references/character.json",
+    "docs": [
+      "references/character.md"
+    ]
+  },
+  "style_lock": {
+    "text": "Yoshi's Crafted World stylised game look; character cel shading measured from reference figures; palette locked to skin_lit #f08aaf, skin_shadow #c92377, hair #fa3496, outfit_primary #8f1051, outfit_secondary #b9b5fe, trim_accent #cab102, eye_accent #741845; 4-band cel ramp for cloth and skin (measured 2 tones, quantised); shadows tinted toward #c92377, never #000000; highlights clamp at #f08aaf, never #ffffff; rim light 1.00 in #ffffff on the left silhouette; proportions 6.78 heads, shoulder width 0.25× head width, key light azimuth 315°; outline #596647 at 1.15% of figure width (7px on a 960px figure), inverted-hull pass, never pure black, never on interior colour breaks.",
+    "keywords": [],
+    "palette_hex": {
+      "skin_lit": "#f08aaf",
+      "skin_shadow": "#c92377",
+      "hair": "#fa3496",
+      "outfit_primary": "#8f1051",
+      "outfit_secondary": "#b9b5fe",
+      "trim_accent": "#cab102",
+      "eye_accent": "#741845"
+    }
+  },
+  "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry",
+  "negative_prompt_3d": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency",
+  "palette_hex": {
+    "skin_lit": "#f08aaf",
+    "skin_shadow": "#c92377",
+    "hair": "#fa3496",
+    "outfit_primary": "#8f1051",
+    "outfit_secondary": "#b9b5fe",
+    "trim_accent": "#cab102",
+    "eye_accent": "#741845"
+  },
+  "constraints": {
+    "game": "Yoshi's Crafted World",
+    "mode": "character",
+    "style_lock": "Yoshi's Crafted World stylised game look; character cel shading measured from reference figures; palette locked to skin_lit #f08aaf, skin_shadow #c92377, hair #fa3496, outfit_primary #8f1051, outfit_secondary #b9b5fe, trim_accent #cab102, eye_accent #741845; 4-band cel ramp for cloth and skin (measured 2 tones, quantised); shadows tinted toward #c92377, never #000000; highlights clamp at #f08aaf, never #ffffff; rim light 1.00 in #ffffff on the left silhouette; proportions 6.78 heads, shoulder width 0.25× head width, key light azimuth 315°; outline #596647 at 1.15% of figure width (7px on a 960px figure), inverted-hull pass, never pure black, never on interior colour breaks.",
+    "palette_hex": {
+      "skin_lit": "#f08aaf",
+      "skin_shadow": "#c92377",
+      "hair": "#fa3496",
+      "outfit_primary": "#8f1051",
+      "outfit_secondary": "#b9b5fe",
+      "trim_accent": "#cab102",
+      "eye_accent": "#741845"
+    },
+    "accent_hex": "#cab102",
+    "cel_bands": 4,
+    "cel_bands_measured": 2,
+    "shadow_hex": "#c92377",
+    "highlight_hex": "#f08aaf",
+    "rim": {
+      "strength": 1.0,
+      "color": "#ffffff",
+      "side": "left"
+    },
+    "outline": {
+      "present": true,
+      "hex": "#596647",
+      "thickness_px": 7.0,
+      "thickness_ratio": 0.0115
+    },
+    "proportions": {
+      "head_to_body": 6.78,
+      "head_height_ratio": 0.1475,
+      "shoulder_head_ratio": 0.25,
+      "segments": {
+        "head": 0.1475,
+        "torso": 0.363,
+        "legs": 0.4895
+      }
+    },
+    "hud": {
+      "area_ratio": 0.03,
+      "safe_margin_ratio": 0.04
+    },
+    "atmosphere": {
+      "horizon_ratio": 0.4,
+      "haze_color": "#e6e6e6",
+      "haze_strength": 0.12
+    },
+    "camera": {
+      "fov_deg": 60,
+      "subject_screen_ratio": 0.2
+    },
+    "lighting": {
+      "key_azimuth_deg": 315,
+      "bloom_threshold": null,
+      "bloom_strength": null
+    }
+  },
+  "provenance": {
+    "hud": "suggested",
+    "environment": "suggested (no environment measurements in a character package)",
+    "bands": "measured (character ramp)",
+    "rim": "measured",
+    "outline": "measured"
+  },
+  "categories": {
+    "character": [
+      {
+        "id": "character.sprite_2d",
+        "kind": "image",
+        "target": "2D full-body sprite",
+        "prompt": "full-body 2D game character sprite, single figure, front view, neutral A-pose, arms slightly away from the body, feet shoulder width, centred with 8% empty margin, 6.78 heads tall (head height = 14.8% of body, shoulders 0.25× head width, segments head 15.0% / torso 36.0% / legs 49.0%), skin #f08aaf lit / #c92377 shadow, hair #fa3496, outfit #8f1051 primary / #b9b5fe secondary, trim #cab102, iris #741845, 4-band soft cel shading lit by a 315° key, shadow steps tinted #c92377 (never black), smallest lit step clamped at #f08aaf, 1.00 rim on the left silhouette in #ffffff, outline #596647 at 1.15% of figure width (7px on a 960px figure), inverted-hull pass, never pure black, never on interior colour breaks, flat even ambient light so the albedo reads, clean transparent background, whole figure visible, production-ready game asset",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry",
+        "params": {
+          "width": 1024,
+          "height": 1024,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "character.sheet_turnaround",
+        "kind": "image",
+        "target": "2D character sheet, front / side / back",
+        "prompt": "character model sheet, exactly three views in one row on a plain neutral background: front view, pure side view (90°), back view (180°), identical scale and identical costume in all three, standing straight, arms down in A-pose, 6.78 heads tall (head height = 14.8% of body, shoulders 0.25× head width, segments head 15.0% / torso 36.0% / legs 49.0%), skin #f08aaf lit / #c92377 shadow, hair #fa3496, outfit #8f1051 primary / #b9b5fe secondary, trim #cab102, iris #741845, 4-band cel shading with 0.06 softness, outline #596647 at 1.15% of figure width (7px on a 960px figure), inverted-hull pass, never pure black, never on interior colour breaks, flat lighting, no ground shadow, no annotations, equal spacing between views, each view 1200px tall",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, different outfit between views, inconsistent hairstyle, inconsistent palette between views, perspective distortion between views, one view larger than another, labels with arrows",
+        "params": {
+          "width": 1536,
+          "height": 1024,
+          "aspect": "3:2",
+          "background": "neutral light grey"
+        }
+      },
+      {
+        "id": "character.model_3d",
+        "kind": "mesh",
+        "target": "3D character for Meshy / Tripo",
+        "prompt": "stylised game character, full body, standing in A-pose for rigging, arms 30° from the torso, palms facing down, feet parallel, centred on the origin, 6.78 heads tall (head height = 14.8% of body, shoulders 0.25× head width, segments head 15.0% / torso 36.0% / legs 49.0%), hand-painted cel texture: flat 4-band shading, base colours skin #f08aaf lit / #c92377 shadow, hair #fa3496, outfit #8f1051 primary / #b9b5fe secondary, trim #cab102, iris #741845, painted shadow #c92377, painted highlight #f08aaf, no baked lighting, no specular; low-poly game topology with clean quads, single watertight mesh, separate material for cloth / skin / metal, outline via inverted hull at #596647, 1k texture, exported as glb",
+        "negative_prompt": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency",
+        "params": {
+          "pose": "A-pose",
+          "target_polygons": 12000,
+          "topology": "quad",
+          "texture": "hand-painted cel, 1024",
+          "format": "glb",
+          "rig": false
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "items.prop_weapon_3d",
+        "kind": "mesh",
+        "target": "3D weapon prop",
+        "prompt": "single-handed sword prop, 1.1 m blade, slightly worn and chipped edge, low-poly hand-painted cel texture, blade mid #fa3496 with edge #f08aaf, guard and pommel #b9b5fe, wrapped grip #8f1051, small inset gem #cab102, flat 4-band shading, painted specular on the edge only, no baked light, centred, blade pointing up, isolated object, watertight quad mesh, 1k texture, glb",
+        "negative_prompt": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency",
+        "params": {
+          "target_polygons": 3000,
+          "topology": "quad",
+          "texture": "hand-painted cel, 512",
+          "format": "glb"
+        }
+      },
+      {
+        "id": "items.prop_potion_3d",
+        "kind": "mesh",
+        "target": "3D consumable prop",
+        "prompt": "small round potion bottle, 20 cm tall, cork stopper, glass body tinted #8f1051 with liquid #cab102 glowing softly, cork and strap #b9b5fe, rim highlight #f08aaf, hand-painted cel texture with 4 flat tones, glass drawn as painted gradient not refraction, single mesh, low-poly, glb",
+        "negative_prompt": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency, glass refraction, caustics",
+        "params": {
+          "target_polygons": 1500,
+          "texture": "hand-painted cel, 512",
+          "format": "glb"
+        }
+      },
+      {
+        "id": "items.prop_chest_3d",
+        "kind": "mesh",
+        "target": "3D container prop",
+        "prompt": "treasure chest with a domed lid, closed, wooden planks #b9b5fe, metal bands #cab102, front lock plate #cab102, slight wear on corners, hand-painted cel texture with 4 flat tones, painted shadow #c92377 only in crevices, low-poly, honest proportions 1:0.7 width to height, glb",
+        "negative_prompt": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency",
+        "params": {
+          "target_polygons": 2500,
+          "texture": "hand-painted cel, 512",
+          "format": "glb"
+        }
+      },
+      {
+        "id": "items.prop_collectible_3d",
+        "kind": "mesh",
+        "target": "3D collectible",
+        "prompt": "small collectible token the size of a fist, faceted seed-like shape, emissive core #cab102 clamped at #f08aaf, shell #8f1051 with edges #fa3496, floating slightly above a plate, hand-painted cel texture, 4 tones, readable silhouette at 64 px, glb",
+        "negative_prompt": "photorealistic scan, PBR roughness maps, subsurface scattering, metallic gloss, baked lighting or AO in the albedo, flat untextured grey mesh, mixed material styles, non-manifold geometry, intersecting parts, floating disconnected pieces, pose or rig or skeleton, animation, ground plane, backdrop, scene, text, watermark, logo, trademark, extra limbs, melted geometry, high-poly noise, subdivision surface detail, hair cards, transparency",
+        "params": {
+          "target_polygons": 800,
+          "texture": "hand-painted cel, 256",
+          "format": "glb"
+        }
+      },
+      {
+        "id": "items.icon_sheet_2d",
+        "kind": "image",
+        "target": "inventory / shop icon sheet",
+        "prompt": "game inventory icon sheet, 4 by 2 grid of 8 icons on a flat #c92377 background, icons: sword, shield, potion, bomb, chest key, ring, herb, ore — each drawn in the same single-weight rounded style, one thin #f08aaf outline that still reads on a light UI, flat fill with one shadow step in #c92377, one highlight step in #f08aaf, metal in #cab102, cloth and wood in #b9b5fe, glow accent #cab102 on two icons only, no gradients inside icons, equal optical size, 192x192 cell, generous padding",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, gradient fills, drop shadows longer than 2 px, mixed icon styles",
+        "params": {
+          "width": 1024,
+          "height": 512,
+          "aspect": "2:1",
+          "background": "flat #c92377"
+        }
+      }
+    ],
+    "ui_elements": [
+      {
+        "id": "ui_elements.health_bar",
+        "kind": "image",
+        "target": "HUD health / stamina bar",
+        "prompt": "game HUD health row, 5 identical heart-cell segments in one row, each cell 24 px tall at 1080p with 4 px gaps, filled cells #cab102 flat, empty cells #c92377 at 35% opacity, 1 px inner highlight #f08aaf at 85% opacity, no bevel, no gloss, rounded 3 px corners, transparent background, horizontal sprite strip, HUD footprint under 3.0% of the screen",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, hearts with faces, glow halo, thick 3 px outlines",
+        "params": {
+          "width": 512,
+          "height": 128,
+          "aspect": "4:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.stamina_gauge",
+        "kind": "image",
+        "target": "HUD radial gauge",
+        "prompt": "circular stamina gauge, outer radius 67 px at 1080p, 3 px arc stroke, track #c92377 at 40% opacity, fill #cab102, start at 12 o'clock running clockwise, no tick marks, no numbers, no glow beyond a 1 px #f08aaf inner edge, transparent centre, flat vector, anti-aliased",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, 3D bevel, glass reflection, numerals",
+        "params": {
+          "width": 256,
+          "height": 256,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.panel_frame",
+        "kind": "image",
+        "target": "9-slice UI frame",
+        "prompt": "9-slice game UI panel frame, 2 px border, fill #c92377 at 60% opacity, 1 px inner line #f08aaf at 70%, corner radius 8 px, one small corner mark in #cab102 at the top-left only, otherwise no ornament, seamless stretchable centre, transparent outside the frame",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, ornate filigree, drop shadow heavier than 2 px, texture noise",
+        "params": {
+          "width": 512,
+          "height": 512,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.button",
+        "kind": "image",
+        "target": "UI button, normal / pressed",
+        "prompt": "game UI button set, two states side by side: normal fill #8f1051, pressed fill #c92377, 320x96 each, corner radius 10 px, 1 px top highlight #f08aaf at 80%, 2 px underline in #cab102 on the normal state, no gradient, no gloss, empty label area, transparent background",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, text on the button, glass or metal bevel",
+        "params": {
+          "width": 768,
+          "height": 128,
+          "aspect": "6:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.minimap_frame",
+        "kind": "image",
+        "target": "minimap border",
+        "prompt": "circular minimap frame, outer radius 67 px at 1080p, 3 px ring #f08aaf at 85%, 1 px outer ring #c92377, north marker triangle in #cab102, transparent interior, flat vector, no map content",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, map, terrain, compass rose with letters, glow",
+        "params": {
+          "width": 256,
+          "height": 256,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.card_slot",
+        "kind": "image",
+        "target": "inventory card slot",
+        "prompt": "inventory card slot, 128x128, corner radius 8 px, inner fill #c92377 at 25% opacity, 1 px outline #f08aaf at 70%, 3 px rarity ribbon in #cab102 on the left edge, empty state with no icon, transparent background, flat",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, item art inside the slot, gradient, ornament",
+        "params": {
+          "width": 256,
+          "height": 256,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "ui_elements.hit_vfx",
+        "kind": "image",
+        "target": "VFX sprite sheet",
+        "prompt": "hit spark VFX sprite sheet, 8 frames in a 4x2 grid, 256x256 per frame, additive blend on pure black, core #f08aaf, mid #cab102, falling off to #fa3496 at the edges, radial shards plus a 2-frame flash, no motion blur longer than one frame, consistent centre point across frames",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, smoke texture, coloured background, uneven frame grid",
+        "params": {
+          "width": 1024,
+          "height": 512,
+          "aspect": "2:1",
+          "background": "pure black (additive)"
+        }
+      }
+    ],
+    "environment": [
+      {
+        "id": "environment.skybox",
+        "kind": "image",
+        "target": "character stage backdrop",
+        "prompt": "360° character presentation stage, 2:1 equirectangular, plain studio gradient from #ffffff at the zenith to #e6e6e6 at the horizon line (40.0% of image height), soft 4-band value steps, a single subtle floor band under the horizon in #c92377 at 12% opacity, no objects, no haze streaks, no sun, no lens flare, left and right edges tile seamlessly",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, photographic sky, HDR sun, stars, tiling seam",
+        "params": {
+          "width": 4096,
+          "height": 2048,
+          "aspect": "2:1",
+          "projection": "equirectangular"
+        }
+      },
+      {
+        "id": "environment.terrain_tile",
+        "kind": "image",
+        "target": "seamless terrain texture",
+        "prompt": "seamless tileable ground texture, top-down orthographic, 1024x1024, dry warm grass and dirt, base #fa3496, mid #b9b5fe, shadow clumps #c92377, sparse highlight #f08aaf, broken into 4 chromatic steps not noise, no baked directional light, no objects, no text, edges tile perfectly in both axes",
+        "negative_prompt": "seam, visible tiling grid, directional sunlight, cast shadows, baked ambient occlusion, objects, props, characters, text, watermark, photograph, depth of field, oversaturated neon, pure black, pure white",
+        "params": {
+          "width": 1024,
+          "height": 1024,
+          "aspect": "1:1",
+          "tiling": "seamless both axes"
+        }
+      },
+      {
+        "id": "environment.vegetation_grass",
+        "kind": "image",
+        "target": "grass tuft prop, alpha cut-out",
+        "prompt": "grass tuft prop on transparent background, 512x512, 7 to 9 blades, lit tips #fa3496, mid #b9b5fe, base #c92377, 4 flat tones, soft painted edges, wind-friendly curved blades, no ground plane, no shadow, outline: none — alpha edge only",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, photographic grass, individual leaf texture, shadow",
+        "params": {
+          "width": 512,
+          "height": 512,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      },
+      {
+        "id": "environment.vegetation_tree",
+        "kind": "image",
+        "target": "tree prop, alpha cut-out",
+        "prompt": "single stylised tree prop, transparent background, 1024x1024, broad canopy of 3 to 4 overlapping clumps, canopy top #fa3496, underside #b9b5fe, trunk #c92377, far-side leaves pushed toward #e6e6e6 by 0.12 haze, 4 soft bands, no outline, no cast shadow, silhouette readable at 128 px",
+        "negative_prompt": "photorealistic photograph, PBR metallic/roughness realism, glossy plastic sheen, black outline everywhere, pure black shadows, pure white blown highlights, oversaturated neon palette, HDR bloom over the whole frame, heavy vignette, lens dirt, chromatic aberration wider than the frame edge, text, caption, watermark, signature, UI labels baked into the art, direct copy of the source game's character, logo, trademark, extra limbs, fused fingers, malformed hands, asymmetric eyes, duplicated objects, cropped subject, low resolution, jpeg artifacts, blurry, leaf-by-leaf detail, photographic bark, cast shadow",
+        "params": {
+          "width": 1024,
+          "height": 1024,
+          "aspect": "1:1",
+          "background": "transparent"
+        }
+      }
+    ]
+  }
+}

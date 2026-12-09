@@ -1,0 +1,206 @@
+{
+  "skill": "super-mario-odyssey",
+  "game": "Super Mario Odyssey",
+  "verified_at": "2026-12-09T06:44:27+00:00",
+  "passed": false,
+  "score": 56.2,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": false,
+      "value": 10.36,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": false,
+      "value": 15.29,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 19.59,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 7.840000152587891,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 3.74,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": false,
+      "value": 0.089,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": false,
+      "value": 0.5642,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": false,
+      "value": 0.533,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 10.36,
+    "accent_target": "#5e8642",
+    "accent_render": "#6e9a50",
+    "accent_de": 7.840000152587891,
+    "palette_de_p90": 15.29,
+    "region_de": {
+      "sky": 7.54,
+      "mid": 9.48,
+      "ground": 19.59
+    },
+    "region_de_max": 19.59,
+    "luminance_mean": 76.25,
+    "luminance_target": 72.51,
+    "luminance_diff": 3.74,
+    "saturation_mean": 0.2488,
+    "saturation_target": 0.3378,
+    "saturation_diff": 0.089,
+    "hist_l1": 0.5642,
+    "contrast_ratio": 3.54,
+    "contrast_target": 6.64,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#d1e9e4",
+        "share": 0.2602
+      },
+      {
+        "hex": "#9dc67a",
+        "share": 0.1651
+      },
+      {
+        "hex": "#beddda",
+        "share": 0.1456
+      },
+      {
+        "hex": "#739e67",
+        "share": 0.1212
+      },
+      {
+        "hex": "#a2c9a6",
+        "share": 0.1043
+      },
+      {
+        "hex": "#84b068",
+        "share": 0.1021
+      },
+      {
+        "hex": "#608a65",
+        "share": 0.1015
+      }
+    ],
+    "render_regions": {
+      "sky": "#cae6e0",
+      "mid": "#93bc8b",
+      "ground": "#78a26a"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#bfe3dd",
+        "nearest_render": "#beddda",
+        "de": 3.1,
+        "share": 0.217
+      },
+      {
+        "role": "foliage",
+        "target": "#8cbe55",
+        "nearest_render": "#9dc67a",
+        "de": 15.44,
+        "share": 0.2493
+      },
+      {
+        "role": "terrain",
+        "target": "#a5cf8e",
+        "nearest_render": "#9dc67a",
+        "de": 6.9,
+        "share": 0.1258
+      },
+      {
+        "role": "highlight",
+        "target": "#e3f3ea",
+        "nearest_render": "#d1e9e4",
+        "de": 5.21,
+        "share": 0.0601
+      },
+      {
+        "role": "shadow",
+        "target": "#4e7765",
+        "nearest_render": "#608a65",
+        "de": 12.87,
+        "share": 0.0763
+      },
+      {
+        "role": "haze",
+        "target": "#94c4d6",
+        "nearest_render": "#beddda",
+        "de": 15.14,
+        "share": 0.181
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/super-mario-odyssey/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "53b975267f7d96a0f5b2487a8111a1fde75027d0cc0a6369bdea1181415d6e78",
+    "elapsed_ms": 1484
+  },
+  "harness": {
+    "game": "Super Mario Odyssey",
+    "slug": "super-mario-odyssey",
+    "width": 1280,
+    "height": 720,
+    "bands": 3,
+    "horizon": 0.4139,
+    "palette": {
+      "sky": "#bfe3dd",
+      "haze": "#94c4d6",
+      "foliage": "#8cbe55",
+      "terrain": "#a5cf8e",
+      "shadow": "#4e7765",
+      "highlight": "#e3f3ea",
+      "accent": "#5e8642"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

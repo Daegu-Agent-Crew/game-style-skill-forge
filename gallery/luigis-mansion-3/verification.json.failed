@@ -1,0 +1,206 @@
+{
+  "skill": "luigis-mansion-3",
+  "game": "Luigi's Mansion 3",
+  "verified_at": "2026-12-09T06:44:44+00:00",
+  "passed": false,
+  "score": 59.9,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": false,
+      "value": 12.86,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": false,
+      "value": 21.05,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 21.0,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 4.89,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": false,
+      "value": 0.3216,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": true,
+      "value": 0.4825,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.668,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 12.86,
+    "accent_target": "#337657",
+    "accent_render": "#337657",
+    "accent_de": 0.0,
+    "palette_de_p90": 21.05,
+    "region_de": {
+      "sky": 21.0,
+      "mid": 11.06,
+      "ground": 4.89
+    },
+    "region_de_max": 21.0,
+    "luminance_mean": 36.72,
+    "luminance_target": 31.83,
+    "luminance_diff": 4.89,
+    "saturation_mean": 0.2941,
+    "saturation_target": 0.6157,
+    "saturation_diff": 0.3216,
+    "hist_l1": 0.4825,
+    "contrast_ratio": 6.15,
+    "contrast_target": 9.2,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#3a4733",
+        "share": 0.273
+      },
+      {
+        "hex": "#232c23",
+        "share": 0.2093
+      },
+      {
+        "hex": "#4b6246",
+        "share": 0.1346
+      },
+      {
+        "hex": "#6c5a2e",
+        "share": 0.1098
+      },
+      {
+        "hex": "#757c77",
+        "share": 0.0993
+      },
+      {
+        "hex": "#9f935a",
+        "share": 0.0933
+      },
+      {
+        "hex": "#959988",
+        "share": 0.0806
+      }
+    ],
+    "render_regions": {
+      "sky": "#878b7d",
+      "mid": "#384331",
+      "ground": "#2e3b2d"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#5b6668",
+        "nearest_render": "#757c77",
+        "de": 10.06,
+        "share": 0.1831
+      },
+      {
+        "role": "foliage",
+        "target": "#2d533e",
+        "nearest_render": "#4b6246",
+        "de": 9.61,
+        "share": 0.3159
+      },
+      {
+        "role": "terrain",
+        "target": "#442514",
+        "nearest_render": "#232c23",
+        "de": 23.21,
+        "share": 0.14
+      },
+      {
+        "role": "highlight",
+        "target": "#aba774",
+        "nearest_render": "#9f935a",
+        "de": 8.83,
+        "share": 0.0216
+      },
+      {
+        "role": "shadow",
+        "target": "#171715",
+        "nearest_render": "#232c23",
+        "de": 11.76,
+        "share": 0.1705
+      },
+      {
+        "role": "haze",
+        "target": "#a99436",
+        "nearest_render": "#9f935a",
+        "de": 18.88,
+        "share": 0.0605
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/luigis-mansion-3/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "38d491655d176de9fe1fc6e5cd7d3b22643650b88375c11310c0e59af78b4e9d",
+    "elapsed_ms": 1912
+  },
+  "harness": {
+    "game": "Luigi's Mansion 3",
+    "slug": "luigis-mansion-3",
+    "width": 1280,
+    "height": 720,
+    "bands": 3,
+    "horizon": 0.28,
+    "palette": {
+      "sky": "#5b6668",
+      "haze": "#a99436",
+      "foliage": "#2d533e",
+      "terrain": "#442514",
+      "shadow": "#171715",
+      "highlight": "#aba774",
+      "accent": "#337657"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

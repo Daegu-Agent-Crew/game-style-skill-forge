@@ -1,0 +1,474 @@
+{
+  "meta": {
+    "game": "Luigi's Mansion 3",
+    "slug": "luigis-mansion-3",
+    "generated_at": "2026-12-09T06:44:41+00:00",
+    "extractor_version": "1.0.0",
+    "method": "CIELAB k-means (k=7) + region statistics over normalised 1280x720 frames",
+    "frames_total": 6,
+    "frames_used": 5,
+    "variant_frames": [
+      1
+    ],
+    "style_family": "temperate-grassland",
+    "palette_frames": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "sources": [
+      {
+        "index": 2,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/39/LANS_Moblin_Cave.png/revision/latest?cb=20190611232827",
+        "file": "frames/frame-06.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.4345,
+        "caption": "File:LANS Moblin Cave.png"
+      },
+      {
+        "index": 3,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/31/LANS_Sale%27s_House_o%27_Bananas_Interior.png/revision/latest?cb=20190813231904",
+        "file": "frames/frame-05.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.3752,
+        "caption": "File:LANS Sale's House o' Bananas Interior.png"
+      },
+      {
+        "index": 4,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/35/BotW_Brynna_Plain_Korok.png/revision/latest?cb=20220809032824",
+        "file": "frames/frame-03.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.3159,
+        "caption": "File:BotW Brynna Plain Korok.png"
+      },
+      {
+        "index": 5,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/d/d7/The_Field_Cannons.png/revision/latest?cb=20130414213421",
+        "file": "frames/frame-02.png",
+        "width": 1280,
+        "height": 754,
+        "quality": 0.2225,
+        "caption": "File:The Field Cannons.png"
+      },
+      {
+        "index": 6,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/3e/Swamp_Spiderhouse_Exterior2.png/revision/latest?cb=20121103105857",
+        "file": "frames/frame-04.png",
+        "width": 1334,
+        "height": 785,
+        "quality": 0.1763,
+        "caption": "File:Swamp Spiderhouse Exterior2.png"
+      }
+    ]
+  },
+  "style_summary": {
+    "time_of_day": "night",
+    "weather": "clear",
+    "look": "stylised painterly realism, soft cel banding, strong aerial perspective",
+    "family": "temperate-grassland",
+    "keywords": [
+      "open-air",
+      "soft cel shading",
+      "aerial perspective",
+      "luminescent accents",
+      "minimal HUD"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#5b6668",
+      "rgb": [
+        90.6,
+        102.3,
+        104.3
+      ],
+      "lab": [
+        42.42,
+        -4.02,
+        -2.65
+      ],
+      "share": 0.1831,
+      "chroma": 4.82,
+      "hue": 213.4,
+      "row": 0.37,
+      "role": "sky"
+    },
+    {
+      "hex": "#2d533e",
+      "rgb": [
+        44.9,
+        82.8,
+        61.6
+      ],
+      "lab": [
+        31.94,
+        -19.09,
+        8.26
+      ],
+      "share": 0.3159,
+      "chroma": 20.8,
+      "hue": 156.6,
+      "row": 0.52,
+      "role": "foliage"
+    },
+    {
+      "hex": "#442514",
+      "rgb": [
+        68.1,
+        36.6,
+        19.8
+      ],
+      "lab": [
+        18.3,
+        13.07,
+        17.44
+      ],
+      "share": 0.14,
+      "chroma": 21.79,
+      "hue": 53.1,
+      "row": 0.649,
+      "role": "terrain"
+    },
+    {
+      "hex": "#337657",
+      "rgb": [
+        51.0,
+        118.0,
+        87.0
+      ],
+      "lab": [
+        44.73,
+        -29.2,
+        10.77
+      ],
+      "share": 0.0241,
+      "chroma": 31.12,
+      "hue": 85.3,
+      "row": 0.609,
+      "role": "accent"
+    },
+    {
+      "hex": "#aba774",
+      "rgb": [
+        171.0,
+        167.0,
+        116.0
+      ],
+      "lab": [
+        67.69,
+        -6.63,
+        26.96
+      ],
+      "share": 0.0216,
+      "chroma": 27.76,
+      "hue": 43.1,
+      "row": 0.621,
+      "role": "highlight"
+    },
+    {
+      "hex": "#171715",
+      "rgb": [
+        23.0,
+        23.0,
+        21.0
+      ],
+      "lab": [
+        7.67,
+        -0.49,
+        1.33
+      ],
+      "share": 0.1705,
+      "chroma": 1.42,
+      "hue": 300.7,
+      "row": 0.454,
+      "role": "shadow"
+    },
+    {
+      "hex": "#a99436",
+      "rgb": [
+        168.9,
+        148.5,
+        53.9
+      ],
+      "lab": [
+        61.67,
+        -3.41,
+        50.79
+      ],
+      "share": 0.0605,
+      "chroma": 50.9,
+      "hue": 93.8,
+      "row": 0.338,
+      "role": "haze"
+    }
+  ],
+  "luminance": {
+    "mean": 31.83,
+    "p05": 8.92,
+    "p50": 31.12,
+    "p95": 66.15,
+    "contrast_ratio": 9.2,
+    "hist16": [
+      0.0724,
+      0.0557,
+      0.0979,
+      0.1473,
+      0.1598,
+      0.1476,
+      0.148,
+      0.0658,
+      0.0244,
+      0.0271,
+      0.0292,
+      0.0129,
+      0.007,
+      0.003,
+      0.0003,
+      0.0016
+    ]
+  },
+  "saturation": {
+    "mean": 0.6157,
+    "p10": 0.2088,
+    "p90": 0.8654,
+    "hist10": [
+      0.0521,
+      0.067,
+      0.0951,
+      0.1233,
+      0.1205,
+      0.1575,
+      0.1064,
+      0.0699,
+      0.0653,
+      0.1429
+    ]
+  },
+  "regions": {
+    "sky": {
+      "hex": "#62613f",
+      "lab": [
+        40.52,
+        -5.45,
+        19.71
+      ],
+      "luminance": 94.99
+    },
+    "mid": {
+      "hex": "#4f5739",
+      "lab": [
+        35.41,
+        -8.78,
+        16.11
+      ],
+      "luminance": 82.82
+    },
+    "ground": {
+      "hex": "#374431",
+      "lab": [
+        27.21,
+        -9.48,
+        9.7
+      ],
+      "luminance": 63.88
+    }
+  },
+  "atmosphere": {
+    "horizon_ratio": 0.1681,
+    "haze_strength": 0.0,
+    "haze_color": "#62613f",
+    "horizon_color": "#4f5739",
+    "depth_layers": {
+      "far": 0.23,
+      "mid": 0.19,
+      "near": 0.199
+    },
+    "depth_band_energy": [
+      3.258,
+      2.685,
+      2.817,
+      2.607,
+      2.781
+    ]
+  },
+  "shadow": {
+    "hex": "#171715",
+    "lab": [
+      7.67,
+      -0.49,
+      1.33
+    ],
+    "temperature_k": 5742
+  },
+  "highlight": {
+    "hex": "#aba774",
+    "lab": [
+      67.69,
+      -6.63,
+      26.96
+    ]
+  },
+  "lighting": {
+    "key_azimuth_deg": 0,
+    "cel_bands": 3,
+    "rim_strength": 0.75,
+    "bloom_threshold": 0.542,
+    "bloom_strength": 0.25,
+    "shadow_softness": 0.5,
+    "contrast": 1.0
+  },
+  "camera": {
+    "horizon_ratio": 0.1681,
+    "fov_deg": 70,
+    "offset": {
+      "x": 0.0,
+      "y": 1.7,
+      "z": 4.5
+    },
+    "pitch_deg": -8,
+    "subject_screen_ratio": 0.18,
+    "layer_ratios": {
+      "far": 0.23,
+      "mid": 0.19,
+      "near": 0.199
+    }
+  },
+  "ui": {
+    "hud_area_ratio": 0.0269,
+    "safe_margin_ratio": 0.035,
+    "accent_hex": "#337657",
+    "accent_source": "hud",
+    "minimalism": "high"
+  },
+  "frame_stats": [
+    {
+      "index": 2,
+      "horizon_ratio": 0.0097,
+      "luminance_mean": 49.05,
+      "saturation_mean": 0.6157,
+      "contrast_ratio": 11.03,
+      "shadow_hex": "#181311",
+      "sky_hex": "#9c9f45",
+      "ground_hex": "#467141"
+    },
+    {
+      "index": 3,
+      "horizon_ratio": 0.9986,
+      "luminance_mean": 29.53,
+      "saturation_mean": 0.6968,
+      "contrast_ratio": 12.11,
+      "shadow_hex": "#000001",
+      "sky_hex": "#3f3a2b",
+      "ground_hex": "#423123"
+    },
+    {
+      "index": 4,
+      "horizon_ratio": 0.3264,
+      "luminance_mean": 31.83,
+      "saturation_mean": 0.3436,
+      "contrast_ratio": 3.15,
+      "shadow_hex": "#1d3426",
+      "sky_hex": "#50665f",
+      "ground_hex": "#223c2c"
+    },
+    {
+      "index": 5,
+      "horizon_ratio": null,
+      "luminance_mean": 33.85,
+      "saturation_mean": 0.4259,
+      "contrast_ratio": 4.09,
+      "shadow_hex": "#1e2229",
+      "sky_hex": "#2e4c41",
+      "ground_hex": "#335046"
+    },
+    {
+      "index": 6,
+      "horizon_ratio": 0.0097,
+      "luminance_mean": 28.03,
+      "saturation_mean": 0.6723,
+      "contrast_ratio": 8.62,
+      "shadow_hex": "#210c08",
+      "sky_hex": "#935b2b",
+      "ground_hex": "#362620"
+    }
+  ],
+  "signature": {
+    "palette": [
+      {
+        "role": "sky",
+        "hex": "#5b6668",
+        "share": 0.1831
+      },
+      {
+        "role": "foliage",
+        "hex": "#2d533e",
+        "share": 0.3159
+      },
+      {
+        "role": "terrain",
+        "hex": "#442514",
+        "share": 0.14
+      },
+      {
+        "role": "accent",
+        "hex": "#337657",
+        "share": 0.0241
+      },
+      {
+        "role": "highlight",
+        "hex": "#aba774",
+        "share": 0.0216
+      },
+      {
+        "role": "shadow",
+        "hex": "#171715",
+        "share": 0.1705
+      },
+      {
+        "role": "haze",
+        "hex": "#a99436",
+        "share": 0.0605
+      }
+    ],
+    "luminance_mean": 31.83,
+    "saturation_mean": 0.6157,
+    "contrast_ratio": 9.2,
+    "lum_hist16": [
+      0.0724,
+      0.0557,
+      0.0979,
+      0.1473,
+      0.1598,
+      0.1476,
+      0.148,
+      0.0658,
+      0.0244,
+      0.0271,
+      0.0292,
+      0.0129,
+      0.007,
+      0.003,
+      0.0003,
+      0.0016
+    ],
+    "regions": {
+      "sky": "#62613f",
+      "mid": "#4f5739",
+      "ground": "#374431"
+    }
+  },
+  "docs": {
+    "look.md": "# Look — material & shader rules\n\nDerived from 5 reference frames of **Luigi's Mansion 3**\n(style family: `temperate-grassland`). Numbers are measured, not invented;\nre-measure after changes with `scripts/measure.py`.\n\n## 1. Palette targets\n\n| role | hex | share | L* | chroma | where it lives |\n| --- | --- | --- | --- | --- | --- |\n| sky | `#5b6668` | 18% | 42 | 5 | upper band, gradient base |\n| foliage | `#2d533e` | 32% | 32 | 21 | grass and canopy mid tones |\n| terrain | `#442514` | 14% | 18 | 22 | ground plane, rock, path |\n| accent | `#337657` | 2% | 45 | 31 | HUD marks, luminous props |\n| highlight | `#aba774` | 2% | 68 | 28 | sun-lit edges, bloom core |\n| shadow | `#171715` | 17% | 8 | 1 | form shadows, contact areas |\n| haze | `#a99436` | 6% | 62 | 51 | distance fog, horizon band |\n\n- The image sits at **L* 32** on average (`p05 9` / `p50 31` / `p95 66`).\n  Keep the midtone mass in that band; do not crush it with a global multiply.\n- Mean saturation **0.62** (p10 0.21, p90 0.87). Colour is carried by\n  local hue shifts, not by global saturation boosts.\n- Absolute white for highlights: `#aba774` — bloom and speculars clamp here, never pure `#ffffff`.\n- Darkest meaningful tone: `#171715` (shadow temperature ≈ 5742 K, i.e. cool/blue-leaning\n  relative to the key light). Shadows shift **toward `#5b6668` and away from black**.\n\n## 2. Shading model\n\n- **Cel banding: 3 steps** across the lit hemisphere. Implement as a stepped\n  `dot(N, L)` ramp, not as a texture: `t = floor(t * 3) / (3 - 1)`,\n  then smooth only the terminator with a 2-3 px equivalent of `smoothstep`.\n- **Shadow softness 0.50** — terminators are soft; hard 1-bit cel outlines are wrong for this look.\n- **Rim light strength 0.75** on silhouettes facing away from the key, tinted with\n  `#a99436` at 30-50% opacity.\n- **Key direction** ≈ 0° azimuth (0 = straight ahead). Keep one dominant key;\n  fill comes from the sky colour `#5b6668`.\n- **Bloom threshold 0.54** of the luma range, **strength 0.25**.\n  Bloom only the highlight/sky boundary; the ground plane must stay clean.\n- **Local contrast 1.00** (measured global contrast ratio ≈ 9.2:1).\n  Prefer gentle S-curve grading over strong vignettes.\n\n## 3. Atmospheric perspective (the signature move)\n\n- Horizon sits at **17%** of frame height; haze colour `#a99436`.\n- **Haze strength 0.00**: distance fog is present but light — far geometry keeps\n  readable silhouettes. Fade factor by depth: `f = 1 - exp(-d * 0.010)`.\n- Depth layers measured (detail energy): far **23%**, mid **19%**,\n  near **20%**. Distant layers lose saturation and contrast before they lose luminance.\n- Rule: **far = low chroma + high value**, **near = higher chroma + darker shadows**. Never draw a far ridge at\n  the same saturation as the foreground.\n\n## 4. Material recipes\n\n- **Grass / ground**: base `#2d533e`, lit side toward `#442514`, shadowed clumps toward\n  `#171715`. Break the surface with 2-3 chromatic steps, not with noise; add wind only in the near\n  third of the frame.\n- **Rock**: `#442514` desaturated 10-15%, top faces pick up `#aba774`, undersides fall to\n  `#171715`.\n- **Water**: hue between `#5b6668` and `#442514`, high roughness variance, foam only near\n  intersections.\n- **Luminous props** (shrine, HUD, malice): `#337657` with bloom at threshold 0.54.\n  This is the only place saturated colour is allowed to dominate a small area.\n\n## 5. Post\n\n1. Render with the 3-band ramp.\n2. Apply distance fog toward `#a99436`.\n3. Bloom at 0.54 / 0.25.\n4. Gentle grade: lift shadows toward `#171715`, keep highlights under `#aba774`.\n5. Optional 0.5-1.0 px chromatic aberration at frame edges only; vignette ≤ 5%.\n\n## 6. Don't\n\n- Don't crush blacks to `#000` or push whites to `#fff`.\n- Don't apply uniform saturation; hue separation does the work.\n- Don't outline objects with black — silhouettes are separated by value and haze instead.\n- Don't let the HUD use more than the accent colour above; see `ui.md`.\n",
+    "camera.md": "# Camera — framing rules\n\n- **FOV ≈ 70°** horizontal. Wider than 80° flattens the mountains; narrower than 60° turns the\n  scene into a corridor. Keep it in 65-75°.\n- **Third-person rig**: target offset `(x 0.0, y 1.7, z 4.5)`,\n  pitch **-8°**. The camera looks slightly down so the ground plane owns the lower half.\n- **Horizon at 17% of frame height** (measured). Compose the sky band to\n  20%, the horizon band to 42%-60%,\n  foreground ground to the bottom 22%.\n- **Depth layers**: far 23%, mid 19%,\n  near 20% of visual detail energy. Every frame should read as three planes:\n  a hazed silhouette, a readable middle, a detailed foreground.\n- **Subject scale**: character occupies ~18% of frame height, placed on the\n  lower-left or lower-right third — never dead centre unless it is a story beat.\n- **Height**: camera eye ~1.7 m, looking at terrain that rises into the distance; keep the far ridge line\n  inside the upper third.\n- Near plane 0.1 m, far plane ≥ 2000 m so the fog curve has room.\n- For cutaways: tilt to keep the horizon stable; the horizon line is the anchor, not the subject.\n",
+    "ui.md": "# UI — HUD rules\n\n- **HUD footprint 3%** of the frame; minimalism is `high`.\n  If the HUD covers more than ~5% of the frame, it is not this style.\n- **Safe margin 4%** on every edge. Nothing anchors closer.\n- **Accent colour `#337657`** (source: `hud`). Use it for one thing at a time:\n  hearts/health, stamina, or an objective marker — not two of them in the same corner.\n- **Icon language**: rounded, single-weight, no gradients inside icons; a thin `#aba774` outline\n  keeps them legible over grass and sky.\n- **Health row**: top-left, icon height ≈ 2.2% of frame height, 0.4% gaps, max one row.\n- **Gauges**: bottom-centre, radius ≈ 3.5% of frame width, arc stroke 3-4 px, fill colour = accent.\n- **Typography**: sentence case, 12-16 px equivalent, `#aba774` at 85% opacity, no drop shadows\n  heavier than 1 px.\n- **Motion**: fade in over 150-250 ms, never bounce. HUD is present only when it changes state.\n"
+  }
+}

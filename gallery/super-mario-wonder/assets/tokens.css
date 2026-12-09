@@ -1,0 +1,23 @@
+:root {
+  /* Super Mario Bros. Wonder — measured palette tokens */
+  --style-sky: #84b2b6;
+  --style-haze: #7ea48a;
+  --style-foliage: #95c56d;
+  --style-terrain: #84a36b;
+  --style-shadow: #709281;
+  --style-highlight: #c6e1c4;
+  --style-accent: #aecf9a;
+  --style-region-sky: #9ec5bf;
+  --style-region-mid: #8eb198;
+  --style-region-ground: #98ba74;
+
+  --style-cel-bands: 4;
+  --style-rim: 0.53;
+  --style-bloom-threshold: 0.71;
+  --style-bloom-strength: 0.40;
+  --style-haze-strength: 0.38;
+  --style-horizon: 0.42;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #84b2b6 0%, #7ea48a 42%);
+}

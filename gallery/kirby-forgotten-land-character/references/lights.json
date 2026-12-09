@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "game": "Kirby and the Forgotten Land",
+    "character": "Kirby",
+    "slug": "kirby-forgotten-land-character",
+    "generated_at": "2026-12-09T06:45:01+00:00"
+  },
+  "key": {
+    "azimuth_deg": 45,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#f5b2c8",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#a08889",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#ffffff",
+    "strength": 0.869,
+    "width": 0.42,
+    "side": "right"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 2,
+    "softness": 0.055,
+    "shadow_hex": "#a08889"
+  },
+  "outline": {
+    "color": "#6d5e61",
+    "thickness_ratio": 0.0051,
+    "enabled": true
+  },
+  "background": {
+    "top": "#ffffff",
+    "bottom": "#e6e6e6"
+  },
+  "palette": {
+    "skin_lit": "#f5b2c8",
+    "skin_shadow": "#a08889",
+    "hair": "#ed87b4",
+    "outfit_primary": "#e85076",
+    "outfit_secondary": "#ffe43b",
+    "trim_accent": "#ffe635",
+    "eye_accent": "#5e504f"
+  },
+  "proportions": {
+    "head_to_body": 7.0,
+    "head_height_ratio": 0.1429,
+    "head_width_ratio": 0.778,
+    "shoulder_head_ratio": 1.286,
+    "segment_ratios": {
+      "head": 0.1429,
+      "torso": 0.3771,
+      "legs": 0.48
+    },
+    "silhouette_margin": {
+      "top": 0.1916,
+      "bottom": 0.1708,
+      "left": 0.025,
+      "right": 0.0056
+    },
+    "confidence": 0.0,
+    "per_frame": [
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 484
+      },
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 888
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 6.15,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 720
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 580
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 804
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 644
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 532
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 532
+      }
+    ],
+    "geometry_frames": [
+      "frame-06.png",
+      "frame-08.png",
+      "frame-01.png",
+      "frame-03.png",
+      "frame-02.png",
+      "frame-07.png",
+      "frame-04.png",
+      "frame-05.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#f5b2c8",
+      "skin_shadow": "#a08889",
+      "hair": "#ed87b4",
+      "outfit_primary": "#e85076",
+      "outfit_secondary": "#ffe43b",
+      "trim_accent": "#ffe635",
+      "eye_accent": "#5e504f"
+    },
+    "head_to_body": 7.0,
+    "head_height_ratio": 0.1429,
+    "head_width_ratio": 0.778,
+    "shoulder_head_ratio": 1.286,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0051,
+      "tone_hex": "#6d5e61"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 0.869,
+      "color": "#ffffff",
+      "side": "right"
+    }
+  }
+}

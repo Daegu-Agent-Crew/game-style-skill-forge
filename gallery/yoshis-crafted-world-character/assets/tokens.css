@@ -1,0 +1,20 @@
+:root {
+  /* Yoshi's Crafted World — Yoshi character tokens (measured) */
+  --char-skin-lit: #f08aaf;
+  --char-skin-shadow: #c92377;
+  --char-hair: #fa3496;
+  --char-outfit-primary: #8f1051;
+  --char-outfit-secondary: #b9b5fe;
+  --char-trim-accent: #cab102;
+  --char-eye-accent: #741845;
+
+  --char-outline: #596647;
+  --char-outline-width: 7.0px;
+  --char-rim: #ffffff;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 6.78;
+  --char-shoulder-ratio: 0.25;
+  --char-cel-bands: 4;
+}

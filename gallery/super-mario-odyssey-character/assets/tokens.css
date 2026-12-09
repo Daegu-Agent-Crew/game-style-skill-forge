@@ -1,0 +1,20 @@
+:root {
+  /* Super Mario Odyssey — Mario character tokens (measured) */
+  --char-skin-lit: #e7c39d;
+  --char-skin-shadow: #34896b;
+  --char-hair: #e1c367;
+  --char-outfit-primary: #3868a8;
+  --char-outfit-secondary: #bb8e6c;
+  --char-trim-accent: #d8b053;
+  --char-eye-accent: #22503e;
+
+  --char-outline: #3a302c;
+  --char-outline-width: 3.0px;
+  --char-rim: #f3f0e7;
+  --char-bg-top: #f7f4ee;
+  --char-bg-bottom: #dbd6ce;
+
+  --char-head-to-body: 6.54;
+  --char-shoulder-ratio: 1.11;
+  --char-cel-bands: 4;
+}

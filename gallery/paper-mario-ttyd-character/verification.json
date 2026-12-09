@@ -1,0 +1,251 @@
+{
+  "skill": "paper-mario-ttyd-character",
+  "mode": "character",
+  "game": "Paper Mario: The Thousand-Year Door",
+  "character": "Paper Mario",
+  "verified_at": "2026-12-09T06:47:02+00:00",
+  "passed": true,
+  "score": 82.2,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 11.29,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 4.78,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 6.0,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.61,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.02,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 1,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 7.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 11.29,
+    "palette": {
+      "skin_lit": {
+        "target": "#e7c39d",
+        "render": "#d7bb96",
+        "de": 4.78
+      },
+      "skin_shadow": {
+        "target": "#34896b",
+        "render": "#857f62",
+        "de": 31.58
+      },
+      "hair": {
+        "target": "#e1c367",
+        "render": "#d4ba67",
+        "de": 6.0
+      },
+      "outfit_primary": {
+        "target": "#3764a1",
+        "render": "#3b669e",
+        "de": 2.73
+      },
+      "outfit_secondary": {
+        "target": "#bb8e6c",
+        "render": "#b28d6d",
+        "de": 3.85
+      },
+      "trim_accent": {
+        "target": "#d8b053",
+        "render": "#d4ba67",
+        "de": 9.18
+      },
+      "eye_accent": {
+        "target": "#22503e",
+        "render": "#514c42",
+        "de": 20.91
+      }
+    },
+    "skin_de": 4.78,
+    "hair_de": 6.0,
+    "head_to_body_render": 5.89,
+    "head_to_body_target": 6.5,
+    "head_to_body_err": 0.61,
+    "shoulder_render": 1.13,
+    "shoulder_target": 1.11,
+    "shoulder_err": 0.02,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 3,
+    "band_positions": [
+      39.6,
+      47.9
+    ],
+    "bands_diff": 1,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 7.0,
+      "coverage": 0.755,
+      "tone": "#6b6562"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 4.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.3553999960422516
+      },
+      {
+        "hex": "#3b669e",
+        "share": 0.1535000056028366
+      },
+      {
+        "hex": "#b28d6d",
+        "share": 0.1006999984383583
+      },
+      {
+        "hex": "#d7bb96",
+        "share": 0.06650000065565109
+      },
+      {
+        "hex": "#3c6c84",
+        "share": 0.06499999761581421
+      },
+      {
+        "hex": "#42688d",
+        "share": 0.06430000066757202
+      },
+      {
+        "hex": "#857f62",
+        "share": 0.04670000076293945
+      },
+      {
+        "hex": "#d4ba67",
+        "share": 0.038600001484155655
+      },
+      {
+        "hex": "#e8e8e8",
+        "share": 0.038100000470876694
+      },
+      {
+        "hex": "#514c42",
+        "share": 0.030500000342726707
+      },
+      {
+        "hex": "#a1a278",
+        "share": 0.022199999541044235
+      },
+      {
+        "hex": "#8e9297",
+        "share": 0.01860000006854534
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.5,
+    "outline": {
+      "present": true,
+      "thickness_px": 4.0,
+      "thickness_ratio": 0.019,
+      "tone_hex": "#443d36",
+      "tint": "tinted",
+      "frames_with_outline": 5,
+      "hull_scale": 1.0267
+    },
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3764a1",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "cel_bands": 3
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/paper-mario-ttyd-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "983e49cba9471c6824506cada5a244eda3dddde19be4fef74f126a98333846b0",
+    "elapsed_ms": 1403
+  },
+  "harness": {
+    "game": "Paper Mario: The Thousand-Year Door",
+    "character": "Paper Mario",
+    "slug": "paper-mario-ttyd-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.5,
+    "shoulder_head_ratio": 1.111,
+    "cel_bands": 4,
+    "outline": 0.02945,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3764a1",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

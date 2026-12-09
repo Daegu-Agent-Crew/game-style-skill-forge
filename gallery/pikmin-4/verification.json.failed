@@ -1,0 +1,206 @@
+{
+  "skill": "pikmin-4",
+  "game": "Pikmin 4",
+  "verified_at": "2026-12-09T06:45:28+00:00",
+  "passed": false,
+  "score": 68.0,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.89,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 13.07,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 32.43,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 0.57,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": false,
+      "value": 0.1287,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": true,
+      "value": 0.3603,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.559,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.89,
+    "accent_target": "#97c459",
+    "accent_render": "#97c459",
+    "accent_de": 0.0,
+    "palette_de_p90": 13.07,
+    "region_de": {
+      "sky": 7.12,
+      "mid": 4.64,
+      "ground": 32.43
+    },
+    "region_de_max": 32.43,
+    "luminance_mean": 70.64,
+    "luminance_target": 71.21,
+    "luminance_diff": 0.57,
+    "saturation_mean": 0.1701,
+    "saturation_target": 0.2988,
+    "saturation_diff": 0.1287,
+    "hist_l1": 0.3603,
+    "contrast_ratio": 2.29,
+    "contrast_target": 4.1,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#89aa90",
+        "share": 0.2367
+      },
+      {
+        "hex": "#7a9684",
+        "share": 0.1972
+      },
+      {
+        "hex": "#9dba9b",
+        "share": 0.1857
+      },
+      {
+        "hex": "#acc2af",
+        "share": 0.1222
+      },
+      {
+        "hex": "#bad1c3",
+        "share": 0.1036
+      },
+      {
+        "hex": "#99b9c8",
+        "share": 0.0792
+      },
+      {
+        "hex": "#b1cacd",
+        "share": 0.0753
+      }
+    ],
+    "render_regions": {
+      "sky": "#abc6ca",
+      "mid": "#8fab92",
+      "ground": "#83a18a"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#83acc8",
+        "nearest_render": "#99b9c8",
+        "de": 9.2,
+        "share": 0.1558
+      },
+      {
+        "role": "foliage",
+        "target": "#83ad91",
+        "nearest_render": "#89aa90",
+        "de": 3.59,
+        "share": 0.1816
+      },
+      {
+        "role": "terrain",
+        "target": "#bac4ab",
+        "nearest_render": "#acc2af",
+        "de": 5.68,
+        "share": 0.1552
+      },
+      {
+        "role": "highlight",
+        "target": "#d0e2b4",
+        "nearest_render": "#9dba9b",
+        "de": 16.94,
+        "share": 0.1513
+      },
+      {
+        "role": "shadow",
+        "target": "#71897c",
+        "nearest_render": "#7a9684",
+        "de": 6.0,
+        "share": 0.076
+      },
+      {
+        "role": "haze",
+        "target": "#99bcc1",
+        "nearest_render": "#99b9c8",
+        "de": 5.49,
+        "share": 0.1263
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/pikmin-4/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "9dad1de115382eac4e1ec242f0c027676544deb1e2e91ac5c57e793aedbeee31",
+    "elapsed_ms": 3382
+  },
+  "harness": {
+    "game": "Pikmin 4",
+    "slug": "pikmin-4",
+    "width": 1280,
+    "height": 720,
+    "bands": 4,
+    "horizon": 0.28,
+    "palette": {
+      "sky": "#83acc8",
+      "haze": "#99bcc1",
+      "foliage": "#83ad91",
+      "terrain": "#bac4ab",
+      "shadow": "#71897c",
+      "highlight": "#d0e2b4",
+      "accent": "#97c459"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

@@ -1,0 +1,23 @@
+:root {
+  /* Splatoon 3 — measured palette tokens */
+  --style-sky: #d7efea;
+  --style-haze: #969c8e;
+  --style-foliage: #86a55c;
+  --style-terrain: #9ec655;
+  --style-shadow: #4c5f50;
+  --style-highlight: #dfe2cd;
+  --style-accent: #88adc9;
+  --style-region-sky: #a7c3cc;
+  --style-region-mid: #879976;
+  --style-region-ground: #87aa52;
+
+  --style-cel-bands: 4;
+  --style-rim: 0.56;
+  --style-bloom-threshold: 0.66;
+  --style-bloom-strength: 0.49;
+  --style-haze-strength: 0.61;
+  --style-horizon: 0.20;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #d7efea 0%, #969c8e 20%);
+}

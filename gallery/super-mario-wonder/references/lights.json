@@ -1,0 +1,495 @@
+{
+  "meta": {
+    "game": "Super Mario Bros. Wonder",
+    "slug": "super-mario-wonder",
+    "generated_at": "2026-12-09T06:46:17+00:00",
+    "extractor_version": "1.0.0",
+    "method": "CIELAB k-means (k=7) + region statistics over normalised 1280x720 frames",
+    "frames_total": 8,
+    "frames_used": 6,
+    "variant_frames": [
+      2,
+      8
+    ],
+    "style_family": "temperate-grassland",
+    "palette_frames": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "index": 1,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/f/f9/BotW_Romani_Plains.png/revision/latest?cb=20170428071008",
+        "file": "frames/frame-08.png",
+        "width": 1280,
+        "height": 720,
+        "quality": 0.5737,
+        "caption": "File:BotW Romani Plains.png"
+      },
+      {
+        "index": 3,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/8/84/BotW_Forest_Landscape.png/revision/latest?cb=20170113142319",
+        "file": "frames/frame-01.png",
+        "width": 1920,
+        "height": 1090,
+        "quality": 0.4284,
+        "caption": "File:BotW Forest Landscape.png"
+      },
+      {
+        "index": 4,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/4e/BotW_Ukuku_Plains.png/revision/latest?cb=20170729053256",
+        "file": "frames/frame-05.png",
+        "width": 1280,
+        "height": 720,
+        "quality": 0.3629,
+        "caption": "File:BotW Ukuku Plains.png"
+      },
+      {
+        "index": 5,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/6/6f/BotW_West_Hyrule_Plains.png/revision/latest?cb=20170428065550",
+        "file": "frames/frame-06.png",
+        "width": 1280,
+        "height": 720,
+        "quality": 0.2956,
+        "caption": "File:BotW West Hyrule Plains.png"
+      },
+      {
+        "index": 6,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/b/bc/BotW_East_Akkala_Plains.png/revision/latest?cb=20170729061838",
+        "file": "frames/frame-07.png",
+        "width": 1280,
+        "height": 720,
+        "quality": 0.2341,
+        "caption": "File:BotW East Akkala Plains.png"
+      },
+      {
+        "index": 7,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/48/BotW_South_Akkala_Plains.png/revision/latest?cb=20170729053546",
+        "file": "frames/frame-04.png",
+        "width": 1280,
+        "height": 720,
+        "quality": 0.1836,
+        "caption": "File:BotW South Akkala Plains.png"
+      }
+    ]
+  },
+  "style_summary": {
+    "time_of_day": "day",
+    "weather": "clear",
+    "look": "stylised painterly realism, soft cel banding, strong aerial perspective",
+    "family": "temperate-grassland",
+    "keywords": [
+      "open-air",
+      "soft cel shading",
+      "aerial perspective",
+      "luminescent accents",
+      "minimal HUD"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#84b2b6",
+      "rgb": [
+        131.9,
+        178.3,
+        181.5
+      ],
+      "lab": [
+        69.63,
+        -14.6,
+        -6.62
+      ],
+      "share": 0.2211,
+      "chroma": 16.03,
+      "hue": 204.4,
+      "row": 0.389,
+      "role": "sky"
+    },
+    {
+      "hex": "#95c56d",
+      "rgb": [
+        149.0,
+        196.9,
+        108.5
+      ],
+      "lab": [
+        74.43,
+        -31.14,
+        39.22
+      ],
+      "share": 0.1341,
+      "chroma": 50.08,
+      "hue": 128.4,
+      "row": 0.775,
+      "role": "foliage"
+    },
+    {
+      "hex": "#84a36b",
+      "rgb": [
+        131.9,
+        162.7,
+        106.5
+      ],
+      "lab": [
+        63.38,
+        -21.04,
+        25.81
+      ],
+      "share": 0.115,
+      "chroma": 33.3,
+      "hue": 129.2,
+      "row": 0.364,
+      "role": "terrain"
+    },
+    {
+      "hex": "#aecf9a",
+      "rgb": [
+        174.5,
+        207.4,
+        154.3
+      ],
+      "lab": [
+        79.75,
+        -20.59,
+        22.86
+      ],
+      "share": 0.0898,
+      "chroma": 30.77,
+      "hue": 132.0,
+      "row": 0.662,
+      "role": "accent"
+    },
+    {
+      "hex": "#c6e1c4",
+      "rgb": [
+        198.0,
+        225.0,
+        196.0
+      ],
+      "lab": [
+        86.92,
+        -14.28,
+        11.21
+      ],
+      "share": 0.2062,
+      "chroma": 18.15,
+      "hue": 169.9,
+      "row": 0.533,
+      "role": "highlight"
+    },
+    {
+      "hex": "#709281",
+      "rgb": [
+        112.0,
+        146.0,
+        129.0
+      ],
+      "lab": [
+        57.64,
+        -15.53,
+        5.16
+      ],
+      "share": 0.001,
+      "chroma": 16.36,
+      "hue": 34.8,
+      "row": 0.559,
+      "role": "shadow"
+    },
+    {
+      "hex": "#7ea48a",
+      "rgb": [
+        125.9,
+        163.7,
+        138.2
+      ],
+      "lab": [
+        63.93,
+        -18.25,
+        9.08
+      ],
+      "share": 0.2328,
+      "chroma": 20.39,
+      "hue": 153.5,
+      "row": 0.423,
+      "role": "haze"
+    }
+  ],
+  "luminance": {
+    "mean": 71.6,
+    "p05": 61.41,
+    "p50": 71.68,
+    "p95": 86.57,
+    "contrast_ratio": 3.39,
+    "hist16": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0018,
+      0.0037,
+      0.0096,
+      0.0229,
+      0.1022,
+      0.2805,
+      0.1835,
+      0.1878,
+      0.1351,
+      0.0652,
+      0.0076
+    ]
+  },
+  "saturation": {
+    "mean": 0.2716,
+    "p10": 0.1713,
+    "p90": 0.4094,
+    "hist10": [
+      0.0072,
+      0.2006,
+      0.4619,
+      0.1836,
+      0.1116,
+      0.0312,
+      0.0029,
+      0.0007,
+      0.0002,
+      0.0
+    ]
+  },
+  "regions": {
+    "sky": {
+      "hex": "#9ec5bf",
+      "lab": [
+        76.65,
+        -13.84,
+        -1.46
+      ],
+      "luminance": 188.29
+    },
+    "mid": {
+      "hex": "#8eb198",
+      "lab": [
+        69.02,
+        -16.98,
+        8.81
+      ],
+      "luminance": 167.56
+    },
+    "ground": {
+      "hex": "#98ba74",
+      "lab": [
+        71.65,
+        -23.82,
+        31.89
+      ],
+      "luminance": 173.87
+    }
+  },
+  "atmosphere": {
+    "horizon_ratio": 0.4166,
+    "haze_strength": 0.3819,
+    "haze_color": "#9ec5bf",
+    "horizon_color": "#8eb198",
+    "depth_layers": {
+      "far": 0.06,
+      "mid": 0.1,
+      "near": 0.157
+    },
+    "depth_band_energy": [
+      0.535,
+      0.89,
+      1.395,
+      2.278,
+      3.791
+    ]
+  },
+  "shadow": {
+    "hex": "#709281",
+    "lab": [
+      57.64,
+      -15.53,
+      5.16
+    ],
+    "temperature_k": 8259
+  },
+  "highlight": {
+    "hex": "#c6e1c4",
+    "lab": [
+      86.92,
+      -14.28,
+      11.21
+    ]
+  },
+  "lighting": {
+    "key_azimuth_deg": 22,
+    "cel_bands": 4,
+    "rim_strength": 0.527,
+    "bloom_threshold": 0.71,
+    "bloom_strength": 0.403,
+    "shadow_softness": 0.653,
+    "contrast": 0.423
+  },
+  "camera": {
+    "horizon_ratio": 0.4166,
+    "fov_deg": 70,
+    "offset": {
+      "x": 0.0,
+      "y": 1.7,
+      "z": 4.5
+    },
+    "pitch_deg": -8,
+    "subject_screen_ratio": 0.18,
+    "layer_ratios": {
+      "far": 0.06,
+      "mid": 0.1,
+      "near": 0.157
+    }
+  },
+  "ui": {
+    "hud_area_ratio": 0.0604,
+    "safe_margin_ratio": 0.035,
+    "accent_hex": "#aecf9a",
+    "accent_source": "cluster",
+    "minimalism": "high"
+  },
+  "frame_stats": [
+    {
+      "index": 1,
+      "horizon_ratio": 0.0681,
+      "luminance_mean": 66.76,
+      "saturation_mean": 0.2789,
+      "contrast_ratio": 2.71,
+      "shadow_hex": "#628371",
+      "sky_hex": "#90bdb8",
+      "ground_hex": "#899e6a"
+    },
+    {
+      "index": 3,
+      "horizon_ratio": 0.2306,
+      "luminance_mean": 69.85,
+      "saturation_mean": 0.2454,
+      "contrast_ratio": 2.21,
+      "shadow_hex": "#759f97",
+      "sky_hex": "#9cc6ba",
+      "ground_hex": "#8bb390"
+    },
+    {
+      "index": 4,
+      "horizon_ratio": 0.4139,
+      "luminance_mean": 79.21,
+      "saturation_mean": 0.3378,
+      "contrast_ratio": 2.96,
+      "shadow_hex": "#699a93",
+      "sky_hex": "#a6d7dd",
+      "ground_hex": "#87bf61"
+    },
+    {
+      "index": 5,
+      "horizon_ratio": 0.4194,
+      "luminance_mean": 73.36,
+      "saturation_mean": 0.2643,
+      "contrast_ratio": 3.79,
+      "shadow_hex": "#617e69",
+      "sky_hex": "#b5d6c8",
+      "ground_hex": "#9ebe70"
+    },
+    {
+      "index": 6,
+      "horizon_ratio": 0.4403,
+      "luminance_mean": 78.26,
+      "saturation_mean": 0.3321,
+      "contrast_ratio": 2.42,
+      "shadow_hex": "#7a9a8c",
+      "sky_hex": "#98c5dd",
+      "ground_hex": "#a5d56a"
+    },
+    {
+      "index": 7,
+      "horizon_ratio": 0.9986,
+      "luminance_mean": 68.2,
+      "saturation_mean": 0.215,
+      "contrast_ratio": 1.87,
+      "shadow_hex": "#889676",
+      "sky_hex": "#98a888",
+      "ground_hex": "#b3ba83"
+    }
+  ],
+  "signature": {
+    "palette": [
+      {
+        "role": "sky",
+        "hex": "#84b2b6",
+        "share": 0.2211
+      },
+      {
+        "role": "foliage",
+        "hex": "#95c56d",
+        "share": 0.1341
+      },
+      {
+        "role": "terrain",
+        "hex": "#84a36b",
+        "share": 0.115
+      },
+      {
+        "role": "accent",
+        "hex": "#aecf9a",
+        "share": 0.0898
+      },
+      {
+        "role": "highlight",
+        "hex": "#c6e1c4",
+        "share": 0.2062
+      },
+      {
+        "role": "shadow",
+        "hex": "#709281",
+        "share": 0.001
+      },
+      {
+        "role": "haze",
+        "hex": "#7ea48a",
+        "share": 0.2328
+      }
+    ],
+    "luminance_mean": 71.6,
+    "saturation_mean": 0.2716,
+    "contrast_ratio": 3.39,
+    "lum_hist16": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0018,
+      0.0037,
+      0.0096,
+      0.0229,
+      0.1022,
+      0.2805,
+      0.1835,
+      0.1878,
+      0.1351,
+      0.0652,
+      0.0076
+    ],
+    "regions": {
+      "sky": "#9ec5bf",
+      "mid": "#8eb198",
+      "ground": "#98ba74"
+    }
+  },
+  "docs": {
+    "look.md": "# Look — material & shader rules\n\nDerived from 6 reference frames of **Super Mario Bros. Wonder**\n(style family: `temperate-grassland`). Numbers are measured, not invented;\nre-measure after changes with `scripts/measure.py`.\n\n## 1. Palette targets\n\n| role | hex | share | L* | chroma | where it lives |\n| --- | --- | --- | --- | --- | --- |\n| sky | `#84b2b6` | 22% | 70 | 16 | upper band, gradient base |\n| foliage | `#95c56d` | 13% | 74 | 50 | grass and canopy mid tones |\n| terrain | `#84a36b` | 12% | 63 | 33 | ground plane, rock, path |\n| accent | `#aecf9a` | 9% | 80 | 31 | HUD marks, luminous props |\n| highlight | `#c6e1c4` | 21% | 87 | 18 | sun-lit edges, bloom core |\n| shadow | `#709281` | 0% | 58 | 16 | form shadows, contact areas |\n| haze | `#7ea48a` | 23% | 64 | 20 | distance fog, horizon band |\n\n- The image sits at **L* 72** on average (`p05 61` / `p50 72` / `p95 87`).\n  Keep the midtone mass in that band; do not crush it with a global multiply.\n- Mean saturation **0.27** (p10 0.17, p90 0.41). Colour is carried by\n  local hue shifts, not by global saturation boosts.\n- Absolute white for highlights: `#c6e1c4` — bloom and speculars clamp here, never pure `#ffffff`.\n- Darkest meaningful tone: `#709281` (shadow temperature ≈ 8259 K, i.e. cool/blue-leaning\n  relative to the key light). Shadows shift **toward `#84b2b6` and away from black**.\n\n## 2. Shading model\n\n- **Cel banding: 4 steps** across the lit hemisphere. Implement as a stepped\n  `dot(N, L)` ramp, not as a texture: `t = floor(t * 4) / (4 - 1)`,\n  then smooth only the terminator with a 2-3 px equivalent of `smoothstep`.\n- **Shadow softness 0.65** — terminators are soft; hard 1-bit cel outlines are wrong for this look.\n- **Rim light strength 0.53** on silhouettes facing away from the key, tinted with\n  `#7ea48a` at 30-50% opacity.\n- **Key direction** ≈ 22° azimuth (0 = straight ahead). Keep one dominant key;\n  fill comes from the sky colour `#84b2b6`.\n- **Bloom threshold 0.71** of the luma range, **strength 0.40**.\n  Bloom only the highlight/sky boundary; the ground plane must stay clean.\n- **Local contrast 0.42** (measured global contrast ratio ≈ 3.4:1).\n  Prefer gentle S-curve grading over strong vignettes.\n\n## 3. Atmospheric perspective (the signature move)\n\n- Horizon sits at **42%** of frame height; haze colour `#7ea48a`.\n- **Haze strength 0.38**: distance fog is present but light — far geometry keeps\n  readable silhouettes. Fade factor by depth: `f = 1 - exp(-d * 0.134)`.\n- Depth layers measured (detail energy): far **6%**, mid **10%**,\n  near **16%**. Distant layers lose saturation and contrast before they lose luminance.\n- Rule: **far = low chroma + high value**, **near = higher chroma + darker shadows**. Never draw a far ridge at\n  the same saturation as the foreground.\n\n## 4. Material recipes\n\n- **Grass / ground**: base `#95c56d`, lit side toward `#84a36b`, shadowed clumps toward\n  `#709281`. Break the surface with 2-3 chromatic steps, not with noise; add wind only in the near\n  third of the frame.\n- **Rock**: `#84a36b` desaturated 10-15%, top faces pick up `#c6e1c4`, undersides fall to\n  `#709281`.\n- **Water**: hue between `#84b2b6` and `#84a36b`, high roughness variance, foam only near\n  intersections.\n- **Luminous props** (shrine, HUD, malice): `#aecf9a` with bloom at threshold 0.71.\n  This is the only place saturated colour is allowed to dominate a small area.\n\n## 5. Post\n\n1. Render with the 4-band ramp.\n2. Apply distance fog toward `#7ea48a`.\n3. Bloom at 0.71 / 0.40.\n4. Gentle grade: lift shadows toward `#709281`, keep highlights under `#c6e1c4`.\n5. Optional 0.5-1.0 px chromatic aberration at frame edges only; vignette ≤ 5%.\n\n## 6. Don't\n\n- Don't crush blacks to `#000` or push whites to `#fff`.\n- Don't apply uniform saturation; hue separation does the work.\n- Don't outline objects with black — silhouettes are separated by value and haze instead.\n- Don't let the HUD use more than the accent colour above; see `ui.md`.\n",
+    "camera.md": "# Camera — framing rules\n\n- **FOV ≈ 70°** horizontal. Wider than 80° flattens the mountains; narrower than 60° turns the\n  scene into a corridor. Keep it in 65-75°.\n- **Third-person rig**: target offset `(x 0.0, y 1.7, z 4.5)`,\n  pitch **-8°**. The camera looks slightly down so the ground plane owns the lower half.\n- **Horizon at 42% of frame height** (measured). Compose the sky band to\n  20%, the horizon band to 42%-60%,\n  foreground ground to the bottom 22%.\n- **Depth layers**: far 6%, mid 10%,\n  near 16% of visual detail energy. Every frame should read as three planes:\n  a hazed silhouette, a readable middle, a detailed foreground.\n- **Subject scale**: character occupies ~18% of frame height, placed on the\n  lower-left or lower-right third — never dead centre unless it is a story beat.\n- **Height**: camera eye ~1.7 m, looking at terrain that rises into the distance; keep the far ridge line\n  inside the upper third.\n- Near plane 0.1 m, far plane ≥ 2000 m so the fog curve has room.\n- For cutaways: tilt to keep the horizon stable; the horizon line is the anchor, not the subject.\n",
+    "ui.md": "# UI — HUD rules\n\n- **HUD footprint 6%** of the frame; minimalism is `high`.\n  If the HUD covers more than ~5% of the frame, it is not this style.\n- **Safe margin 4%** on every edge. Nothing anchors closer.\n- **Accent colour `#aecf9a`** (source: `cluster`). Use it for one thing at a time:\n  hearts/health, stamina, or an objective marker — not two of them in the same corner.\n- **Icon language**: rounded, single-weight, no gradients inside icons; a thin `#c6e1c4` outline\n  keeps them legible over grass and sky.\n- **Health row**: top-left, icon height ≈ 2.2% of frame height, 0.4% gaps, max one row.\n- **Gauges**: bottom-centre, radius ≈ 3.5% of frame width, arc stroke 3-4 px, fill colour = accent.\n- **Typography**: sentence case, 12-16 px equivalent, `#c6e1c4` at 85% opacity, no drop shadows\n  heavier than 1 px.\n- **Motion**: fade in over 150-250 ms, never bounce. HUD is present only when it changes state.\n"
+  }
+}

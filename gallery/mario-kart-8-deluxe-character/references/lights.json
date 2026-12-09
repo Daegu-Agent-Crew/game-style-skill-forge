@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "game": "Mario Kart 8 Deluxe",
+    "character": "Princess Peach",
+    "slug": "mario-kart-8-deluxe-character",
+    "generated_at": "2026-12-09T06:45:57+00:00"
+  },
+  "key": {
+    "azimuth_deg": 315,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#e7b220",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#8a431b",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#fffefe",
+    "strength": 0.65,
+    "width": 0.42,
+    "side": "left"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 2,
+    "softness": 0.055,
+    "shadow_hex": "#8a431b"
+  },
+  "outline": {
+    "color": "#654146",
+    "thickness_ratio": 0.0124,
+    "enabled": true
+  },
+  "background": {
+    "top": "#ffffff",
+    "bottom": "#e6e6e6"
+  },
+  "palette": {
+    "skin_lit": "#e7b220",
+    "skin_shadow": "#8a431b",
+    "hair": "#909090",
+    "outfit_primary": "#eb91b7",
+    "outfit_secondary": "#362c2c",
+    "trim_accent": "#f8ca3d",
+    "eye_accent": "#fede36"
+  },
+  "proportions": {
+    "head_to_body": 5.12,
+    "head_height_ratio": 0.1951,
+    "head_width_ratio": 1.514,
+    "shoulder_head_ratio": 1.119,
+    "segment_ratios": {
+      "head": 0.1951,
+      "torso": 0.3249,
+      "legs": 0.48
+    },
+    "silhouette_margin": {
+      "top": 0.0167,
+      "bottom": 0.0042,
+      "left": 0.1694,
+      "right": 0.1195
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 5.12,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 948
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 5.19,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 4.52,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 908
+      },
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.93,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 896
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 4.48,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 864
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 5.91,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 952
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 4.75,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 916
+      }
+    ],
+    "geometry_frames": [
+      "frame-03.png",
+      "frame-02.png",
+      "frame-07.png",
+      "frame-05.png",
+      "frame-06.png",
+      "frame-04.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#e7b220",
+      "skin_shadow": "#8a431b",
+      "hair": "#909090",
+      "outfit_primary": "#eb91b7",
+      "outfit_secondary": "#362c2c",
+      "trim_accent": "#f8ca3d",
+      "eye_accent": "#fede36"
+    },
+    "head_to_body": 5.12,
+    "head_height_ratio": 0.1951,
+    "head_width_ratio": 1.514,
+    "shoulder_head_ratio": 1.119,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0124,
+      "tone_hex": "#654146"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 0.65,
+      "color": "#fffefe",
+      "side": "left"
+    }
+  }
+}

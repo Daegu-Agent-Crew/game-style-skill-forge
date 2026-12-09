@@ -1,0 +1,23 @@
+:root {
+  /* Luigi's Mansion 3 — measured palette tokens */
+  --style-sky: #5b6668;
+  --style-haze: #a99436;
+  --style-foliage: #2d533e;
+  --style-terrain: #442514;
+  --style-shadow: #171715;
+  --style-highlight: #aba774;
+  --style-accent: #337657;
+  --style-region-sky: #62613f;
+  --style-region-mid: #4f5739;
+  --style-region-ground: #374431;
+
+  --style-cel-bands: 3;
+  --style-rim: 0.75;
+  --style-bloom-threshold: 0.54;
+  --style-bloom-strength: 0.25;
+  --style-haze-strength: 0.00;
+  --style-horizon: 0.17;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #5b6668 0%, #a99436 17%);
+}

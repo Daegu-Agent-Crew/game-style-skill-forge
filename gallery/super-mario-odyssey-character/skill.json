@@ -1,0 +1,57 @@
+{
+  "slug": "super-mario-odyssey-character",
+  "game": "Super Mario Odyssey",
+  "character": "Mario",
+  "mode": "character",
+  "generated_at": "2026-12-09T06:45:04+00:00",
+  "files": [
+    "SKILL.md",
+    "assets/palette-sheet.png",
+    "assets/proportion-guide.png",
+    "assets/proportion-guide.svg",
+    "assets/shader-tokens.glsl",
+    "assets/tokens.css",
+    "assets/tokens.json",
+    "prompts/character.md",
+    "prompts/environment.md",
+    "prompts/items.md",
+    "prompts/prompts.json",
+    "prompts/ui_elements.md",
+    "references/SOURCES.md",
+    "references/character.json",
+    "references/character.md",
+    "references/lights.json",
+    "scripts/character-harness.html",
+    "scripts/character-harness.js",
+    "scripts/character_measure.py"
+  ],
+  "tiers": {
+    "skill": "SKILL.md",
+    "references": [
+      "references/SOURCES.md",
+      "references/character.json",
+      "references/character.md",
+      "references/lights.json"
+    ],
+    "assets": [
+      "assets/palette-sheet.png",
+      "assets/proportion-guide.png",
+      "assets/proportion-guide.svg",
+      "assets/shader-tokens.glsl",
+      "assets/tokens.css",
+      "assets/tokens.json"
+    ],
+    "scripts": [
+      "scripts/character-harness.html",
+      "scripts/character-harness.js",
+      "scripts/character_measure.py"
+    ],
+    "prompts": [
+      "prompts/character.md",
+      "prompts/environment.md",
+      "prompts/items.md",
+      "prompts/prompts.json",
+      "prompts/ui_elements.md"
+    ]
+  }
+}

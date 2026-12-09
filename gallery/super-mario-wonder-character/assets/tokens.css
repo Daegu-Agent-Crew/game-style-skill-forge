@@ -1,0 +1,20 @@
+:root {
+  /* Super Mario Bros. Wonder — Luigi character tokens (measured) */
+  --char-skin-lit: #febf1e;
+  --char-skin-shadow: #b67709;
+  --char-hair: #1a7a09;
+  --char-outfit-primary: #272c4e;
+  --char-outfit-secondary: #1c8d09;
+  --char-trim-accent: #2cc312;
+  --char-eye-accent: #208f0c;
+
+  --char-outline: #2d4027;
+  --char-outline-width: 7.0px;
+  --char-rim: #ffffff;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 3.19;
+  --char-shoulder-ratio: 1.28;
+  --char-cel-bands: 4;
+}

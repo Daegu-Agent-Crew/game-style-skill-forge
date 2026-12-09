@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "game": "Pikmin 4",
+    "slug": "pikmin-4",
+    "generated_at": "2026-12-09T06:45:24+00:00",
+    "extractor_version": "1.0.0",
+    "method": "CIELAB k-means (k=7) + region statistics over normalised 1280x720 frames",
+    "frames_total": 8,
+    "frames_used": 4,
+    "variant_frames": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "style_family": "temperate-grassland",
+    "palette_frames": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "index": 1,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/49/BotW_Hyrule_Field_Korok_3.png/revision/latest?cb=20220801044625",
+        "file": "frames/frame-07.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.5485,
+        "caption": "File:BotW Hyrule Field Korok 3.png"
+      },
+      {
+        "index": 3,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/42/BotW_Hyrule_Field_Korok_8.png/revision/latest?cb=20220914044038",
+        "file": "frames/frame-05.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.4831,
+        "caption": "File:BotW Hyrule Field Korok 8.png"
+      },
+      {
+        "index": 4,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/8/84/BotW_Forest_Landscape.png/revision/latest?cb=20170113142319",
+        "file": "frames/frame-01.png",
+        "width": 1920,
+        "height": 1090,
+        "quality": 0.4284,
+        "caption": "File:BotW Forest Landscape.png"
+      },
+      {
+        "index": 5,
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/43/BotW_Parache_Plains_Korok.png/revision/latest?cb=20220820200031",
+        "file": "frames/frame-06.png",
+        "width": 1920,
+        "height": 1080,
+        "quality": 0.3314,
+        "caption": "File:BotW Parache Plains Korok.png"
+      }
+    ]
+  },
+  "style_summary": {
+    "time_of_day": "day",
+    "weather": "clear",
+    "look": "stylised painterly realism, soft cel banding, strong aerial perspective",
+    "family": "temperate-grassland",
+    "keywords": [
+      "open-air",
+      "soft cel shading",
+      "aerial perspective",
+      "luminescent accents",
+      "minimal HUD"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#83acc8",
+      "rgb": [
+        131.1,
+        172.2,
+        200.1
+      ],
+      "lab": [
+        68.46,
+        -7.03,
+        -18.61
+      ],
+      "share": 0.1558,
+      "chroma": 19.89,
+      "hue": 249.3,
+      "row": 0.525,
+      "role": "sky"
+    },
+    {
+      "hex": "#83ad91",
+      "rgb": [
+        130.9,
+        173.3,
+        144.9
+      ],
+      "lab": [
+        67.17,
+        -20.17,
+        10.02
+      ],
+      "share": 0.1816,
+      "chroma": 22.52,
+      "hue": 153.6,
+      "row": 0.637,
+      "role": "foliage"
+    },
+    {
+      "hex": "#bac4ab",
+      "rgb": [
+        185.9,
+        195.7,
+        171.4
+      ],
+      "lab": [
+        77.7,
+        -7.72,
+        11.05
+      ],
+      "share": 0.1552,
+      "chroma": 13.48,
+      "hue": 124.9,
+      "row": 0.506,
+      "role": "terrain"
+    },
+    {
+      "hex": "#97c459",
+      "rgb": [
+        150.8,
+        195.9,
+        89.0
+      ],
+      "lab": [
+        74.01,
+        -32.16,
+        48.21
+      ],
+      "share": 0.1538,
+      "chroma": 57.95,
+      "hue": 123.7,
+      "row": 0.335,
+      "role": "accent"
+    },
+    {
+      "hex": "#d0e2b4",
+      "rgb": [
+        208.0,
+        226.0,
+        180.0
+      ],
+      "lab": [
+        87.53,
+        -13.92,
+        20.53
+      ],
+      "share": 0.1513,
+      "chroma": 24.8,
+      "hue": 123.0,
+      "row": 0.611,
+      "role": "highlight"
+    },
+    {
+      "hex": "#71897c",
+      "rgb": [
+        113.0,
+        137.0,
+        124.0
+      ],
+      "lab": [
+        54.92,
+        -11.35,
+        4.12
+      ],
+      "share": 0.076,
+      "chroma": 12.07,
+      "hue": 143.3,
+      "row": 0.348,
+      "role": "shadow"
+    },
+    {
+      "hex": "#99bcc1",
+      "rgb": [
+        153.4,
+        188.0,
+        193.0
+      ],
+      "lab": [
+        73.96,
+        -10.51,
+        -6.36
+      ],
+      "share": 0.1263,
+      "chroma": 12.29,
+      "hue": 211.2,
+      "row": 0.424,
+      "role": "haze"
+    }
+  ],
+  "luminance": {
+    "mean": 71.21,
+    "p05": 58.52,
+    "p50": 70.48,
+    "p95": 85.78,
+    "contrast_ratio": 4.1,
+    "hist16": [
+      0.0,
+      0.0,
+      0.0,
+      0.0002,
+      0.0005,
+      0.0014,
+      0.0241,
+      0.0164,
+      0.0178,
+      0.0355,
+      0.268,
+      0.2588,
+      0.2255,
+      0.1193,
+      0.0319,
+      0.0007
+    ]
+  },
+  "saturation": {
+    "mean": 0.2988,
+    "p10": 0.1253,
+    "p90": 0.4684,
+    "hist10": [
+      0.0781,
+      0.1681,
+      0.3246,
+      0.2093,
+      0.1108,
+      0.0755,
+      0.0257,
+      0.0062,
+      0.0016,
+      0.0003
+    ]
+  },
+  "regions": {
+    "sky": {
+      "hex": "#94b9c4",
+      "lab": [
+        72.8,
+        -9.78,
+        -9.9
+      ],
+      "luminance": 177.71
+    },
+    "mid": {
+      "hex": "#95b08f",
+      "lab": [
+        69.01,
+        -15.38,
+        13.67
+      ],
+      "luminance": 167.77
+    },
+    "ground": {
+      "hex": "#9ec574",
+      "lab": [
+        75.08,
+        -27.16,
+        36.5
+      ],
+      "luminance": 182.74
+    }
+  },
+  "atmosphere": {
+    "horizon_ratio": 0.2521,
+    "haze_strength": 0.2712,
+    "haze_color": "#94b9c4",
+    "horizon_color": "#95b08f",
+    "depth_layers": {
+      "far": 0.059,
+      "mid": 0.152,
+      "near": 0.233
+    },
+    "depth_band_energy": [
+      0.737,
+      1.882,
+      2.893,
+      3.897,
+      3.0
+    ]
+  },
+  "shadow": {
+    "hex": "#71897c",
+    "lab": [
+      54.92,
+      -11.35,
+      4.12
+    ],
+    "temperature_k": 7648
+  },
+  "highlight": {
+    "hex": "#d0e2b4",
+    "lab": [
+      87.53,
+      -13.92,
+      20.53
+    ]
+  },
+  "lighting": {
+    "key_azimuth_deg": 180,
+    "cel_bands": 4,
+    "rim_strength": 0.53,
+    "bloom_threshold": 0.703,
+    "bloom_strength": 0.358,
+    "shadow_softness": 0.608,
+    "contrast": 0.512
+  },
+  "camera": {
+    "horizon_ratio": 0.2521,
+    "fov_deg": 70,
+    "offset": {
+      "x": 0.0,
+      "y": 1.7,
+      "z": 4.5
+    },
+    "pitch_deg": -8,
+    "subject_screen_ratio": 0.18,
+    "layer_ratios": {
+      "far": 0.059,
+      "mid": 0.152,
+      "near": 0.233
+    }
+  },
+  "ui": {
+    "hud_area_ratio": 0.0166,
+    "safe_margin_ratio": 0.035,
+    "accent_hex": "#97c459",
+    "accent_source": "cluster",
+    "minimalism": "high"
+  },
+  "frame_stats": [
+    {
+      "index": 1,
+      "horizon_ratio": 0.25,
+      "luminance_mean": 66.96,
+      "saturation_mean": 0.3301,
+      "contrast_ratio": 4.27,
+      "shadow_hex": "#576261",
+      "sky_hex": "#88abc4",
+      "ground_hex": "#95c256"
+    },
+    {
+      "index": 3,
+      "horizon_ratio": 0.2542,
+      "luminance_mean": 77.43,
+      "saturation_mean": 0.3604,
+      "contrast_ratio": 1.99,
+      "shadow_hex": "#85a88f",
+      "sky_hex": "#a6c7d3",
+      "ground_hex": "#96c35c"
+    },
+    {
+      "index": 4,
+      "horizon_ratio": 0.2306,
+      "luminance_mean": 69.85,
+      "saturation_mean": 0.2454,
+      "contrast_ratio": 2.21,
+      "shadow_hex": "#759f97",
+      "sky_hex": "#9cc6ba",
+      "ground_hex": "#8bb390"
+    },
+    {
+      "index": 5,
+      "horizon_ratio": 0.4889,
+      "luminance_mean": 72.57,
+      "saturation_mean": 0.2675,
+      "contrast_ratio": 3.88,
+      "shadow_hex": "#727c6b",
+      "sky_hex": "#85abc0",
+      "ground_hex": "#c0dc8d"
+    }
+  ],
+  "signature": {
+    "palette": [
+      {
+        "role": "sky",
+        "hex": "#83acc8",
+        "share": 0.1558
+      },
+      {
+        "role": "foliage",
+        "hex": "#83ad91",
+        "share": 0.1816
+      },
+      {
+        "role": "terrain",
+        "hex": "#bac4ab",
+        "share": 0.1552
+      },
+      {
+        "role": "accent",
+        "hex": "#97c459",
+        "share": 0.1538
+      },
+      {
+        "role": "highlight",
+        "hex": "#d0e2b4",
+        "share": 0.1513
+      },
+      {
+        "role": "shadow",
+        "hex": "#71897c",
+        "share": 0.076
+      },
+      {
+        "role": "haze",
+        "hex": "#99bcc1",
+        "share": 0.1263
+      }
+    ],
+    "luminance_mean": 71.21,
+    "saturation_mean": 0.2988,
+    "contrast_ratio": 4.1,
+    "lum_hist16": [
+      0.0,
+      0.0,
+      0.0,
+      0.0002,
+      0.0005,
+      0.0014,
+      0.0241,
+      0.0164,
+      0.0178,
+      0.0355,
+      0.268,
+      0.2588,
+      0.2255,
+      0.1193,
+      0.0319,
+      0.0007
+    ],
+    "regions": {
+      "sky": "#94b9c4",
+      "mid": "#95b08f",
+      "ground": "#9ec574"
+    }
+  },
+  "docs": {
+    "look.md": "# Look — material & shader rules\n\nDerived from 4 reference frames of **Pikmin 4**\n(style family: `temperate-grassland`). Numbers are measured, not invented;\nre-measure after changes with `scripts/measure.py`.\n\n## 1. Palette targets\n\n| role | hex | share | L* | chroma | where it lives |\n| --- | --- | --- | --- | --- | --- |\n| sky | `#83acc8` | 16% | 68 | 20 | upper band, gradient base |\n| foliage | `#83ad91` | 18% | 67 | 23 | grass and canopy mid tones |\n| terrain | `#bac4ab` | 16% | 78 | 13 | ground plane, rock, path |\n| accent | `#97c459` | 15% | 74 | 58 | HUD marks, luminous props |\n| highlight | `#d0e2b4` | 15% | 88 | 25 | sun-lit edges, bloom core |\n| shadow | `#71897c` | 8% | 55 | 12 | form shadows, contact areas |\n| haze | `#99bcc1` | 13% | 74 | 12 | distance fog, horizon band |\n\n- The image sits at **L* 71** on average (`p05 59` / `p50 70` / `p95 86`).\n  Keep the midtone mass in that band; do not crush it with a global multiply.\n- Mean saturation **0.30** (p10 0.13, p90 0.47). Colour is carried by\n  local hue shifts, not by global saturation boosts.\n- Absolute white for highlights: `#d0e2b4` — bloom and speculars clamp here, never pure `#ffffff`.\n- Darkest meaningful tone: `#71897c` (shadow temperature ≈ 7648 K, i.e. cool/blue-leaning\n  relative to the key light). Shadows shift **toward `#83acc8` and away from black**.\n\n## 2. Shading model\n\n- **Cel banding: 4 steps** across the lit hemisphere. Implement as a stepped\n  `dot(N, L)` ramp, not as a texture: `t = floor(t * 4) / (4 - 1)`,\n  then smooth only the terminator with a 2-3 px equivalent of `smoothstep`.\n- **Shadow softness 0.61** — terminators are soft; hard 1-bit cel outlines are wrong for this look.\n- **Rim light strength 0.53** on silhouettes facing away from the key, tinted with\n  `#99bcc1` at 30-50% opacity.\n- **Key direction** ≈ 180° azimuth (0 = straight ahead). Keep one dominant key;\n  fill comes from the sky colour `#83acc8`.\n- **Bloom threshold 0.70** of the luma range, **strength 0.36**.\n  Bloom only the highlight/sky boundary; the ground plane must stay clean.\n- **Local contrast 0.51** (measured global contrast ratio ≈ 4.1:1).\n  Prefer gentle S-curve grading over strong vignettes.\n\n## 3. Atmospheric perspective (the signature move)\n\n- Horizon sits at **25%** of frame height; haze colour `#99bcc1`.\n- **Haze strength 0.27**: distance fog is present but light — far geometry keeps\n  readable silhouettes. Fade factor by depth: `f = 1 - exp(-d * 0.095)`.\n- Depth layers measured (detail energy): far **6%**, mid **15%**,\n  near **23%**. Distant layers lose saturation and contrast before they lose luminance.\n- Rule: **far = low chroma + high value**, **near = higher chroma + darker shadows**. Never draw a far ridge at\n  the same saturation as the foreground.\n\n## 4. Material recipes\n\n- **Grass / ground**: base `#83ad91`, lit side toward `#bac4ab`, shadowed clumps toward\n  `#71897c`. Break the surface with 2-3 chromatic steps, not with noise; add wind only in the near\n  third of the frame.\n- **Rock**: `#bac4ab` desaturated 10-15%, top faces pick up `#d0e2b4`, undersides fall to\n  `#71897c`.\n- **Water**: hue between `#83acc8` and `#bac4ab`, high roughness variance, foam only near\n  intersections.\n- **Luminous props** (shrine, HUD, malice): `#97c459` with bloom at threshold 0.70.\n  This is the only place saturated colour is allowed to dominate a small area.\n\n## 5. Post\n\n1. Render with the 4-band ramp.\n2. Apply distance fog toward `#99bcc1`.\n3. Bloom at 0.70 / 0.36.\n4. Gentle grade: lift shadows toward `#71897c`, keep highlights under `#d0e2b4`.\n5. Optional 0.5-1.0 px chromatic aberration at frame edges only; vignette ≤ 5%.\n\n## 6. Don't\n\n- Don't crush blacks to `#000` or push whites to `#fff`.\n- Don't apply uniform saturation; hue separation does the work.\n- Don't outline objects with black — silhouettes are separated by value and haze instead.\n- Don't let the HUD use more than the accent colour above; see `ui.md`.\n",
+    "camera.md": "# Camera — framing rules\n\n- **FOV ≈ 70°** horizontal. Wider than 80° flattens the mountains; narrower than 60° turns the\n  scene into a corridor. Keep it in 65-75°.\n- **Third-person rig**: target offset `(x 0.0, y 1.7, z 4.5)`,\n  pitch **-8°**. The camera looks slightly down so the ground plane owns the lower half.\n- **Horizon at 25% of frame height** (measured). Compose the sky band to\n  20%, the horizon band to 42%-60%,\n  foreground ground to the bottom 22%.\n- **Depth layers**: far 6%, mid 15%,\n  near 23% of visual detail energy. Every frame should read as three planes:\n  a hazed silhouette, a readable middle, a detailed foreground.\n- **Subject scale**: character occupies ~18% of frame height, placed on the\n  lower-left or lower-right third — never dead centre unless it is a story beat.\n- **Height**: camera eye ~1.7 m, looking at terrain that rises into the distance; keep the far ridge line\n  inside the upper third.\n- Near plane 0.1 m, far plane ≥ 2000 m so the fog curve has room.\n- For cutaways: tilt to keep the horizon stable; the horizon line is the anchor, not the subject.\n",
+    "ui.md": "# UI — HUD rules\n\n- **HUD footprint 2%** of the frame; minimalism is `high`.\n  If the HUD covers more than ~5% of the frame, it is not this style.\n- **Safe margin 4%** on every edge. Nothing anchors closer.\n- **Accent colour `#97c459`** (source: `cluster`). Use it for one thing at a time:\n  hearts/health, stamina, or an objective marker — not two of them in the same corner.\n- **Icon language**: rounded, single-weight, no gradients inside icons; a thin `#d0e2b4` outline\n  keeps them legible over grass and sky.\n- **Health row**: top-left, icon height ≈ 2.2% of frame height, 0.4% gaps, max one row.\n- **Gauges**: bottom-centre, radius ≈ 3.5% of frame width, arc stroke 3-4 px, fill colour = accent.\n- **Typography**: sentence case, 12-16 px equivalent, `#d0e2b4` at 85% opacity, no drop shadows\n  heavier than 1 px.\n- **Motion**: fade in over 150-250 ms, never bounce. HUD is present only when it changes state.\n"
+  }
+}

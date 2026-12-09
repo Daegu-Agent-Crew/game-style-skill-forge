@@ -1,0 +1,206 @@
+{
+  "skill": "splatoon-3",
+  "game": "Splatoon 3",
+  "verified_at": "2026-12-09T06:46:22+00:00",
+  "passed": false,
+  "score": 61.1,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 9.79,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": false,
+      "value": 16.45,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 24.91,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": false,
+      "value": 54.650001525878906,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 1.39,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": true,
+      "value": 0.037,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": false,
+      "value": 0.5139,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.659,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 9.79,
+    "accent_target": "#88adc9",
+    "accent_render": "#809e58",
+    "accent_de": 54.650001525878906,
+    "palette_de_p90": 16.45,
+    "region_de": {
+      "sky": 15.57,
+      "mid": 11.24,
+      "ground": 24.91
+    },
+    "region_de_max": 24.91,
+    "luminance_mean": 68.35,
+    "luminance_target": 66.96,
+    "luminance_diff": 1.39,
+    "saturation_mean": 0.2758,
+    "saturation_target": 0.3128,
+    "saturation_diff": 0.037,
+    "hist_l1": 0.5139,
+    "contrast_ratio": 4.76,
+    "contrast_target": 7.22,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#d6ebe5",
+        "share": 0.1802
+      },
+      {
+        "hex": "#9ab76a",
+        "share": 0.1779
+      },
+      {
+        "hex": "#738a5f",
+        "share": 0.1567
+      },
+      {
+        "hex": "#9cb17c",
+        "share": 0.1412
+      },
+      {
+        "hex": "#839f60",
+        "share": 0.1343
+      },
+      {
+        "hex": "#5d7255",
+        "share": 0.1153
+      },
+      {
+        "hex": "#b8c4ae",
+        "share": 0.0944
+      }
+    ],
+    "render_regions": {
+      "sky": "#d4e7e1",
+      "mid": "#859e67",
+      "ground": "#738a5e"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#d7efea",
+        "nearest_render": "#d6ebe5",
+        "de": 1.82,
+        "share": 0.1248
+      },
+      {
+        "role": "foliage",
+        "target": "#86a55c",
+        "nearest_render": "#839f60",
+        "de": 5.51,
+        "share": 0.2427
+      },
+      {
+        "role": "terrain",
+        "target": "#9ec655",
+        "nearest_render": "#9ab76a",
+        "de": 18.15,
+        "share": 0.1471
+      },
+      {
+        "role": "highlight",
+        "target": "#dfe2cd",
+        "nearest_render": "#d6ebe5",
+        "de": 10.14,
+        "share": 0.0964
+      },
+      {
+        "role": "shadow",
+        "target": "#4c5f50",
+        "nearest_render": "#5d7255",
+        "de": 10.91,
+        "share": 0.1564
+      },
+      {
+        "role": "haze",
+        "target": "#969c8e",
+        "nearest_render": "#b8c4ae",
+        "de": 14.76,
+        "share": 0.1202
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/splatoon-3/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "d44ffb8616b6e4639ea8034ce2b10c632bac9483048c8f98ad4a1870795cb390",
+    "elapsed_ms": 1388
+  },
+  "harness": {
+    "game": "Splatoon 3",
+    "slug": "splatoon-3",
+    "width": 1280,
+    "height": 720,
+    "bands": 4,
+    "horizon": 0.28,
+    "palette": {
+      "sky": "#d7efea",
+      "haze": "#969c8e",
+      "foliage": "#86a55c",
+      "terrain": "#9ec655",
+      "shadow": "#4c5f50",
+      "highlight": "#dfe2cd",
+      "accent": "#88adc9"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

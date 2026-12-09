@@ -1,0 +1,20 @@
+:root {
+  /* Paper Mario: The Thousand-Year Door — Paper Mario character tokens (measured) */
+  --char-skin-lit: #e7c39d;
+  --char-skin-shadow: #34896b;
+  --char-hair: #e1c367;
+  --char-outfit-primary: #3764a1;
+  --char-outfit-secondary: #bb8e6c;
+  --char-trim-accent: #d8b053;
+  --char-eye-accent: #22503e;
+
+  --char-outline: #443d36;
+  --char-outline-width: 4.0px;
+  --char-rim: #f3efe6;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 6.50;
+  --char-shoulder-ratio: 1.11;
+  --char-cel-bands: 4;
+}

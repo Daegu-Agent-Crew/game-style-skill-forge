@@ -1,0 +1,23 @@
+:root {
+  /* Mario Kart 8 Deluxe — measured palette tokens */
+  --style-sky: #93c7c6;
+  --style-haze: #94ac8d;
+  --style-foliage: #778240;
+  --style-terrain: #789b9a;
+  --style-shadow: #6a826a;
+  --style-highlight: #b6d6be;
+  --style-accent: #be9e5d;
+  --style-region-sky: #8fbbb2;
+  --style-region-mid: #8ca78e;
+  --style-region-ground: #8ea06e;
+
+  --style-cel-bands: 4;
+  --style-rim: 0.55;
+  --style-bloom-threshold: 0.65;
+  --style-bloom-strength: 0.33;
+  --style-haze-strength: 0.19;
+  --style-horizon: 0.32;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #93c7c6 0%, #94ac8d 32%);
+}

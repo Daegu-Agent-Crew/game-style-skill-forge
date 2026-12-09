@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "game": "Splatoon 3",
+    "character": "Inkling",
+    "slug": "splatoon-3-character",
+    "generated_at": "2026-12-09T06:46:41+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 6,
+    "frames_used": 6,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-05.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/splatoon/images/3/37/Inkling-Boy-Amiibo-2.jpg/revision/latest?cb=20150403140819",
+        "page_url": "https://splatoon.fandom.com/wiki/File%3AInkling-Boy-Amiibo-2.jpg",
+        "caption": "File:Inkling-Boy-Amiibo-2.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 612,
+        "head_to_body": 5.42,
+        "ratio_valid": true,
+        "coverage": 0.1701,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/splatoon/images/e/eb/Inkling-Boy-Amiibo-3.jpg/revision/latest?cb=20150403140820",
+        "page_url": "https://splatoon.fandom.com/wiki/File%3AInkling-Boy-Amiibo-3.jpg",
+        "caption": "File:Inkling-Boy-Amiibo-3.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 564,
+        "head_to_body": 6.06,
+        "ratio_valid": true,
+        "coverage": 0.1311,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/splatoon/images/0/02/Inkling-Boy-Amiibo-4.jpg/revision/latest?cb=20150403140820",
+        "page_url": "https://splatoon.fandom.com/wiki/File%3AInkling-Boy-Amiibo-4.jpg",
+        "caption": "File:Inkling-Boy-Amiibo-4.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 572,
+        "head_to_body": 5.06,
+        "ratio_valid": true,
+        "coverage": 0.1711,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-03.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/splatoon/images/0/0f/AirCommander-Falco-Inkling.PNG/revision/latest?cb=20180627183104",
+        "page_url": "https://splatoon.fandom.com/wiki/File%3AAirCommander-Falco-Inkling.PNG",
+        "caption": "File:AirCommander-Falco-Inkling.PNG",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 816,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3241,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-06.png",
+        "provider": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Hisashi_Nogami_2018.png",
+        "page_url": "https://en.wikipedia.org/wiki/Splatoon",
+        "caption": "File:Hisashi Nogami 2018.png",
+        "license": "fair-use / public encyclopedia media — analysis use only, never redistributed",
+        "height_px": 808,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.2834,
+        "background_hex": "#03090d"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/splatoon/images/0/0c/Inkling-Girl-Amiibo-3.jpg/revision/latest?cb=20150403140822",
+        "page_url": "https://splatoon.fandom.com/wiki/File%3AInkling-Girl-Amiibo-3.jpg",
+        "caption": "File:Inkling-Girl-Amiibo-3.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 536,
+        "head_to_body": 6.62,
+        "ratio_valid": true,
+        "coverage": 0.1809,
+        "background_hex": "#ffffff"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 5.42,
+    "head_height_ratio": 0.1846,
+    "head_width_ratio": 1.239,
+    "shoulder_head_ratio": 1.476,
+    "segment_ratios": {
+      "head": 0.1846,
+      "torso": 0.2906,
+      "legs": 0.5248
+    },
+    "silhouette_margin": {
+      "top": 0.1938,
+      "bottom": 0.1875,
+      "left": 0.2528,
+      "right": 0.2417
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 5.42,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 612
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 6.06,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 564
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 5.06,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 572
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 816
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 808
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 6.62,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 536
+      }
+    ],
+    "geometry_frames": [
+      "frame-05.png",
+      "frame-02.png",
+      "frame-04.png",
+      "frame-01.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 7.0,
+    "thickness_ratio": 0.0202,
+    "tone_hex": "#856360",
+    "tint": "tinted",
+    "frames_with_outline": 2,
+    "hull_scale": 1.0283
+  },
+  "palette": {
+    "skin_lit": "#4363bc",
+    "skin_shadow": "#022a86",
+    "hair": "#1c3288",
+    "outfit_primary": "#d1bfb1",
+    "outfit_secondary": "#4c67b6",
+    "trim_accent": "#0130c6",
+    "eye_accent": "#071c4d"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#4363bc",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#4363bc",
+        "#b0b3c8",
+        "#acb9dd"
+      ],
+      "source": "face band (median)",
+      "n_px": 4233
+    },
+    "skin_shadow": {
+      "hex": "#022a86",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#022a86",
+        "#413983",
+        "#4c6fc9"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 4233
+    },
+    "hair": {
+      "hex": "#1c3288",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#1c3288",
+        "#2a30b2",
+        "#5f7cc9"
+      ],
+      "source": "crown band (median)",
+      "n_px": 2548
+    },
+    "outfit_primary": {
+      "hex": "#d1bfb1",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#d1bfb1",
+        "#ead7c3",
+        "#2b57bc"
+      ],
+      "source": "torso band (median)",
+      "n_px": 41184
+    },
+    "outfit_secondary": {
+      "hex": "#4c67b6",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#4c67b6",
+        "#2651b6",
+        "#e9d3bf"
+      ],
+      "source": "torso band (median)",
+      "n_px": 41184
+    },
+    "trim_accent": {
+      "hex": "#0130c6",
+      "frames_found": 3,
+      "confidence": 1.0,
+      "sample": [
+        "#0130c6",
+        "#bdd106",
+        "#c4cd0f"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 412
+    },
+    "eye_accent": {
+      "hex": "#071c4d",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      48.2,
+      51.8,
+      62.5,
+      69.6,
+      76.8,
+      80.4,
+      83.9,
+      94.6
+    ],
+    "shadow_lift": 0.491,
+    "shadow_hex": "#022a86"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#fefffd",
+    "side": "right",
+    "frames_with_rim": 4
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#4363bc",
+      "skin_shadow": "#022a86",
+      "hair": "#1c3288",
+      "outfit_primary": "#d1bfb1",
+      "outfit_secondary": "#4c67b6",
+      "trim_accent": "#0130c6",
+      "eye_accent": "#071c4d"
+    },
+    "head_to_body": 5.42,
+    "head_height_ratio": 0.1846,
+    "head_width_ratio": 1.239,
+    "shoulder_head_ratio": 1.476,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0202,
+      "tone_hex": "#856360"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#fefffd",
+      "side": "right"
+    }
+  }
+}

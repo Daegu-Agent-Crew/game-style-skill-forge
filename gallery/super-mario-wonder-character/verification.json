@@ -1,0 +1,250 @@
+{
+  "skill": "super-mario-wonder-character",
+  "mode": "character",
+  "game": "Super Mario Bros. Wonder",
+  "character": "Luigi",
+  "verified_at": "2026-12-09T06:46:44+00:00",
+  "passed": true,
+  "score": 88.3,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 10.58,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": true,
+      "value": 3.87,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 8.03,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.35,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.06,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 7.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 10.58,
+    "palette": {
+      "skin_lit": {
+        "target": "#febf1e",
+        "render": "#fbbb28",
+        "de": 3.87
+      },
+      "skin_shadow": {
+        "target": "#b67709",
+        "render": "#e0a62c",
+        "de": 18.87
+      },
+      "hair": {
+        "target": "#1a7a09",
+        "render": "#3b7f1c",
+        "de": 8.03
+      },
+      "outfit_primary": {
+        "target": "#272c4e",
+        "render": "#34354e",
+        "de": 7.39
+      },
+      "outfit_secondary": {
+        "target": "#1c8d09",
+        "render": "#2f9119",
+        "de": 3.86
+      },
+      "trim_accent": {
+        "target": "#2cc312",
+        "render": "#2f9119",
+        "de": 28.43
+      },
+      "eye_accent": {
+        "target": "#208f0c",
+        "render": "#2f9119",
+        "de": 3.62
+      }
+    },
+    "skin_de": 3.87,
+    "hair_de": 8.03,
+    "head_to_body_render": 3.54,
+    "head_to_body_target": 3.19,
+    "head_to_body_err": 0.35,
+    "shoulder_render": 1.22,
+    "shoulder_target": 1.28,
+    "shoulder_err": 0.06,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      22.9
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 7.0,
+      "coverage": 0.534,
+      "tone": "#645d5a"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 7.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.26019999384880066
+      },
+      {
+        "hex": "#2f9119",
+        "share": 0.1281999945640564
+      },
+      {
+        "hex": "#5f822d",
+        "share": 0.12269999831914902
+      },
+      {
+        "hex": "#3b7f1c",
+        "share": 0.09589999914169312
+      },
+      {
+        "hex": "#34354e",
+        "share": 0.09220000356435776
+      },
+      {
+        "hex": "#594943",
+        "share": 0.07919999957084656
+      },
+      {
+        "hex": "#fbbb28",
+        "share": 0.07909999787807465
+      },
+      {
+        "hex": "#e0a62c",
+        "share": 0.07490000128746033
+      },
+      {
+        "hex": "#5d5626",
+        "share": 0.02290000021457672
+      },
+      {
+        "hex": "#eaeaea",
+        "share": 0.022199999541044235
+      },
+      {
+        "hex": "#807b76",
+        "share": 0.017000000923871994
+      },
+      {
+        "hex": "#b9b7b2",
+        "share": 0.005400000140070915
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 3.19,
+    "outline": {
+      "present": true,
+      "thickness_px": 7.0,
+      "thickness_ratio": 0.0152,
+      "tone_hex": "#2d4027",
+      "tint": "tinted",
+      "frames_with_outline": 1,
+      "hull_scale": 1.0213
+    },
+    "palette": {
+      "skin_lit": "#febf1e",
+      "skin_shadow": "#b67709",
+      "hair": "#1a7a09",
+      "outfit_primary": "#272c4e",
+      "outfit_secondary": "#1c8d09",
+      "trim_accent": "#2cc312",
+      "eye_accent": "#208f0c"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/super-mario-wonder-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "16192a8a782fce83ce53b77ce869a537e89eca27f0279a15af26c7fd640c4f43",
+    "elapsed_ms": 1809
+  },
+  "harness": {
+    "game": "Super Mario Bros. Wonder",
+    "character": "Luigi",
+    "slug": "super-mario-wonder-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 3.19,
+    "shoulder_head_ratio": 1.284,
+    "cel_bands": 4,
+    "outline": 0.02356,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#febf1e",
+      "skin_shadow": "#b67709",
+      "hair": "#1a7a09",
+      "outfit_primary": "#272c4e",
+      "outfit_secondary": "#1c8d09",
+      "trim_accent": "#2cc312",
+      "eye_accent": "#208f0c"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

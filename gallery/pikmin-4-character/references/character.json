@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "game": "Pikmin 4",
+    "character": "Captain Olimar",
+    "slug": "pikmin-4-character",
+    "generated_at": "2026-12-09T06:45:53+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 4,
+    "frames_used": 4,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-05.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/pikmin-4-character/synthetic-src/synthetic-character-02.png",
+        "caption": "procedural character stand-in 2",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 852,
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "coverage": 0.1256,
+        "background_hex": "#f2efe5"
+      },
+      {
+        "frame": "frame-06.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/pikmin-4-character/synthetic-src/synthetic-character-05.png",
+        "caption": "procedural character stand-in 5",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 852,
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "coverage": 0.1257,
+        "background_hex": "#f3eee5"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/pikmin-4-character/synthetic-src/synthetic-character-01.png",
+        "caption": "procedural character stand-in 1",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 844,
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "coverage": 0.1224,
+        "background_hex": "#f3eee6"
+      },
+      {
+        "frame": "frame-07.png",
+        "provider": "synthetic",
+        "source_url": "",
+        "page_url": "/tmp/game-style-skill-forge/.cache/pikmin-4-character/synthetic-src/synthetic-character-06.png",
+        "caption": "procedural character stand-in 6",
+        "license": "generated in-repo — no third-party pixels",
+        "height_px": 864,
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "coverage": 0.1297,
+        "background_hex": "#f2eee5"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 6.54,
+    "head_height_ratio": 0.1528,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "segment_ratios": {
+      "head": 0.1528,
+      "torso": 0.4305,
+      "legs": 0.4167
+    },
+    "silhouette_margin": {
+      "top": 0.0667,
+      "bottom": 0.0458,
+      "left": 0.3528,
+      "right": 0.35
+    },
+    "confidence": 1.0,
+    "per_frame": [
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 6.6,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 852
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 6.54,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 844
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 6.5,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 864
+      }
+    ],
+    "geometry_frames": [
+      "frame-05.png",
+      "frame-06.png",
+      "frame-04.png",
+      "frame-07.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 3.0,
+    "thickness_ratio": 0.014,
+    "tone_hex": "#3a302c",
+    "tint": "tinted",
+    "frames_with_outline": 4,
+    "hull_scale": 1.0196
+  },
+  "palette": {
+    "skin_lit": "#e7c39d",
+    "skin_shadow": "#34896b",
+    "hair": "#e1c367",
+    "outfit_primary": "#3868a8",
+    "outfit_secondary": "#bb8e6c",
+    "trim_accent": "#d8b053",
+    "eye_accent": "#22503e"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#e7c39d",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#e7c39d",
+        "#e7c39d",
+        "#e7c39d",
+        "#e7c39d"
+      ],
+      "source": "face band (median)",
+      "n_px": 3253
+    },
+    "skin_shadow": {
+      "hex": "#34896b",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#34896b",
+        "#b08c3e",
+        "#bc8e6c",
+        "#b08c3e"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 3253
+    },
+    "hair": {
+      "hex": "#e1c367",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#e1c367",
+        "#e1c367",
+        "#e1c367",
+        "#e2c468"
+      ],
+      "source": "crown band (median)",
+      "n_px": 3496
+    },
+    "outfit_primary": {
+      "hex": "#3868a8",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#3767a7",
+        "#3969a8",
+        "#3665a5",
+        "#36629c"
+      ],
+      "source": "torso band (median)",
+      "n_px": 48504
+    },
+    "outfit_secondary": {
+      "hex": "#bb8e6c",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#bb8e6c",
+        "#1f3e74",
+        "#6485ae",
+        "#6485ae"
+      ],
+      "source": "torso band (median)",
+      "n_px": 48504
+    },
+    "trim_accent": {
+      "hex": "#d8b053",
+      "frames_found": 4,
+      "confidence": 1.0,
+      "sample": [
+        "#d8b052",
+        "#d8b053",
+        "#d8b052",
+        "#d8b053"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 565
+    },
+    "eye_accent": {
+      "hex": "#22503e",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 3,
+    "band_positions": [
+      30.4,
+      30.4,
+      30.4,
+      30.4,
+      58.9,
+      58.9,
+      58.9,
+      58.9
+    ],
+    "shadow_lift": 0.636,
+    "shadow_hex": "#34896b"
+  },
+  "rim_light": {
+    "strength": 1.0,
+    "color": "#f3f0e7",
+    "side": "right",
+    "frames_with_rim": 4
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#e7c39d",
+      "skin_shadow": "#34896b",
+      "hair": "#e1c367",
+      "outfit_primary": "#3868a8",
+      "outfit_secondary": "#bb8e6c",
+      "trim_accent": "#d8b053",
+      "eye_accent": "#22503e"
+    },
+    "head_to_body": 6.54,
+    "head_height_ratio": 0.1528,
+    "head_width_ratio": 1.085,
+    "shoulder_head_ratio": 1.114,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.014,
+      "tone_hex": "#3a302c"
+    },
+    "cel_bands": 3,
+    "rim": {
+      "strength": 1.0,
+      "color": "#f3f0e7",
+      "side": "right"
+    }
+  }
+}

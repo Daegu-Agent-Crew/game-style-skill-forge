@@ -1,0 +1,206 @@
+{
+  "skill": "kirby-forgotten-land",
+  "game": "Kirby and the Forgotten Land",
+  "verified_at": "2026-12-09T06:44:35+00:00",
+  "passed": false,
+  "score": 68.1,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 8.27,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 14.52,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": true,
+      "value": 12.72,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": true,
+      "value": 0.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 0.01,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": true,
+      "value": 0.0455,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": false,
+      "value": 0.5807,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": false,
+      "value": 0.418,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 8.27,
+    "accent_target": "#bea350",
+    "accent_render": "#bea350",
+    "accent_de": 0.0,
+    "palette_de_p90": 14.52,
+    "region_de": {
+      "sky": 3.95,
+      "mid": 12.72,
+      "ground": 7.52
+    },
+    "region_de_max": 12.72,
+    "luminance_mean": 60.61,
+    "luminance_target": 60.6,
+    "luminance_diff": 0.01,
+    "saturation_mean": 0.2355,
+    "saturation_target": 0.281,
+    "saturation_diff": 0.0455,
+    "hist_l1": 0.5807,
+    "contrast_ratio": 5.02,
+    "contrast_target": 12.01,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#535f47",
+        "share": 0.1995
+      },
+      {
+        "hex": "#637450",
+        "share": 0.183
+      },
+      {
+        "hex": "#92a868",
+        "share": 0.166
+      },
+      {
+        "hex": "#a8c0be",
+        "share": 0.1458
+      },
+      {
+        "hex": "#c2d2ca",
+        "share": 0.1187
+      },
+      {
+        "hex": "#7c8a6a",
+        "share": 0.0961
+      },
+      {
+        "hex": "#c0caa3",
+        "share": 0.0909
+      }
+    ],
+    "render_regions": {
+      "sky": "#aec4c0",
+      "mid": "#788b5b",
+      "ground": "#5f6d50"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#95b3b7",
+        "nearest_render": "#a8c0be",
+        "de": 6.21,
+        "share": 0.2318
+      },
+      {
+        "role": "foliage",
+        "target": "#556748",
+        "nearest_render": "#535f47",
+        "de": 5.33,
+        "share": 0.2211
+      },
+      {
+        "role": "terrain",
+        "target": "#91b553",
+        "nearest_render": "#92a868",
+        "de": 18.1,
+        "share": 0.0887
+      },
+      {
+        "role": "highlight",
+        "target": "#dee5c5",
+        "nearest_render": "#c0caa3",
+        "de": 10.93,
+        "share": 0.1455
+      },
+      {
+        "role": "shadow",
+        "target": "#4c5543",
+        "nearest_render": "#535f47",
+        "de": 5.37,
+        "share": 0.0691
+      },
+      {
+        "role": "haze",
+        "target": "#b4b887",
+        "nearest_render": "#c0caa3",
+        "de": 8.67,
+        "share": 0.1672
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/kirby-forgotten-land/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "0de3d1271ceb00514a29c3bc33f1d053e4cd286a8baf2e8c802f152c835f5462",
+    "elapsed_ms": 1942
+  },
+  "harness": {
+    "game": "Kirby and the Forgotten Land",
+    "slug": "kirby-forgotten-land",
+    "width": 1280,
+    "height": 720,
+    "bands": 5,
+    "horizon": 0.3625,
+    "palette": {
+      "sky": "#95b3b7",
+      "haze": "#b4b887",
+      "foliage": "#556748",
+      "terrain": "#91b553",
+      "shadow": "#4c5543",
+      "highlight": "#dee5c5",
+      "accent": "#bea350"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "kirby-forgotten-land",
+  "game": "Kirby and the Forgotten Land",
+  "generated_at": "2026-12-09T06:44:33+00:00",
+  "files": [
+    "SKILL.md",
+    "assets/material-ramp.png",
+    "assets/noise-tile.png",
+    "assets/palette-lut.png",
+    "assets/palette-sheet.png",
+    "assets/shader-tokens.glsl",
+    "assets/tokens.css",
+    "assets/tokens.json",
+    "assets/ui-kit.png",
+    "assets/ui-kit.svg",
+    "prompts/character.md",
+    "prompts/environment.md",
+    "prompts/items.md",
+    "prompts/prompts.json",
+    "prompts/ui_elements.md",
+    "references/SOURCES.md",
+    "references/camera.md",
+    "references/lights.json",
+    "references/look.md",
+    "references/ui.md",
+    "scripts/harness.html",
+    "scripts/harness.js",
+    "scripts/measure.py"
+  ],
+  "tiers": {
+    "skill": "SKILL.md",
+    "references": [
+      "references/SOURCES.md",
+      "references/camera.md",
+      "references/lights.json",
+      "references/look.md",
+      "references/ui.md"
+    ],
+    "assets": [
+      "assets/material-ramp.png",
+      "assets/noise-tile.png",
+      "assets/palette-lut.png",
+      "assets/palette-sheet.png",
+      "assets/shader-tokens.glsl",
+      "assets/tokens.css",
+      "assets/tokens.json",
+      "assets/ui-kit.png",
+      "assets/ui-kit.svg"
+    ],
+    "scripts": [
+      "scripts/harness.html",
+      "scripts/harness.js",
+      "scripts/measure.py"
+    ],
+    "prompts": [
+      "prompts/character.md",
+      "prompts/environment.md",
+      "prompts/items.md",
+      "prompts/prompts.json",
+      "prompts/ui_elements.md"
+    ]
+  }
+}

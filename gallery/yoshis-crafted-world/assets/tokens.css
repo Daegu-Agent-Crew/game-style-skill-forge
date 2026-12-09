@@ -1,0 +1,23 @@
+:root {
+  /* Yoshi's Crafted World — measured palette tokens */
+  --style-sky: #79a2a1;
+  --style-haze: #89a88a;
+  --style-foliage: #accd90;
+  --style-terrain: #b5b692;
+  --style-shadow: #729382;
+  --style-highlight: #cde4c6;
+  --style-accent: #83ad53;
+  --style-region-sky: #a4c7ba;
+  --style-region-mid: #90b399;
+  --style-region-ground: #99ba79;
+
+  --style-cel-bands: 3;
+  --style-rim: 0.53;
+  --style-bloom-threshold: 0.71;
+  --style-bloom-strength: 0.42;
+  --style-haze-strength: 0.44;
+  --style-horizon: 0.42;
+  --style-fov: 70deg;
+
+  --style-scene-bg: linear-gradient(180deg, #79a2a1 0%, #89a88a 42%);
+}

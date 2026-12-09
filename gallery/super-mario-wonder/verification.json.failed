@@ -1,0 +1,206 @@
+{
+  "skill": "super-mario-wonder",
+  "game": "Super Mario Bros. Wonder",
+  "verified_at": "2026-12-09T06:46:20+00:00",
+  "passed": false,
+  "score": 71.9,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 7.85,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 10.72,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 13.32,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": false,
+      "value": 99.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 1.15,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": true,
+      "value": 0.0311,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": true,
+      "value": 0.3437,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.652,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 7.85,
+    "accent_target": "#aecf9a",
+    "accent_render": null,
+    "accent_de": 99.0,
+    "palette_de_p90": 10.72,
+    "region_de": {
+      "sky": 2.43,
+      "mid": 13.32,
+      "ground": 11.38
+    },
+    "region_de_max": 13.32,
+    "luminance_mean": 72.75,
+    "luminance_target": 71.6,
+    "luminance_diff": 1.15,
+    "saturation_mean": 0.2405,
+    "saturation_target": 0.2716,
+    "saturation_diff": 0.0311,
+    "hist_l1": 0.3437,
+    "contrast_ratio": 2.21,
+    "contrast_target": 3.39,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#88ad7c",
+        "share": 0.2304
+      },
+      {
+        "hex": "#9dc1c0",
+        "share": 0.1638
+      },
+      {
+        "hex": "#bdd7ce",
+        "share": 0.1595
+      },
+      {
+        "hex": "#91bb75",
+        "share": 0.1491
+      },
+      {
+        "hex": "#7a9f7c",
+        "share": 0.1072
+      },
+      {
+        "hex": "#9ec587",
+        "share": 0.1005
+      },
+      {
+        "hex": "#a3c1a7",
+        "share": 0.0896
+      }
+    ],
+    "render_regions": {
+      "sky": "#a2c4c1",
+      "mid": "#8aae7d",
+      "ground": "#86ad7b"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#84b2b6",
+        "nearest_render": "#9dc1c0",
+        "de": 7.45,
+        "share": 0.2211
+      },
+      {
+        "role": "foliage",
+        "target": "#95c56d",
+        "nearest_render": "#91bb75",
+        "de": 9.95,
+        "share": 0.1341
+      },
+      {
+        "role": "terrain",
+        "target": "#84a36b",
+        "nearest_render": "#88ad7c",
+        "de": 5.97,
+        "share": 0.115
+      },
+      {
+        "role": "highlight",
+        "target": "#c6e1c4",
+        "nearest_render": "#bdd7ce",
+        "de": 10.91,
+        "share": 0.2062
+      },
+      {
+        "role": "shadow",
+        "target": "#709281",
+        "nearest_render": "#7a9f7c",
+        "de": 10.54,
+        "share": 0.001
+      },
+      {
+        "role": "haze",
+        "target": "#7ea48a",
+        "nearest_render": "#7a9f7c",
+        "de": 5.23,
+        "share": 0.2328
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/super-mario-wonder/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "6a151e90423d68c7e8298bd1aee2330cb6463097cfc93f73db55653bb0e21966",
+    "elapsed_ms": 2270
+  },
+  "harness": {
+    "game": "Super Mario Bros. Wonder",
+    "slug": "super-mario-wonder",
+    "width": 1280,
+    "height": 720,
+    "bands": 4,
+    "horizon": 0.4166,
+    "palette": {
+      "sky": "#84b2b6",
+      "haze": "#7ea48a",
+      "foliage": "#95c56d",
+      "terrain": "#84a36b",
+      "shadow": "#709281",
+      "highlight": "#c6e1c4",
+      "accent": "#aecf9a"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

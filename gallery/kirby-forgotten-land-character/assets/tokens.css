@@ -1,0 +1,20 @@
+:root {
+  /* Kirby and the Forgotten Land — Kirby character tokens (measured) */
+  --char-skin-lit: #f5b2c8;
+  --char-skin-shadow: #a08889;
+  --char-hair: #ed87b4;
+  --char-outfit-primary: #e85076;
+  --char-outfit-secondary: #ffe43b;
+  --char-trim-accent: #ffe635;
+  --char-eye-accent: #5e504f;
+
+  --char-outline: #6d5e61;
+  --char-outline-width: 3.5px;
+  --char-rim: #ffffff;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 7.00;
+  --char-shoulder-ratio: 1.29;
+  --char-cel-bands: 4;
+}

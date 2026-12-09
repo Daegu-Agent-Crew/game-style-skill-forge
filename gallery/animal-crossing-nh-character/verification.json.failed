@@ -1,0 +1,250 @@
+{
+  "skill": "animal-crossing-nh-character",
+  "mode": "character",
+  "game": "Animal Crossing: New Horizons",
+  "character": "Isabelle",
+  "verified_at": "2026-12-09T06:43:53+00:00",
+  "passed": false,
+  "score": 80.3,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": false,
+      "value": 17.72,
+      "limit": 12.0
+    },
+    {
+      "name": "skin_de",
+      "ok": false,
+      "value": 14.08,
+      "limit": 10.0
+    },
+    {
+      "name": "hair_de",
+      "ok": true,
+      "value": 6.52,
+      "limit": 14.0
+    },
+    {
+      "name": "head_to_body",
+      "ok": true,
+      "value": 0.08,
+      "limit": 0.9
+    },
+    {
+      "name": "shoulder",
+      "ok": true,
+      "value": 0.03,
+      "limit": 0.55
+    },
+    {
+      "name": "cel_bands",
+      "ok": true,
+      "value": 0,
+      "limit": 1
+    },
+    {
+      "name": "outline",
+      "ok": true,
+      "value": {
+        "present": true,
+        "thickness_px": 7.0
+      },
+      "limit": {
+        "present": true,
+        "min_px": 0.8
+      }
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 12.0,
+    "skin_de": 10.0,
+    "hair_de": 14.0,
+    "head_to_body_err": 0.9,
+    "shoulder_err": 0.55,
+    "bands_diff": 1,
+    "outline_min_px": 0.8,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 17.72,
+    "palette": {
+      "skin_lit": {
+        "target": "#fec61d",
+        "render": "#f7b435",
+        "de": 14.08
+      },
+      "skin_shadow": {
+        "target": "#ff4762",
+        "render": "#e9ac9a",
+        "de": 53.33
+      },
+      "hair": {
+        "target": "#ffe926",
+        "render": "#fde336",
+        "de": 6.52
+      },
+      "outfit_primary": {
+        "target": "#f5f2ca",
+        "render": "#f5edc6",
+        "de": 2.04
+      },
+      "outfit_secondary": {
+        "target": "#fffe8d",
+        "render": "#fcf38a",
+        "de": 5.75
+      },
+      "trim_accent": {
+        "target": "#ffe225",
+        "render": "#fde336",
+        "de": 4.43
+      },
+      "eye_accent": {
+        "target": "#922c3a",
+        "render": "#624e40",
+        "de": 37.93
+      }
+    },
+    "skin_de": 14.08,
+    "hair_de": 6.52,
+    "head_to_body_render": 6.42,
+    "head_to_body_target": 6.5,
+    "head_to_body_err": 0.08,
+    "shoulder_render": 1.08,
+    "shoulder_target": 1.11,
+    "shoulder_err": 0.03,
+    "builds_measured": 4,
+    "cel_bands_render": 2,
+    "cel_bands_target": 2,
+    "band_positions": [
+      89.6
+    ],
+    "bands_diff": 0,
+    "outline_render": {
+      "present": true,
+      "thickness_px": 7.0,
+      "coverage": 0.83,
+      "tone": "#7d7670"
+    },
+    "outline_target": {
+      "present": true,
+      "thickness_px": 3.0
+    },
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#29201b",
+        "share": 0.27230000495910645
+      },
+      {
+        "hex": "#f5edc6",
+        "share": 0.18230000138282776
+      },
+      {
+        "hex": "#fcf38a",
+        "share": 0.11540000140666962
+      },
+      {
+        "hex": "#f7b435",
+        "share": 0.10239999741315842
+      },
+      {
+        "hex": "#ebccaf",
+        "share": 0.0649000033736229
+      },
+      {
+        "hex": "#e9ac9a",
+        "share": 0.06440000236034393
+      },
+      {
+        "hex": "#dfdbd4",
+        "share": 0.05130000039935112
+      },
+      {
+        "hex": "#e9ae6e",
+        "share": 0.04100000113248825
+      },
+      {
+        "hex": "#fde336",
+        "share": 0.03350000083446503
+      },
+      {
+        "hex": "#624e40",
+        "share": 0.033399999141693115
+      },
+      {
+        "hex": "#928a7a",
+        "share": 0.022199999541044235
+      },
+      {
+        "hex": "#8d6e39",
+        "share": 0.017000000923871994
+      }
+    ]
+  },
+  "measured": {
+    "head_to_body": 6.5,
+    "outline": {
+      "present": true,
+      "thickness_px": 3.0,
+      "thickness_ratio": 0.0139,
+      "tone_hex": "#3f3732",
+      "tint": "tinted",
+      "frames_with_outline": 6,
+      "hull_scale": 1.0194
+    },
+    "palette": {
+      "skin_lit": "#fec61d",
+      "skin_shadow": "#ff4762",
+      "hair": "#ffe926",
+      "outfit_primary": "#f5f2ca",
+      "outfit_secondary": "#fffe8d",
+      "trim_accent": "#ffe225",
+      "eye_accent": "#922c3a"
+    },
+    "cel_bands": 2
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/animal-crossing-nh-character/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "d673fbd44405e259bf1dcdb158b635d7606b1b5def95d3e0898a9a30165b096a",
+    "elapsed_ms": 1386
+  },
+  "harness": {
+    "game": "Animal Crossing: New Horizons",
+    "character": "Isabelle",
+    "slug": "animal-crossing-nh-character",
+    "width": 1280,
+    "height": 720,
+    "views": [
+      "FRONT · 0°",
+      "THREE-QUARTER · -35°",
+      "SIDE · 90°",
+      "BACK · 180°"
+    ],
+    "head_to_body": 6.5,
+    "shoulder_head_ratio": 1.114,
+    "cel_bands": 4,
+    "outline": 0.021544999999999998,
+    "rim": null,
+    "renderer": "webgl2 procedural character (no external libraries)",
+    "palette": {
+      "skin_lit": "#fec61d",
+      "skin_shadow": "#ff4762",
+      "hair": "#ffe926",
+      "outfit_primary": "#f5f2ca",
+      "outfit_secondary": "#fffe8d",
+      "trim_accent": "#ffe225",
+      "eye_accent": "#922c3a"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}

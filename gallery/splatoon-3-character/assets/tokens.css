@@ -1,0 +1,20 @@
+:root {
+  /* Splatoon 3 — Inkling character tokens (measured) */
+  --char-skin-lit: #4363bc;
+  --char-skin-shadow: #022a86;
+  --char-hair: #1c3288;
+  --char-outfit-primary: #d1bfb1;
+  --char-outfit-secondary: #4c67b6;
+  --char-trim-accent: #0130c6;
+  --char-eye-accent: #071c4d;
+
+  --char-outline: #856360;
+  --char-outline-width: 7.0px;
+  --char-rim: #fefffd;
+  --char-bg-top: #ffffff;
+  --char-bg-bottom: #e6e6e6;
+
+  --char-head-to-body: 5.42;
+  --char-shoulder-ratio: 1.48;
+  --char-cel-bands: 4;
+}

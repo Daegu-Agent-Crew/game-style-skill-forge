@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "game": "Kirby and the Forgotten Land",
+    "character": "Kirby",
+    "slug": "kirby-forgotten-land-character",
+    "generated_at": "2026-12-09T06:45:01+00:00",
+    "extractor_version": "1.0.0",
+    "method": "border-colour silhouette segmentation + band-restricted CIELAB k-means + ring/depth analysis",
+    "frames_total": 8,
+    "frames_used": 8,
+    "skipped": [],
+    "sources": [
+      {
+        "frame": "frame-06.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/b/bc/KStSt_Kirby_artwork_2.png/revision/latest?cb=20200531022455&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKStSt_Kirby_artwork_2.png",
+        "caption": "File:KStSt Kirby artwork 2.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 484,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.3089,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-08.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/b/b6/KEEY_Kirby_artwork.png/revision/latest?cb=20190207054855&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKEEY_Kirby_artwork.png",
+        "caption": "File:KEEY Kirby artwork.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 888,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.6092,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-01.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/2/20/Kirby%27s_Dream_Factory_background_artwork.jpg/revision/latest?cb=20210309044402&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKirby%27s_Dream_Factory_background_artwork.jpg",
+        "caption": "File:Kirby's Dream Factory background artwork.jpg",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 720,
+        "head_to_body": 6.15,
+        "ratio_valid": true,
+        "coverage": 0.3787,
+        "background_hex": "#f7c4d3"
+      },
+      {
+        "frame": "frame-03.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/8/85/KatRC_Kirby_artwork_2.png/revision/latest?cb=20180731003530&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKatRC_Kirby_artwork_2.png",
+        "caption": "File:KatRC Kirby artwork 2.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 580,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.4318,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-02.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/9/93/KC_Kirby_artwork.png/revision/latest?cb=20180828133906&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKC_Kirby_artwork.png",
+        "caption": "File:KC Kirby artwork.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 804,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.598,
+        "background_hex": "#000000"
+      },
+      {
+        "frame": "frame-07.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/d/d3/KatRC_Kirby_artwork.png/revision/latest?cb=20180731002849&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKatRC_Kirby_artwork.png",
+        "caption": "File:KatRC Kirby artwork.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 644,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.5751,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-04.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/5/52/KCC_Kirby_artwork_8.png/revision/latest?cb=20200531070134&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKCC_Kirby_artwork_8.png",
+        "caption": "File:KCC Kirby artwork 8.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 532,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.4102,
+        "background_hex": "#ffffff"
+      },
+      {
+        "frame": "frame-05.png",
+        "provider": "fandom-wiki",
+        "source_url": "https://static.wikia.nocookie.net/kirby/images/c/c9/KCC_Kirby_artwork_5.png/revision/latest?cb=20200531070000&path-prefix=en",
+        "page_url": "https://kirby.fandom.com/wiki/File%3AKCC_Kirby_artwork_5.png",
+        "caption": "File:KCC Kirby artwork 5.png",
+        "license": "fair use (wiki) — analysis use only, never redistributed",
+        "height_px": 532,
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "coverage": 0.4098,
+        "background_hex": "#ffffff"
+      }
+    ]
+  },
+  "proportions": {
+    "head_to_body": 7.0,
+    "head_height_ratio": 0.1429,
+    "head_width_ratio": 0.778,
+    "shoulder_head_ratio": 1.286,
+    "segment_ratios": {
+      "head": 0.1429,
+      "torso": 0.3771,
+      "legs": 0.48
+    },
+    "silhouette_margin": {
+      "top": 0.1916,
+      "bottom": 0.1708,
+      "left": 0.025,
+      "right": 0.0056
+    },
+    "confidence": 0.0,
+    "per_frame": [
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 484
+      },
+      {
+        "frame": "frame-08.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 888
+      },
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 6.15,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 720
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 580
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 804
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 644
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 532
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 532
+      }
+    ],
+    "geometry_frames": [
+      "frame-06.png",
+      "frame-08.png",
+      "frame-01.png",
+      "frame-03.png",
+      "frame-02.png",
+      "frame-07.png",
+      "frame-04.png",
+      "frame-05.png"
+    ]
+  },
+  "outline": {
+    "present": true,
+    "thickness_px": 3.5,
+    "thickness_ratio": 0.0051,
+    "tone_hex": "#6d5e61",
+    "tint": "tinted",
+    "frames_with_outline": 4,
+    "hull_scale": 1.0071
+  },
+  "palette": {
+    "skin_lit": "#f5b2c8",
+    "skin_shadow": "#a08889",
+    "hair": "#ed87b4",
+    "outfit_primary": "#e85076",
+    "outfit_secondary": "#ffe43b",
+    "trim_accent": "#ffe635",
+    "eye_accent": "#5e504f"
+  },
+  "palette_detail": {
+    "skin_lit": {
+      "hex": "#f5b2c8",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#f5b2c8"
+      ],
+      "source": "face band (median)",
+      "n_px": 304
+    },
+    "skin_shadow": {
+      "hex": "#a08889",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#a08889"
+      ],
+      "source": "face/jaw band (median)",
+      "n_px": 304
+    },
+    "hair": {
+      "hex": "#ed87b4",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#ed87b4"
+      ],
+      "source": "crown band (median)",
+      "n_px": 1008
+    },
+    "outfit_primary": {
+      "hex": "#e85076",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#e85076"
+      ],
+      "source": "torso band (median)",
+      "n_px": 53835
+    },
+    "outfit_secondary": {
+      "hex": "#ffe43b",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#ffe43b"
+      ],
+      "source": "torso band (median)",
+      "n_px": 53835
+    },
+    "trim_accent": {
+      "hex": "#ffe635",
+      "frames_found": 1,
+      "confidence": 1.0,
+      "sample": [
+        "#ffe635"
+      ],
+      "source": "torso chroma tail",
+      "n_px": 541
+    },
+    "eye_accent": {
+      "hex": "#5e504f",
+      "frames_found": 0,
+      "confidence": 0.0,
+      "source": "derived (no iris sample)"
+    }
+  },
+  "shading": {
+    "cel_bands": 2,
+    "band_positions": [
+      5.4,
+      23.2,
+      33.9,
+      37.5,
+      51.8,
+      58.9,
+      58.9,
+      58.9
+    ],
+    "shadow_lift": 0.743,
+    "shadow_hex": "#a08889"
+  },
+  "rim_light": {
+    "strength": 0.869,
+    "color": "#ffffff",
+    "side": "right",
+    "frames_with_rim": 8
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#f5b2c8",
+      "skin_shadow": "#a08889",
+      "hair": "#ed87b4",
+      "outfit_primary": "#e85076",
+      "outfit_secondary": "#ffe43b",
+      "trim_accent": "#ffe635",
+      "eye_accent": "#5e504f"
+    },
+    "head_to_body": 7.0,
+    "head_height_ratio": 0.1429,
+    "head_width_ratio": 0.778,
+    "shoulder_head_ratio": 1.286,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0051,
+      "tone_hex": "#6d5e61"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 0.869,
+      "color": "#ffffff",
+      "side": "right"
+    }
+  }
+}

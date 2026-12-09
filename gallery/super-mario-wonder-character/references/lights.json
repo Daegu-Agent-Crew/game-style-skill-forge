@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "game": "Super Mario Bros. Wonder",
+    "character": "Luigi",
+    "slug": "super-mario-wonder-character",
+    "generated_at": "2026-12-09T06:46:42+00:00"
+  },
+  "key": {
+    "azimuth_deg": 45,
+    "elevation_deg": 32,
+    "color": "#fff3d8",
+    "intensity": 1.0
+  },
+  "fill": {
+    "color": "#febf1e",
+    "intensity": 0.22
+  },
+  "ambient": {
+    "color": "#b67709",
+    "intensity": 0.34
+  },
+  "rim": {
+    "color": "#ffffff",
+    "strength": 0.9,
+    "width": 0.42,
+    "side": "right"
+  },
+  "cel": {
+    "bands": 4,
+    "measured_bands": 2,
+    "softness": 0.055,
+    "shadow_hex": "#b67709"
+  },
+  "outline": {
+    "color": "#2d4027",
+    "thickness_ratio": 0.0152,
+    "enabled": true
+  },
+  "background": {
+    "top": "#ffffff",
+    "bottom": "#e6e6e6"
+  },
+  "palette": {
+    "skin_lit": "#febf1e",
+    "skin_shadow": "#b67709",
+    "hair": "#1a7a09",
+    "outfit_primary": "#272c4e",
+    "outfit_secondary": "#1c8d09",
+    "trim_accent": "#2cc312",
+    "eye_accent": "#208f0c"
+  },
+  "proportions": {
+    "head_to_body": 3.19,
+    "head_height_ratio": 0.3135,
+    "head_width_ratio": 1.127,
+    "shoulder_head_ratio": 1.284,
+    "segment_ratios": {
+      "head": 0.3135,
+      "torso": 0.2065,
+      "legs": 0.48
+    },
+    "silhouette_margin": {
+      "top": 0.0,
+      "bottom": 0.0,
+      "left": 0.1944,
+      "right": 0.1889
+    },
+    "confidence": 0.0,
+    "per_frame": [
+      {
+        "frame": "frame-01.png",
+        "head_to_body": 3.92,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-02.png",
+        "head_to_body": 2.95,
+        "ratio_valid": true,
+        "confidence": 0.35,
+        "height_px": 956
+      },
+      {
+        "frame": "frame-06.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 940
+      },
+      {
+        "frame": "frame-05.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-07.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-04.png",
+        "head_to_body": 7.0,
+        "ratio_valid": false,
+        "confidence": 0.0,
+        "height_px": 960
+      },
+      {
+        "frame": "frame-03.png",
+        "head_to_body": 3.19,
+        "ratio_valid": true,
+        "confidence": 1.0,
+        "height_px": 960
+      }
+    ],
+    "geometry_frames": [
+      "frame-01.png",
+      "frame-02.png",
+      "frame-03.png"
+    ]
+  },
+  "signature": {
+    "palette": {
+      "skin_lit": "#febf1e",
+      "skin_shadow": "#b67709",
+      "hair": "#1a7a09",
+      "outfit_primary": "#272c4e",
+      "outfit_secondary": "#1c8d09",
+      "trim_accent": "#2cc312",
+      "eye_accent": "#208f0c"
+    },
+    "head_to_body": 3.19,
+    "head_height_ratio": 0.3135,
+    "head_width_ratio": 1.127,
+    "shoulder_head_ratio": 1.284,
+    "outline": {
+      "present": true,
+      "thickness_ratio": 0.0152,
+      "tone_hex": "#2d4027"
+    },
+    "cel_bands": 2,
+    "rim": {
+      "strength": 1.0,
+      "color": "#ffffff",
+      "side": "right"
+    }
+  }
+}

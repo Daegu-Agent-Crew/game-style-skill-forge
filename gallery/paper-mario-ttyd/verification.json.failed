@@ -1,0 +1,206 @@
+{
+  "skill": "paper-mario-ttyd",
+  "game": "Paper Mario: The Thousand-Year Door",
+  "verified_at": "2026-12-09T06:46:39+00:00",
+  "passed": false,
+  "score": 54.4,
+  "checks": [
+    {
+      "name": "palette_de_mean",
+      "ok": true,
+      "value": 8.27,
+      "limit": 10.0
+    },
+    {
+      "name": "palette_de_p90",
+      "ok": true,
+      "value": 13.45,
+      "limit": 15.0
+    },
+    {
+      "name": "region_de_max",
+      "ok": false,
+      "value": 28.42,
+      "limit": 13.0
+    },
+    {
+      "name": "accent_de",
+      "ok": false,
+      "value": 99.0,
+      "limit": 18.0
+    },
+    {
+      "name": "luminance_diff",
+      "ok": true,
+      "value": 2.28,
+      "limit": 8.0
+    },
+    {
+      "name": "saturation_diff",
+      "ok": false,
+      "value": 0.1358,
+      "limit": 0.07
+    },
+    {
+      "name": "hist_l1",
+      "ok": true,
+      "value": 0.4204,
+      "limit": 0.5
+    },
+    {
+      "name": "contrast_ratio",
+      "ok": true,
+      "value": 0.83,
+      "limit": [
+        0.55,
+        1.85
+      ]
+    },
+    {
+      "name": "console_errors",
+      "ok": true,
+      "value": 0,
+      "limit": 0
+    }
+  ],
+  "thresholds": {
+    "palette_de_mean": 10.0,
+    "palette_de_p90": 15.0,
+    "region_de_max": 13.0,
+    "accent_de": 18.0,
+    "lum_diff": 8.0,
+    "sat_diff": 0.07,
+    "hist_l1": 0.5,
+    "contrast_min_factor": 0.55,
+    "contrast_max_factor": 1.85,
+    "max_errors": 0
+  },
+  "metrics": {
+    "palette_de_mean": 8.27,
+    "accent_target": "#b9d385",
+    "accent_render": null,
+    "accent_de": 99.0,
+    "palette_de_p90": 13.45,
+    "region_de": {
+      "sky": 5.82,
+      "mid": 9.07,
+      "ground": 28.42
+    },
+    "region_de_max": 28.42,
+    "luminance_mean": 72.13,
+    "luminance_target": 69.85,
+    "luminance_diff": 2.28,
+    "saturation_mean": 0.1317,
+    "saturation_target": 0.2675,
+    "saturation_diff": 0.1358,
+    "hist_l1": 0.4204,
+    "contrast_ratio": 2.24,
+    "contrast_target": 2.7,
+    "errors": 0,
+    "render_palette": [
+      {
+        "hex": "#96b0a7",
+        "share": 0.2235
+      },
+      {
+        "hex": "#8b9f8c",
+        "share": 0.2187
+      },
+      {
+        "hex": "#c3d5c2",
+        "share": 0.1653
+      },
+      {
+        "hex": "#a2b59d",
+        "share": 0.1547
+      },
+      {
+        "hex": "#aabeb2",
+        "share": 0.1307
+      },
+      {
+        "hex": "#b1ba9c",
+        "share": 0.1061
+      },
+      {
+        "hex": "#b6d085",
+        "share": 0.0009
+      }
+    ],
+    "render_regions": {
+      "sky": "#a3b9ad",
+      "mid": "#97b0a5",
+      "ground": "#95a792"
+    },
+    "palette_detail": [
+      {
+        "role": "sky",
+        "target": "#809c96",
+        "nearest_render": "#96b0a7",
+        "de": 7.66,
+        "share": 0.1561
+      },
+      {
+        "role": "foliage",
+        "target": "#b2b496",
+        "nearest_render": "#b1ba9c",
+        "de": 3.22,
+        "share": 0.134
+      },
+      {
+        "role": "terrain",
+        "target": "#87aec4",
+        "nearest_render": "#96b0a7",
+        "de": 16.95,
+        "share": 0.1113
+      },
+      {
+        "role": "highlight",
+        "target": "#cce2bd",
+        "nearest_render": "#c3d5c2",
+        "de": 9.95,
+        "share": 0.0644
+      },
+      {
+        "role": "shadow",
+        "target": "#769383",
+        "nearest_render": "#8b9f8c",
+        "de": 6.36,
+        "share": 0.1065
+      },
+      {
+        "role": "haze",
+        "target": "#8cac8d",
+        "nearest_render": "#a2b59d",
+        "de": 7.98,
+        "share": 0.3334
+      }
+    ]
+  },
+  "render": {
+    "path": "/tmp/game-style-skill-forge/gallery/paper-mario-ttyd/verification/render.png",
+    "width": 1280,
+    "height": 720,
+    "sha256": "175d16d920cf747d45f7ed46fc038984e3cfcad74edeb96f60c2938c6e7f8f62",
+    "elapsed_ms": 1972
+  },
+  "harness": {
+    "game": "Paper Mario: The Thousand-Year Door",
+    "slug": "paper-mario-ttyd",
+    "width": 1280,
+    "height": 720,
+    "bands": 3,
+    "horizon": 0.4139,
+    "palette": {
+      "sky": "#809c96",
+      "haze": "#8cac8d",
+      "foliage": "#b2b496",
+      "terrain": "#87aec4",
+      "shadow": "#769383",
+      "highlight": "#cce2bd",
+      "accent": "#b9d385"
+    }
+  },
+  "console_errors": [],
+  "measure_version": "1.0.0"
+}
