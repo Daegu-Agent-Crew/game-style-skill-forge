@@ -1,56 +1,56 @@
 {
   "skill": "mario-kart-8-deluxe",
   "game": "Mario Kart 8 Deluxe",
-  "verified_at": "2026-12-09T06:45:31+00:00",
+  "verified_at": "2026-12-09T06:53:59+00:00",
   "passed": false,
-  "score": 77.0,
+  "score": 78.4,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": true,
-      "value": 7.27,
+      "value": 6.72,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
       "ok": true,
-      "value": 10.18,
+      "value": 11.87,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": true,
-      "value": 10.66,
+      "value": 9.46,
       "limit": 13.0
     },
     {
       "name": "accent_de",
       "ok": true,
-      "value": 0.46000000834465027,
+      "value": 10.220000267028809,
       "limit": 18.0
     },
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 4.14,
+      "value": 3.43,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": true,
-      "value": 0.0042,
+      "value": 0.0096,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
       "ok": false,
-      "value": 0.9461,
+      "value": 0.6781,
       "limit": 0.5
     },
     {
       "name": "contrast_ratio",
       "ok": true,
-      "value": 0.594,
+      "value": 0.58,
       "limit": [
         0.55,
         1.85
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 7.27,
+    "palette_de_mean": 6.72,
     "accent_target": "#be9e5d",
-    "accent_render": "#bd9e5d",
-    "accent_de": 0.46000000834465027,
-    "palette_de_p90": 10.18,
+    "accent_render": "#a19457",
+    "accent_de": 10.220000267028809,
+    "palette_de_p90": 11.87,
     "region_de": {
-      "sky": 5.83,
-      "mid": 10.66,
-      "ground": 9.59
+      "sky": 3.87,
+      "mid": 9.46,
+      "ground": 8.81
     },
-    "region_de_max": 10.66,
-    "luminance_mean": 63.34,
+    "region_de_max": 9.46,
+    "luminance_mean": 64.05,
     "luminance_target": 67.48,
-    "luminance_diff": 4.14,
-    "saturation_mean": 0.2663,
+    "luminance_diff": 3.43,
+    "saturation_mean": 0.2525,
     "saturation_target": 0.2621,
-    "saturation_diff": 0.0042,
-    "hist_l1": 0.9461,
-    "contrast_ratio": 2.57,
+    "saturation_diff": 0.0096,
+    "hist_l1": 0.6781,
+    "contrast_ratio": 2.51,
     "contrast_target": 4.33,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#9ac9c5",
-        "share": 0.2298
+        "hex": "#99c4bf",
+        "share": 0.2299
       },
       {
-        "hex": "#70845e",
-        "share": 0.2012
+        "hex": "#708460",
+        "share": 0.1858
       },
       {
-        "hex": "#798853",
-        "share": 0.1635
+        "hex": "#7b8c5b",
+        "share": 0.1486
       },
       {
-        "hex": "#869867",
-        "share": 0.1115
+        "hex": "#8a9c6b",
+        "share": 0.1338
       },
       {
-        "hex": "#86a391",
-        "share": 0.1055
+        "hex": "#8aa68f",
+        "share": 0.1086
       },
       {
-        "hex": "#819876",
-        "share": 0.101
+        "hex": "#879f7c",
+        "share": 0.108
       },
       {
         "hex": "#9bbba7",
-        "share": 0.0875
+        "share": 0.0854
       }
     ],
     "render_regions": {
-      "sky": "#9ac8c5",
-      "mid": "#7b916d",
-      "ground": "#76885d"
+      "sky": "#99c4be",
+      "mid": "#7f9571",
+      "ground": "#788b61"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#93c7c6",
-        "nearest_render": "#9ac9c5",
-        "de": 2.32,
+        "nearest_render": "#99c4bf",
+        "de": 3.53,
         "share": 0.1854
       },
       {
         "role": "foliage",
         "target": "#778240",
-        "nearest_render": "#798853",
-        "de": 7.72,
+        "nearest_render": "#7b8c5b",
+        "de": 10.66,
         "share": 0.045
       },
       {
         "role": "terrain",
         "target": "#789b9a",
-        "nearest_render": "#86a391",
-        "de": 10.44,
+        "nearest_render": "#8aa68f",
+        "de": 13.08,
         "share": 0.1356
       },
       {
         "role": "highlight",
         "target": "#b6d6be",
         "nearest_render": "#9bbba7",
-        "de": 9.93,
+        "de": 9.84,
         "share": 0.1145
       },
       {
         "role": "shadow",
         "target": "#6a826a",
-        "nearest_render": "#70845e",
-        "de": 7.81,
+        "nearest_render": "#708460",
+        "de": 7.18,
         "share": 0.0311
       },
       {
         "role": "haze",
         "target": "#94ac8d",
-        "nearest_render": "#86a391",
-        "de": 7.58,
+        "nearest_render": "#8aa68f",
+        "de": 4.98,
         "share": 0.4715
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/mario-kart-8-deluxe/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "388a8942d2f28a8bdcc7b1c6561843cd335fa156161721c32ab19d48c890d5f7",
-    "elapsed_ms": 1419
+    "sha256": "fa3f8c5c84cc9db51b392a1f8266b56725b5420a5e7f38767894199298e80da1",
+    "elapsed_ms": 1322
   },
   "harness": {
     "game": "Mario Kart 8 Deluxe",

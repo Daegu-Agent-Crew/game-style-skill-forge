@@ -1,56 +1,56 @@
 {
   "skill": "splatoon-3",
   "game": "Splatoon 3",
-  "verified_at": "2026-12-09T06:46:22+00:00",
+  "verified_at": "2026-12-09T06:54:01+00:00",
   "passed": false,
-  "score": 61.1,
+  "score": 59.0,
   "checks": [
     {
       "name": "palette_de_mean",
-      "ok": true,
-      "value": 9.79,
+      "ok": false,
+      "value": 11.21,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
       "ok": false,
-      "value": 16.45,
+      "value": 19.02,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": false,
-      "value": 24.91,
+      "value": 23.62,
       "limit": 13.0
     },
     {
       "name": "accent_de",
       "ok": false,
-      "value": 54.650001525878906,
+      "value": 48.099998474121094,
       "limit": 18.0
     },
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 1.39,
+      "value": 0.03,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": true,
-      "value": 0.037,
+      "value": 0.0379,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
       "ok": false,
-      "value": 0.5139,
+      "value": 0.624,
       "limit": 0.5
     },
     {
       "name": "contrast_ratio",
       "ok": true,
-      "value": 0.659,
+      "value": 0.609,
       "limit": [
         0.55,
         1.85
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 9.79,
+    "palette_de_mean": 11.21,
     "accent_target": "#88adc9",
-    "accent_render": "#809e58",
-    "accent_de": 54.650001525878906,
-    "palette_de_p90": 16.45,
+    "accent_render": "#76915a",
+    "accent_de": 48.099998474121094,
+    "palette_de_p90": 19.02,
     "region_de": {
-      "sky": 15.57,
-      "mid": 11.24,
-      "ground": 24.91
+      "sky": 10.09,
+      "mid": 10.14,
+      "ground": 23.62
     },
-    "region_de_max": 24.91,
-    "luminance_mean": 68.35,
+    "region_de_max": 23.62,
+    "luminance_mean": 66.99,
     "luminance_target": 66.96,
-    "luminance_diff": 1.39,
-    "saturation_mean": 0.2758,
+    "luminance_diff": 0.03,
+    "saturation_mean": 0.2749,
     "saturation_target": 0.3128,
-    "saturation_diff": 0.037,
-    "hist_l1": 0.5139,
-    "contrast_ratio": 4.76,
+    "saturation_diff": 0.0379,
+    "hist_l1": 0.624,
+    "contrast_ratio": 4.4,
     "contrast_target": 7.22,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#d6ebe5",
-        "share": 0.1802
+        "hex": "#91ac68",
+        "share": 0.2336
       },
       {
-        "hex": "#9ab76a",
-        "share": 0.1779
+        "hex": "#c5dbda",
+        "share": 0.1817
       },
       {
-        "hex": "#738a5f",
-        "share": 0.1567
+        "hex": "#99ae7a",
+        "share": 0.1739
       },
       {
-        "hex": "#9cb17c",
-        "share": 0.1412
+        "hex": "#7a945d",
+        "share": 0.1259
       },
       {
-        "hex": "#839f60",
-        "share": 0.1343
+        "hex": "#6e845c",
+        "share": 0.1003
       },
       {
-        "hex": "#5d7255",
-        "share": 0.1153
+        "hex": "#5b7154",
+        "share": 0.0928
       },
       {
-        "hex": "#b8c4ae",
-        "share": 0.0944
+        "hex": "#b9c4ae",
+        "share": 0.0918
       }
     ],
     "render_regions": {
-      "sky": "#d4e7e1",
-      "mid": "#859e67",
-      "ground": "#738a5e"
+      "sky": "#c5d9d8",
+      "mid": "#839b66",
+      "ground": "#748c5e"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#d7efea",
-        "nearest_render": "#d6ebe5",
-        "de": 1.82,
+        "nearest_render": "#c5dbda",
+        "de": 7.35,
         "share": 0.1248
       },
       {
         "role": "foliage",
         "target": "#86a55c",
-        "nearest_render": "#839f60",
-        "de": 5.51,
+        "nearest_render": "#91ac68",
+        "de": 4.41,
         "share": 0.2427
       },
       {
         "role": "terrain",
         "target": "#9ec655",
-        "nearest_render": "#9ab76a",
-        "de": 18.15,
+        "nearest_render": "#91ac68",
+        "de": 23.11,
         "share": 0.1471
       },
       {
         "role": "highlight",
         "target": "#dfe2cd",
-        "nearest_render": "#d6ebe5",
-        "de": 10.14,
+        "nearest_render": "#b9c4ae",
+        "de": 11.81,
         "share": 0.0964
       },
       {
         "role": "shadow",
         "target": "#4c5f50",
-        "nearest_render": "#5d7255",
-        "de": 10.91,
+        "nearest_render": "#5b7154",
+        "de": 10.4,
         "share": 0.1564
       },
       {
         "role": "haze",
         "target": "#969c8e",
-        "nearest_render": "#b8c4ae",
-        "de": 14.76,
+        "nearest_render": "#b9c4ae",
+        "de": 14.93,
         "share": 0.1202
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/splatoon-3/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "d44ffb8616b6e4639ea8034ce2b10c632bac9483048c8f98ad4a1870795cb390",
-    "elapsed_ms": 1388
+    "sha256": "630129eb7e4450e03f12b3a46dc2e1faf751901867cd3c3934b747fd7bd0ed58",
+    "elapsed_ms": 1389
   },
   "harness": {
     "game": "Splatoon 3",

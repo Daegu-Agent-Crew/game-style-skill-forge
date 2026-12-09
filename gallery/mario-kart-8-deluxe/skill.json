@@ -1,7 +1,7 @@
 {
   "slug": "mario-kart-8-deluxe",
   "game": "Mario Kart 8 Deluxe",
-  "generated_at": "2026-12-09T06:45:29+00:00",
+  "generated_at": "2026-12-09T06:53:57+00:00",
   "files": [
     "SKILL.md",
     "assets/material-ramp.png",
@@ -25,7 +25,9 @@
     "references/ui.md",
     "scripts/harness.html",
     "scripts/harness.js",
-    "scripts/measure.py"
+    "scripts/measure.py",
+    "skill.json",
+    "verification/render.png"
   ],
   "tiers": {
     "skill": "SKILL.md",
@@ -51,13 +53,6 @@
       "scripts/harness.html",
       "scripts/harness.js",
       "scripts/measure.py"
-    ],
-    "prompts": [
-      "prompts/character.md",
-      "prompts/environment.md",
-      "prompts/items.md",
-      "prompts/prompts.json",
-      "prompts/ui_elements.md"
     ]
   }
 }

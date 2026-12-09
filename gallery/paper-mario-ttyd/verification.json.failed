@@ -1,56 +1,56 @@
 {
   "skill": "paper-mario-ttyd",
   "game": "Paper Mario: The Thousand-Year Door",
-  "verified_at": "2026-12-09T06:46:39+00:00",
+  "verified_at": "2026-12-09T06:54:14+00:00",
   "passed": false,
-  "score": 54.4,
+  "score": 64.7,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": true,
-      "value": 8.27,
+      "value": 8.46,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
       "ok": true,
-      "value": 13.45,
+      "value": 14.91,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": false,
-      "value": 28.42,
+      "value": 26.72,
       "limit": 13.0
     },
     {
       "name": "accent_de",
-      "ok": false,
-      "value": 99.0,
+      "ok": true,
+      "value": 0.0,
       "limit": 18.0
     },
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 2.28,
+      "value": 2.95,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": false,
-      "value": 0.1358,
+      "value": 0.1239,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
-      "ok": true,
-      "value": 0.4204,
+      "ok": false,
+      "value": 0.5234,
       "limit": 0.5
     },
     {
       "name": "contrast_ratio",
       "ok": true,
-      "value": 0.83,
+      "value": 0.826,
       "limit": [
         0.55,
         1.85
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 8.27,
+    "palette_de_mean": 8.46,
     "accent_target": "#b9d385",
-    "accent_render": null,
-    "accent_de": 99.0,
-    "palette_de_p90": 13.45,
+    "accent_render": "#b9d385",
+    "accent_de": 0.0,
+    "palette_de_p90": 14.91,
     "region_de": {
-      "sky": 5.82,
-      "mid": 9.07,
-      "ground": 28.42
+      "sky": 5.08,
+      "mid": 4.17,
+      "ground": 26.72
     },
-    "region_de_max": 28.42,
-    "luminance_mean": 72.13,
+    "region_de_max": 26.72,
+    "luminance_mean": 72.8,
     "luminance_target": 69.85,
-    "luminance_diff": 2.28,
-    "saturation_mean": 0.1317,
+    "luminance_diff": 2.95,
+    "saturation_mean": 0.1436,
     "saturation_target": 0.2675,
-    "saturation_diff": 0.1358,
-    "hist_l1": 0.4204,
-    "contrast_ratio": 2.24,
+    "saturation_diff": 0.1239,
+    "hist_l1": 0.5234,
+    "contrast_ratio": 2.23,
     "contrast_target": 2.7,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#96b0a7",
-        "share": 0.2235
+        "hex": "#899e8b",
+        "share": 0.1884
       },
       {
-        "hex": "#8b9f8c",
-        "share": 0.2187
+        "hex": "#9eb095",
+        "share": 0.1791
       },
       {
-        "hex": "#c3d5c2",
-        "share": 0.1653
+        "hex": "#99b5a8",
+        "share": 0.1782
       },
       {
-        "hex": "#a2b59d",
-        "share": 0.1547
+        "hex": "#abc3aa",
+        "share": 0.1294
       },
       {
-        "hex": "#aabeb2",
-        "share": 0.1307
+        "hex": "#aec5ba",
+        "share": 0.1231
       },
       {
-        "hex": "#b1ba9c",
-        "share": 0.1061
+        "hex": "#c8d9c7",
+        "share": 0.1186
       },
       {
-        "hex": "#b6d085",
-        "share": 0.0009
+        "hex": "#abbd92",
+        "share": 0.0832
       }
     ],
     "render_regions": {
-      "sky": "#a3b9ad",
-      "mid": "#97b0a5",
-      "ground": "#95a792"
+      "sky": "#a7c0b6",
+      "mid": "#98b29e",
+      "ground": "#95a890"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#809c96",
-        "nearest_render": "#96b0a7",
-        "de": 7.66,
+        "nearest_render": "#899e8b",
+        "de": 7.91,
         "share": 0.1561
       },
       {
         "role": "foliage",
         "target": "#b2b496",
-        "nearest_render": "#b1ba9c",
-        "de": 3.22,
+        "nearest_render": "#9eb095",
+        "de": 6.88,
         "share": 0.134
       },
       {
         "role": "terrain",
         "target": "#87aec4",
-        "nearest_render": "#96b0a7",
-        "de": 16.95,
+        "nearest_render": "#99b5a8",
+        "de": 19.03,
         "share": 0.1113
       },
       {
         "role": "highlight",
         "target": "#cce2bd",
-        "nearest_render": "#c3d5c2",
-        "de": 9.95,
+        "nearest_render": "#c8d9c7",
+        "de": 10.79,
         "share": 0.0644
       },
       {
         "role": "shadow",
         "target": "#769383",
-        "nearest_render": "#8b9f8c",
-        "de": 6.36,
+        "nearest_render": "#899e8b",
+        "de": 5.9,
         "share": 0.1065
       },
       {
         "role": "haze",
         "target": "#8cac8d",
-        "nearest_render": "#a2b59d",
-        "de": 7.98,
+        "nearest_render": "#9eb095",
+        "de": 6.2,
         "share": 0.3334
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/paper-mario-ttyd/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "175d16d920cf747d45f7ed46fc038984e3cfcad74edeb96f60c2938c6e7f8f62",
-    "elapsed_ms": 1972
+    "sha256": "a8333a0f3a4f34f7700b9bf5a9927f7c8b8355eb82d115278ca1fae98aa9d004",
+    "elapsed_ms": 1265
   },
   "harness": {
     "game": "Paper Mario: The Thousand-Year Door",

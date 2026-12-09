@@ -203,10 +203,15 @@ def measure(render: np.ndarray, target: dict, errors: list | None = None) -> dic
     accent_found = None
     h, w = render.shape[:2]
     hud_pixels = []
+    s_thresh, v_thresh = 0.42, 0.30
+    if accent_target:
+        t_hsv = rgb_to_hsv(hex_to_rgb(accent_target))
+        s_thresh = min(0.42, max(0.15, float(t_hsv[1]) * 0.72))
+        v_thresh = min(0.30, max(0.15, float(t_hsv[2]) * 0.72))
     for x0, y0, x1, y1 in ((0.0, 0.0, 0.26, 0.20), (0.40, 0.84, 0.60, 1.0)):
         crop = render[int(y0 * h) : int(y1 * h), int(x0 * w) : int(x1 * w)].reshape(-1, 3)
         hsv = rgb_to_hsv(crop)
-        mask = (hsv[:, 1] > 0.42) & (hsv[:, 2] > 0.30)
+        mask = (hsv[:, 1] > s_thresh) & (hsv[:, 2] > v_thresh)
         if mask.any():
             hud_pixels.append(crop[mask])
     if accent_target:

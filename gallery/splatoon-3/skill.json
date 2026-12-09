@@ -1,7 +1,7 @@
 {
   "slug": "splatoon-3",
   "game": "Splatoon 3",
-  "generated_at": "2026-12-09T06:46:20+00:00",
+  "generated_at": "2026-12-09T06:53:59+00:00",
   "files": [
     "SKILL.md",
     "assets/material-ramp.png",
@@ -17,6 +17,7 @@
     "prompts/environment.md",
     "prompts/items.md",
     "prompts/prompts.json",
+    "prompts/samples/items_weapon_3d.png",
     "prompts/ui_elements.md",
     "references/SOURCES.md",
     "references/camera.md",
@@ -25,7 +26,9 @@
     "references/ui.md",
     "scripts/harness.html",
     "scripts/harness.js",
-    "scripts/measure.py"
+    "scripts/measure.py",
+    "skill.json",
+    "verification/render.png"
   ],
   "tiers": {
     "skill": "SKILL.md",
@@ -51,13 +54,6 @@
       "scripts/harness.html",
       "scripts/harness.js",
       "scripts/measure.py"
-    ],
-    "prompts": [
-      "prompts/character.md",
-      "prompts/environment.md",
-      "prompts/items.md",
-      "prompts/prompts.json",
-      "prompts/ui_elements.md"
     ]
   }
 }

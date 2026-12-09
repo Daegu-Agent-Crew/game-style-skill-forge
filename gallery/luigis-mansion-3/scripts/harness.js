@@ -143,6 +143,9 @@
   var HAZE = P.haze || ATM.haze_color || '#a4aa94';
   var FOLIAGE = P.foliage || '#aac982';
   var TERRAIN = P.terrain || R.mid || '#86ad8d';
+  var SKY_ANCHOR = R.sky ? mix(SKY, R.sky, 0.55) : SKY;
+  var MID_ANCHOR = R.mid ? mix(TERRAIN, R.mid, 0.55) : TERRAIN;
+  var GND_ANCHOR = R.ground ? mix(FOLIAGE, R.ground, 0.55) : FOLIAGE;
   var SHADOW = P.shadow || '#647970';
   var HIGHLIGHT = P.highlight || '#d9e4c9';
   var ACCENT = UI.accent_hex || P.accent || '#83ad53';
@@ -196,8 +199,8 @@
     var g = ctx.createLinearGradient(0, 0, 0, horizonY);
     // Sky stays cyan-white; the olive haze token belongs to the horizon fog,
     // not to the sky itself, or the whole frame turns sickly green.
-    g.addColorStop(0.0, mix(SKY, WHITE, SKY_LIFT * 0.18));
-    g.addColorStop(0.34, mix(SKY, WHITE, SKY_LIFT * 0.55));
+    g.addColorStop(0.0, mix(SKY_ANCHOR, WHITE, SKY_LIFT * 0.14));
+    g.addColorStop(0.34, mix(SKY_ANCHOR, WHITE, SKY_LIFT * 0.48));
     g.addColorStop(0.60, mix(SKY, WHITE, SKY_LIFT * 0.88));
     g.addColorStop(0.80, mix(SKY, WHITE, SKY_LIFT * 1.14));
     g.addColorStop(1.0, mix(mix(SKY, WHITE, SKY_LIFT * 1.30), HAZE, 0.10));
@@ -313,13 +316,13 @@
   function ground(ctx, horizonY, sunPos) {
     var hgt = H - horizonY;
     var stops = [
-      [0.0, 0.05, mix(TERRAIN, HAZE, 0.58)],
-      [0.05, 0.15, mix(TERRAIN, HAZE, 0.30)],
-      [0.15, 0.30, mix(TERRAIN, FOLIAGE, 0.45)],
-      [0.30, 0.46, mix(FOLIAGE, HIGHLIGHT, 0.26)],
-      [0.46, 0.62, FOLIAGE],
-      [0.62, 0.80, mix(FOLIAGE, SHADOW, GROUND_DROP * 0.62)],
-      [0.80, 1.0, mix(FOLIAGE, SHADOW, GROUND_DROP * 0.92)],
+      [0.0, 0.05, mix(MID_ANCHOR, HAZE, 0.42)],
+      [0.05, 0.15, mix(MID_ANCHOR, HAZE, 0.20)],
+      [0.15, 0.30, mix(MID_ANCHOR, GND_ANCHOR, 0.40)],
+      [0.30, 0.46, mix(GND_ANCHOR, HIGHLIGHT, 0.18)],
+      [0.46, 0.62, GND_ANCHOR],
+      [0.62, 0.80, mix(GND_ANCHOR, SHADOW, GROUND_DROP * 0.50)],
+      [0.80, 1.0, mix(GND_ANCHOR, SHADOW, GROUND_DROP * 0.75)],
     ];
     for (var i = 0; i < stops.length; i++) {
       var t0 = stops[i][0], t1 = stops[i][1], col = stops[i][2];

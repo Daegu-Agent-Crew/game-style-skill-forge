@@ -1,26 +1,26 @@
 {
   "skill": "luigis-mansion-3",
   "game": "Luigi's Mansion 3",
-  "verified_at": "2026-12-09T06:44:44+00:00",
+  "verified_at": "2026-12-09T06:54:10+00:00",
   "passed": false,
-  "score": 59.9,
+  "score": 61.6,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": false,
-      "value": 12.86,
+      "value": 14.13,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
       "ok": false,
-      "value": 21.05,
+      "value": 20.97,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": false,
-      "value": 21.0,
+      "value": 16.99,
       "limit": 13.0
     },
     {
@@ -32,25 +32,25 @@
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 4.89,
+      "value": 4.86,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": false,
-      "value": 0.3216,
+      "value": 0.3224,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
       "ok": true,
-      "value": 0.4825,
+      "value": 0.4271,
       "limit": 0.5
     },
     {
       "name": "contrast_ratio",
       "ok": true,
-      "value": 0.668,
+      "value": 0.665,
       "limit": [
         0.55,
         1.85
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 12.86,
+    "palette_de_mean": 14.13,
     "accent_target": "#337657",
     "accent_render": "#337657",
     "accent_de": 0.0,
-    "palette_de_p90": 21.05,
+    "palette_de_p90": 20.97,
     "region_de": {
-      "sky": 21.0,
-      "mid": 11.06,
-      "ground": 4.89
+      "sky": 16.99,
+      "mid": 10.94,
+      "ground": 4.18
     },
-    "region_de_max": 21.0,
-    "luminance_mean": 36.72,
+    "region_de_max": 16.99,
+    "luminance_mean": 36.69,
     "luminance_target": 31.83,
-    "luminance_diff": 4.89,
-    "saturation_mean": 0.2941,
+    "luminance_diff": 4.86,
+    "saturation_mean": 0.2933,
     "saturation_target": 0.6157,
-    "saturation_diff": 0.3216,
-    "hist_l1": 0.4825,
-    "contrast_ratio": 6.15,
+    "saturation_diff": 0.3224,
+    "hist_l1": 0.4271,
+    "contrast_ratio": 6.12,
     "contrast_target": 9.2,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#3a4733",
-        "share": 0.273
+        "hex": "#4a573d",
+        "share": 0.2289
       },
       {
-        "hex": "#232c23",
-        "share": 0.2093
+        "hex": "#334231",
+        "share": 0.2023
       },
       {
-        "hex": "#4b6246",
-        "share": 0.1346
+        "hex": "#222b22",
+        "share": 0.1769
       },
       {
-        "hex": "#6c5a2e",
-        "share": 0.1098
+        "hex": "#737762",
+        "share": 0.1096
       },
       {
-        "hex": "#757c77",
-        "share": 0.0993
+        "hex": "#676036",
+        "share": 0.1088
       },
       {
         "hex": "#9f935a",
-        "share": 0.0933
+        "share": 0.093
       },
       {
-        "hex": "#959988",
+        "hex": "#959782",
         "share": 0.0806
       }
     ],
     "render_regions": {
-      "sky": "#878b7d",
-      "mid": "#384331",
-      "ground": "#2e3b2d"
+      "sky": "#868870",
+      "mid": "#394331",
+      "ground": "#2f3c2d"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#5b6668",
-        "nearest_render": "#757c77",
-        "de": 10.06,
+        "nearest_render": "#737762",
+        "de": 15.44,
         "share": 0.1831
       },
       {
         "role": "foliage",
         "target": "#2d533e",
-        "nearest_render": "#4b6246",
-        "de": 9.61,
+        "nearest_render": "#4a573d",
+        "de": 10.61,
         "share": 0.3159
       },
       {
         "role": "terrain",
         "target": "#442514",
-        "nearest_render": "#232c23",
-        "de": 23.21,
+        "nearest_render": "#222b22",
+        "de": 23.08,
         "share": 0.14
       },
       {
         "role": "highlight",
         "target": "#aba774",
         "nearest_render": "#9f935a",
-        "de": 8.83,
+        "de": 8.82,
         "share": 0.0216
       },
       {
         "role": "shadow",
         "target": "#171715",
-        "nearest_render": "#232c23",
-        "de": 11.76,
+        "nearest_render": "#222b22",
+        "de": 10.91,
         "share": 0.1705
       },
       {
         "role": "haze",
         "target": "#a99436",
         "nearest_render": "#9f935a",
-        "de": 18.88,
+        "de": 18.86,
         "share": 0.0605
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/luigis-mansion-3/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "38d491655d176de9fe1fc6e5cd7d3b22643650b88375c11310c0e59af78b4e9d",
-    "elapsed_ms": 1912
+    "sha256": "2e4c88e532e534ea213137a817af2a5df300461d52f366687be9461c8f32eaff",
+    "elapsed_ms": 1364
   },
   "harness": {
     "game": "Luigi's Mansion 3",

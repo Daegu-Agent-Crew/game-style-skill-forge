@@ -1,50 +1,50 @@
 {
   "skill": "animal-crossing-nh",
   "game": "Animal Crossing: New Horizons",
-  "verified_at": "2026-12-09T06:43:22+00:00",
+  "verified_at": "2026-12-09T06:53:54+00:00",
   "passed": false,
-  "score": 54.2,
+  "score": 63.9,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": true,
-      "value": 8.23,
+      "value": 8.56,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
-      "ok": true,
-      "value": 12.14,
+      "ok": false,
+      "value": 15.19,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": false,
-      "value": 28.49,
+      "value": 27.31,
       "limit": 13.0
     },
     {
       "name": "accent_de",
-      "ok": false,
-      "value": 99.0,
+      "ok": true,
+      "value": 0.0,
       "limit": 18.0
     },
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 2.55,
+      "value": 3.19,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": false,
-      "value": 0.1352,
+      "value": 0.1224,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
-      "ok": true,
-      "value": 0.4812,
+      "ok": false,
+      "value": 0.5782,
       "limit": 0.5
     },
     {
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 8.23,
+    "palette_de_mean": 8.56,
     "accent_target": "#b9d385",
-    "accent_render": null,
-    "accent_de": 99.0,
-    "palette_de_p90": 12.14,
+    "accent_render": "#b9d385",
+    "accent_de": 0.0,
+    "palette_de_p90": 15.19,
     "region_de": {
-      "sky": 5.85,
-      "mid": 9.11,
-      "ground": 28.49
+      "sky": 5.82,
+      "mid": 4.24,
+      "ground": 27.31
     },
-    "region_de_max": 28.49,
-    "luminance_mean": 72.4,
+    "region_de_max": 27.31,
+    "luminance_mean": 73.04,
     "luminance_target": 69.85,
-    "luminance_diff": 2.55,
-    "saturation_mean": 0.1323,
+    "luminance_diff": 3.19,
+    "saturation_mean": 0.1451,
     "saturation_target": 0.2675,
-    "saturation_diff": 0.1352,
-    "hist_l1": 0.4812,
+    "saturation_diff": 0.1224,
+    "hist_l1": 0.5782,
     "contrast_ratio": 2.19,
     "contrast_target": 2.7,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#8ca08c",
-        "share": 0.2137
+        "hex": "#8a9f8b",
+        "share": 0.1809
       },
       {
-        "hex": "#abb69a",
-        "share": 0.1976
+        "hex": "#99b4a8",
+        "share": 0.1717
       },
       {
-        "hex": "#99b0a5",
-        "share": 0.1839
+        "hex": "#9fb194",
+        "share": 0.1691
       },
       {
-        "hex": "#c6d6c6",
-        "share": 0.1213
+        "hex": "#abc4aa",
+        "share": 0.1339
       },
       {
-        "hex": "#acc1b3",
-        "share": 0.119
+        "hex": "#c6d7c6",
+        "share": 0.1248
       },
       {
-        "hex": "#afc7ac",
-        "share": 0.1071
+        "hex": "#aec5ba",
+        "share": 0.1191
       },
       {
-        "hex": "#93b2b0",
-        "share": 0.0575
+        "hex": "#acbe92",
+        "share": 0.1005
       }
     ],
     "render_regions": {
-      "sky": "#a4baae",
-      "mid": "#96afa4",
-      "ground": "#96a792"
+      "sky": "#a9c1b6",
+      "mid": "#97b19d",
+      "ground": "#96a891"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#809c96",
-        "nearest_render": "#99b0a5",
-        "de": 8.25,
+        "nearest_render": "#8a9f8b",
+        "de": 7.99,
         "share": 0.1561
       },
       {
         "role": "foliage",
         "target": "#b2b496",
-        "nearest_render": "#abb69a",
-        "de": 3.6,
+        "nearest_render": "#9fb194",
+        "de": 6.5,
         "share": 0.134
       },
       {
         "role": "terrain",
         "target": "#87aec4",
-        "nearest_render": "#93b2b0",
-        "de": 13.31,
+        "nearest_render": "#99b4a8",
+        "de": 19.17,
         "share": 0.1113
       },
       {
         "role": "highlight",
         "target": "#cce2bd",
-        "nearest_render": "#afc7ac",
-        "de": 10.96,
+        "nearest_render": "#c6d7c6",
+        "de": 11.2,
         "share": 0.0644
       },
       {
         "role": "shadow",
         "target": "#769383",
-        "nearest_render": "#8ca08c",
-        "de": 6.67,
+        "nearest_render": "#8a9f8b",
+        "de": 6.07,
         "share": 0.1065
       },
       {
         "role": "haze",
         "target": "#8cac8d",
-        "nearest_render": "#8ca08c",
-        "de": 8.35,
+        "nearest_render": "#9fb194",
+        "de": 6.4,
         "share": 0.3334
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/animal-crossing-nh/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "4adced03f9f2413e7d04ae5251f0e21d770c380d2c559d07d279137b7e20822e",
-    "elapsed_ms": 1142
+    "sha256": "3446ad851d12bd6f2b780b2158a656f5f6bcd756291efe6f2115ff78e0d48559",
+    "elapsed_ms": 1301
   },
   "harness": {
     "game": "Animal Crossing: New Horizons",

@@ -1,26 +1,26 @@
 {
   "skill": "pikmin-4",
   "game": "Pikmin 4",
-  "verified_at": "2026-12-09T06:45:28+00:00",
+  "verified_at": "2026-12-09T06:54:06+00:00",
   "passed": false,
-  "score": 68.0,
+  "score": 67.5,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": true,
-      "value": 7.89,
+      "value": 8.16,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
       "ok": true,
-      "value": 13.07,
+      "value": 14.05,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": false,
-      "value": 32.43,
+      "value": 30.66,
       "limit": 13.0
     },
     {
@@ -32,19 +32,19 @@
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 0.57,
+      "value": 0.26,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": false,
-      "value": 0.1287,
+      "value": 0.1162,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
-      "ok": true,
-      "value": 0.3603,
+      "ok": false,
+      "value": 0.5105,
       "limit": 0.5
     },
     {
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 7.89,
+    "palette_de_mean": 8.16,
     "accent_target": "#97c459",
     "accent_render": "#97c459",
     "accent_de": 0.0,
-    "palette_de_p90": 13.07,
+    "palette_de_p90": 14.05,
     "region_de": {
-      "sky": 7.12,
-      "mid": 4.64,
-      "ground": 32.43
+      "sky": 8.24,
+      "mid": 1.83,
+      "ground": 30.66
     },
-    "region_de_max": 32.43,
-    "luminance_mean": 70.64,
+    "region_de_max": 30.66,
+    "luminance_mean": 70.95,
     "luminance_target": 71.21,
-    "luminance_diff": 0.57,
-    "saturation_mean": 0.1701,
+    "luminance_diff": 0.26,
+    "saturation_mean": 0.1826,
     "saturation_target": 0.2988,
-    "saturation_diff": 0.1287,
-    "hist_l1": 0.3603,
+    "saturation_diff": 0.1162,
+    "hist_l1": 0.5105,
     "contrast_ratio": 2.29,
     "contrast_target": 4.1,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#89aa90",
-        "share": 0.2367
+        "hex": "#9cbb90",
+        "share": 0.2319
       },
       {
-        "hex": "#7a9684",
-        "share": 0.1972
+        "hex": "#7b9884",
+        "share": 0.1974
       },
       {
-        "hex": "#9dba9b",
-        "share": 0.1857
+        "hex": "#8cac8d",
+        "share": 0.1855
       },
       {
-        "hex": "#acc2af",
-        "share": 0.1222
+        "hex": "#a4bca4",
+        "share": 0.1141
       },
       {
-        "hex": "#bad1c3",
-        "share": 0.1036
+        "hex": "#b8d0c1",
+        "share": 0.112
       },
       {
-        "hex": "#99b9c8",
-        "share": 0.0792
+        "hex": "#9dbdc6",
+        "share": 0.0853
       },
       {
-        "hex": "#b1cacd",
-        "share": 0.0753
+        "hex": "#b3cccc",
+        "share": 0.0737
       }
     ],
     "render_regions": {
-      "sky": "#abc6ca",
-      "mid": "#8fab92",
-      "ground": "#83a18a"
+      "sky": "#acc7c8",
+      "mid": "#8fac8c",
+      "ground": "#85a389"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#83acc8",
-        "nearest_render": "#99b9c8",
-        "de": 9.2,
+        "nearest_render": "#9dbdc6",
+        "de": 12.27,
         "share": 0.1558
       },
       {
         "role": "foliage",
         "target": "#83ad91",
-        "nearest_render": "#89aa90",
-        "de": 3.59,
+        "nearest_render": "#8cac8d",
+        "de": 3.95,
         "share": 0.1816
       },
       {
         "role": "terrain",
         "target": "#bac4ab",
-        "nearest_render": "#acc2af",
-        "de": 5.68,
+        "nearest_render": "#a4bca4",
+        "de": 6.6,
         "share": 0.1552
       },
       {
         "role": "highlight",
         "target": "#d0e2b4",
-        "nearest_render": "#9dba9b",
-        "de": 16.94,
+        "nearest_render": "#9cbb90",
+        "de": 15.83,
         "share": 0.1513
       },
       {
         "role": "shadow",
         "target": "#71897c",
-        "nearest_render": "#7a9684",
-        "de": 6.0,
+        "nearest_render": "#7b9884",
+        "de": 6.62,
         "share": 0.076
       },
       {
         "role": "haze",
         "target": "#99bcc1",
-        "nearest_render": "#99b9c8",
-        "de": 5.49,
+        "nearest_render": "#9dbdc6",
+        "de": 2.8,
         "share": 0.1263
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/pikmin-4/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "9dad1de115382eac4e1ec242f0c027676544deb1e2e91ac5c57e793aedbeee31",
-    "elapsed_ms": 3382
+    "sha256": "b571982e46b85ddcca7f1d76188f4afafc942ac309725473885ef74165f46230",
+    "elapsed_ms": 1340
   },
   "harness": {
     "game": "Pikmin 4",

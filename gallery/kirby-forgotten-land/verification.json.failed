@@ -1,26 +1,26 @@
 {
   "skill": "kirby-forgotten-land",
   "game": "Kirby and the Forgotten Land",
-  "verified_at": "2026-12-09T06:44:35+00:00",
+  "verified_at": "2026-12-09T06:54:03+00:00",
   "passed": false,
-  "score": 68.1,
+  "score": 65.7,
   "checks": [
     {
       "name": "palette_de_mean",
       "ok": true,
-      "value": 8.27,
+      "value": 8.75,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
-      "ok": true,
-      "value": 14.52,
+      "ok": false,
+      "value": 18.04,
       "limit": 15.0
     },
     {
       "name": "region_de_max",
       "ok": true,
-      "value": 12.72,
+      "value": 10.6,
       "limit": 13.0
     },
     {
@@ -32,19 +32,19 @@
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 0.01,
+      "value": 0.51,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": true,
-      "value": 0.0455,
+      "value": 0.0627,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
       "ok": false,
-      "value": 0.5807,
+      "value": 0.5887,
       "limit": 0.5
     },
     {
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 8.27,
+    "palette_de_mean": 8.75,
     "accent_target": "#bea350",
     "accent_render": "#bea350",
     "accent_de": 0.0,
-    "palette_de_p90": 14.52,
+    "palette_de_p90": 18.04,
     "region_de": {
-      "sky": 3.95,
-      "mid": 12.72,
-      "ground": 7.52
+      "sky": 4.14,
+      "mid": 10.6,
+      "ground": 7.13
     },
-    "region_de_max": 12.72,
-    "luminance_mean": 60.61,
+    "region_de_max": 10.6,
+    "luminance_mean": 61.11,
     "luminance_target": 60.6,
-    "luminance_diff": 0.01,
-    "saturation_mean": 0.2355,
+    "luminance_diff": 0.51,
+    "saturation_mean": 0.2183,
     "saturation_target": 0.281,
-    "saturation_diff": 0.0455,
-    "hist_l1": 0.5807,
+    "saturation_diff": 0.0627,
+    "hist_l1": 0.5887,
     "contrast_ratio": 5.02,
     "contrast_target": 12.01,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#535f47",
-        "share": 0.1995
+        "hex": "#b6c8c1",
+        "share": 0.2589
       },
       {
-        "hex": "#637450",
-        "share": 0.183
+        "hex": "#546148",
+        "share": 0.2041
       },
       {
-        "hex": "#92a868",
-        "share": 0.166
+        "hex": "#768365",
+        "share": 0.1404
       },
       {
-        "hex": "#a8c0be",
-        "share": 0.1458
+        "hex": "#abb884",
+        "share": 0.1264
       },
       {
-        "hex": "#c2d2ca",
-        "share": 0.1187
+        "hex": "#63754f",
+        "share": 0.1159
       },
       {
-        "hex": "#7c8a6a",
-        "share": 0.0961
+        "hex": "#8c9c6f",
+        "share": 0.1057
       },
       {
-        "hex": "#c0caa3",
-        "share": 0.0909
+        "hex": "#c8d0b4",
+        "share": 0.0486
       }
     ],
     "render_regions": {
-      "sky": "#aec4c0",
-      "mid": "#788b5b",
-      "ground": "#5f6d50"
+      "sky": "#b2c5be",
+      "mid": "#7c8b63",
+      "ground": "#606e51"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#95b3b7",
-        "nearest_render": "#a8c0be",
-        "de": 6.21,
+        "nearest_render": "#b6c8c1",
+        "de": 10.89,
         "share": 0.2318
       },
       {
         "role": "foliage",
         "target": "#556748",
-        "nearest_render": "#535f47",
-        "de": 5.33,
+        "nearest_render": "#546148",
+        "de": 5.02,
         "share": 0.2211
       },
       {
         "role": "terrain",
         "target": "#91b553",
-        "nearest_render": "#92a868",
-        "de": 18.1,
+        "nearest_render": "#abb884",
+        "de": 25.19,
         "share": 0.0887
       },
       {
         "role": "highlight",
         "target": "#dee5c5",
-        "nearest_render": "#c0caa3",
-        "de": 10.93,
+        "nearest_render": "#c8d0b4",
+        "de": 7.77,
         "share": 0.1455
       },
       {
         "role": "shadow",
         "target": "#4c5543",
-        "nearest_render": "#535f47",
-        "de": 5.37,
+        "nearest_render": "#546148",
+        "de": 5.82,
         "share": 0.0691
       },
       {
         "role": "haze",
         "target": "#b4b887",
-        "nearest_render": "#c0caa3",
-        "de": 8.67,
+        "nearest_render": "#abb884",
+        "de": 4.05,
         "share": 0.1672
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/kirby-forgotten-land/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "0de3d1271ceb00514a29c3bc33f1d053e4cd286a8baf2e8c802f152c835f5462",
-    "elapsed_ms": 1942
+    "sha256": "717a0840ae1753b40813b24c303767bd03f8be22e3f45caa6f572876d6f80188",
+    "elapsed_ms": 1375
   },
   "harness": {
     "game": "Kirby and the Forgotten Land",

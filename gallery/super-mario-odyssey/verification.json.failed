@@ -1,20 +1,20 @@
 {
   "skill": "super-mario-odyssey",
   "game": "Super Mario Odyssey",
-  "verified_at": "2026-12-09T06:44:27+00:00",
+  "verified_at": "2026-12-09T06:53:56+00:00",
   "passed": false,
   "score": 56.2,
   "checks": [
     {
       "name": "palette_de_mean",
-      "ok": false,
-      "value": 10.36,
+      "ok": true,
+      "value": 9.45,
       "limit": 10.0
     },
     {
       "name": "palette_de_p90",
-      "ok": false,
-      "value": 15.29,
+      "ok": true,
+      "value": 14.32,
       "limit": 15.0
     },
     {
@@ -26,31 +26,31 @@
     {
       "name": "accent_de",
       "ok": true,
-      "value": 7.840000152587891,
+      "value": 12.420000076293945,
       "limit": 18.0
     },
     {
       "name": "luminance_diff",
       "ok": true,
-      "value": 3.74,
+      "value": 2.85,
       "limit": 8.0
     },
     {
       "name": "saturation_diff",
       "ok": false,
-      "value": 0.089,
+      "value": 0.0888,
       "limit": 0.07
     },
     {
       "name": "hist_l1",
       "ok": false,
-      "value": 0.5642,
+      "value": 0.5806,
       "limit": 0.5
     },
     {
       "name": "contrast_ratio",
       "ok": false,
-      "value": 0.533,
+      "value": 0.53,
       "limit": [
         0.55,
         1.85
@@ -76,103 +76,103 @@
     "max_errors": 0
   },
   "metrics": {
-    "palette_de_mean": 10.36,
+    "palette_de_mean": 9.45,
     "accent_target": "#5e8642",
-    "accent_render": "#6e9a50",
-    "accent_de": 7.840000152587891,
-    "palette_de_p90": 15.29,
+    "accent_render": "#79a75d",
+    "accent_de": 12.420000076293945,
+    "palette_de_p90": 14.32,
     "region_de": {
-      "sky": 7.54,
-      "mid": 9.48,
+      "sky": 5.41,
+      "mid": 6.71,
       "ground": 19.59
     },
     "region_de_max": 19.59,
-    "luminance_mean": 76.25,
+    "luminance_mean": 75.36,
     "luminance_target": 72.51,
-    "luminance_diff": 3.74,
-    "saturation_mean": 0.2488,
+    "luminance_diff": 2.85,
+    "saturation_mean": 0.249,
     "saturation_target": 0.3378,
-    "saturation_diff": 0.089,
-    "hist_l1": 0.5642,
-    "contrast_ratio": 3.54,
+    "saturation_diff": 0.0888,
+    "hist_l1": 0.5806,
+    "contrast_ratio": 3.52,
     "contrast_target": 6.64,
     "errors": 0,
     "render_palette": [
       {
-        "hex": "#d1e9e4",
-        "share": 0.2602
+        "hex": "#c0dedd",
+        "share": 0.2274
       },
       {
-        "hex": "#9dc67a",
-        "share": 0.1651
+        "hex": "#d3eae6",
+        "share": 0.1779
       },
       {
-        "hex": "#beddda",
-        "share": 0.1456
+        "hex": "#75a065",
+        "share": 0.1341
       },
       {
-        "hex": "#739e67",
-        "share": 0.1212
+        "hex": "#97bf7e",
+        "share": 0.126
       },
       {
-        "hex": "#a2c9a6",
-        "share": 0.1043
+        "hex": "#8ab766",
+        "share": 0.1219
       },
       {
-        "hex": "#84b068",
-        "share": 0.1021
+        "hex": "#618b64",
+        "share": 0.1092
       },
       {
-        "hex": "#608a65",
-        "share": 0.1015
+        "hex": "#9cc1a0",
+        "share": 0.1035
       }
     ],
     "render_regions": {
-      "sky": "#cae6e0",
-      "mid": "#93bc8b",
+      "sky": "#c7e3e1",
+      "mid": "#8db588",
       "ground": "#78a26a"
     },
     "palette_detail": [
       {
         "role": "sky",
         "target": "#bfe3dd",
-        "nearest_render": "#beddda",
-        "de": 3.1,
+        "nearest_render": "#c0dedd",
+        "de": 3.69,
         "share": 0.217
       },
       {
         "role": "foliage",
         "target": "#8cbe55",
-        "nearest_render": "#9dc67a",
-        "de": 15.44,
+        "nearest_render": "#8ab766",
+        "de": 12.15,
         "share": 0.2493
       },
       {
         "role": "terrain",
         "target": "#a5cf8e",
-        "nearest_render": "#9dc67a",
-        "de": 6.9,
+        "nearest_render": "#97bf7e",
+        "de": 5.83,
         "share": 0.1258
       },
       {
         "role": "highlight",
         "target": "#e3f3ea",
-        "nearest_render": "#d1e9e4",
-        "de": 5.21,
+        "nearest_render": "#d3eae6",
+        "de": 4.88,
         "share": 0.0601
       },
       {
         "role": "shadow",
         "target": "#4e7765",
-        "nearest_render": "#608a65",
-        "de": 12.87,
+        "nearest_render": "#618b64",
+        "de": 13.8,
         "share": 0.0763
       },
       {
         "role": "haze",
         "target": "#94c4d6",
-        "nearest_render": "#beddda",
-        "de": 15.14,
+        "nearest_render": "#c0dedd",
+        "de": 14.85,
         "share": 0.181
       }
     ]
@@ -181,8 +181,8 @@
     "path": "/tmp/game-style-skill-forge/gallery/super-mario-odyssey/verification/render.png",
     "width": 1280,
     "height": 720,
-    "sha256": "53b975267f7d96a0f5b2487a8111a1fde75027d0cc0a6369bdea1181415d6e78",
-    "elapsed_ms": 1484
+    "sha256": "f3cb516f6eb1edff300c210b99da071b8c58e8f296fa62c0092294046194d7f2",
+    "elapsed_ms": 1362
   },
   "harness": {
     "game": "Super Mario Odyssey",
