@@ -1,0 +1,106 @@
+{
+  "style": "animal-crossing-nh",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_caramel_deer",
+      "role": "villager",
+      "file": "01_caramel_deer.png",
+      "raw_bbox": [
+        405,
+        632
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_mint_bunny",
+      "role": "villager",
+      "file": "02_mint_bunny.png",
+      "raw_bbox": [
+        445,
+        580
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_shiba_pup",
+      "role": "villager",
+      "file": "03_shiba_pup.png",
+      "raw_bbox": [
+        394,
+        621
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_calico_barista",
+      "role": "npc",
+      "file": "04_calico_barista.png",
+      "raw_bbox": [
+        400,
+        608
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_sleepy_koala",
+      "role": "villager",
+      "file": "05_sleepy_koala.png",
+      "raw_bbox": [
+        462,
+        585
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_fox_courier",
+      "role": "npc",
+      "file": "06_fox_courier.png",
+      "raw_bbox": [
+        453,
+        628
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_sunny_duckling",
+      "role": "villager",
+      "file": "07_sunny_duckling.png",
+      "raw_bbox": [
+        414,
+        586
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_lavender_baker",
+      "role": "npc",
+      "file": "08_lavender_baker.png",
+      "raw_bbox": [
+        445,
+        628
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_bear_carpenter",
+      "role": "npc",
+      "file": "09_bear_carpenter.png",
+      "raw_bbox": [
+        359,
+        621
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_owl_astronomer",
+      "role": "npc",
+      "file": "10_owl_astronomer.png",
+      "raw_bbox": [
+        359,
+        524
+      ]
+    }
+  ]
+}

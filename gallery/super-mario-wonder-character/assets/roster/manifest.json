@@ -1,0 +1,106 @@
+{
+  "style": "super-mario-wonder",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_sprout_runner",
+      "role": "hero",
+      "file": "01_sprout_runner.png",
+      "raw_bbox": [
+        313,
+        620
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_petal_jumper",
+      "role": "hero",
+      "file": "02_petal_jumper.png",
+      "raw_bbox": [
+        416,
+        622
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_acorn_tinker",
+      "role": "npc",
+      "file": "03_acorn_tinker.png",
+      "raw_bbox": [
+        452,
+        594
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_cloud_piper",
+      "role": "companion",
+      "file": "04_cloud_piper.png",
+      "raw_bbox": [
+        392,
+        461
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_berry_merchant",
+      "role": "npc",
+      "file": "05_berry_merchant.png",
+      "raw_bbox": [
+        466,
+        533
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_stomp_shroom",
+      "role": "enemy",
+      "file": "06_stomp_shroom.png",
+      "raw_bbox": [
+        401,
+        418
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_shell_roller",
+      "role": "enemy",
+      "file": "07_shell_roller.png",
+      "raw_bbox": [
+        447,
+        339
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_puff_hopper",
+      "role": "enemy",
+      "file": "08_puff_hopper.png",
+      "raw_bbox": [
+        426,
+        343
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_clockwork_chomper",
+      "role": "enemy",
+      "file": "09_clockwork_chomper.png",
+      "raw_bbox": [
+        418,
+        481
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_king_bramble",
+      "role": "boss",
+      "file": "10_king_bramble.png",
+      "raw_bbox": [
+        566,
+        576
+      ]
+    }
+  ]
+}

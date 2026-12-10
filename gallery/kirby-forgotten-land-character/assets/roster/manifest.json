@@ -1,0 +1,106 @@
+{
+  "style": "kirby-forgotten-land",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_pink_puff",
+      "role": "hero",
+      "file": "01_pink_puff.png",
+      "raw_bbox": [
+        413,
+        363
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_star_mage",
+      "role": "ally",
+      "file": "02_star_mage.png",
+      "raw_bbox": [
+        480,
+        496
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_bandanna_spear",
+      "role": "ally",
+      "file": "03_bandanna_spear.png",
+      "raw_bbox": [
+        488,
+        427
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_mint_chinchilla",
+      "role": "companion",
+      "file": "04_mint_chinchilla.png",
+      "raw_bbox": [
+        420,
+        466
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_sleepy_puff",
+      "role": "ally",
+      "file": "05_sleepy_puff.png",
+      "raw_bbox": [
+        423,
+        424
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_goggle_minion",
+      "role": "enemy",
+      "file": "06_goggle_minion.png",
+      "raw_bbox": [
+        428,
+        431
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_berry_slime",
+      "role": "enemy",
+      "file": "07_berry_slime.png",
+      "raw_bbox": [
+        380,
+        405
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_moss_golem",
+      "role": "enemy",
+      "file": "08_moss_golem.png",
+      "raw_bbox": [
+        453,
+        385
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_night_bat",
+      "role": "enemy",
+      "file": "09_night_bat.png",
+      "raw_bbox": [
+        510,
+        373
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_lion_king",
+      "role": "boss",
+      "file": "10_lion_king.png",
+      "raw_bbox": [
+        462,
+        568
+      ]
+    }
+  ]
+}

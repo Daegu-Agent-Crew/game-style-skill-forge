@@ -1,0 +1,106 @@
+{
+  "style": "pikmin-4",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_bubble_explorer",
+      "role": "hero",
+      "file": "01_bubble_explorer.png",
+      "raw_bbox": [
+        331,
+        648
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_teal_captain",
+      "role": "hero",
+      "file": "02_teal_captain.png",
+      "raw_bbox": [
+        333,
+        601
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_red_dew_sprite",
+      "role": "companion",
+      "file": "03_red_dew_sprite.png",
+      "raw_bbox": [
+        333,
+        573
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_blue_daisy_sprite",
+      "role": "companion",
+      "file": "04_blue_daisy_sprite.png",
+      "raw_bbox": [
+        334,
+        502
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_rescue_pup",
+      "role": "companion",
+      "file": "05_rescue_pup.png",
+      "raw_bbox": [
+        379,
+        580
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_spotted_frogbug",
+      "role": "enemy",
+      "file": "06_spotted_frogbug.png",
+      "raw_bbox": [
+        409,
+        364
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_crystal_scarab",
+      "role": "enemy",
+      "file": "07_crystal_scarab.png",
+      "raw_bbox": [
+        490,
+        370
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_moss_caterpillar",
+      "role": "enemy",
+      "file": "08_moss_caterpillar.png",
+      "raw_bbox": [
+        432,
+        365
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_iridescent_dragonfly",
+      "role": "enemy",
+      "file": "09_iridescent_dragonfly.png",
+      "raw_bbox": [
+        443,
+        418
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_pebble_crab_boss",
+      "role": "boss",
+      "file": "10_pebble_crab_boss.png",
+      "raw_bbox": [
+        490,
+        397
+      ]
+    }
+  ]
+}

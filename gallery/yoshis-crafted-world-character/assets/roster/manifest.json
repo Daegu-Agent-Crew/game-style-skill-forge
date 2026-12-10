@@ -1,0 +1,106 @@
+{
+  "style": "yoshis-crafted-world",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_knit_dino",
+      "role": "hero",
+      "file": "01_knit_dino.png",
+      "raw_bbox": [
+        440,
+        618
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_yarn_bunny",
+      "role": "ally",
+      "file": "02_yarn_bunny.png",
+      "raw_bbox": [
+        381,
+        662
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_patchwork_pup",
+      "role": "ally",
+      "file": "03_patchwork_pup.png",
+      "raw_bbox": [
+        445,
+        588
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_wool_duckling",
+      "role": "ally",
+      "file": "04_wool_duckling.png",
+      "raw_bbox": [
+        390,
+        604
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_felt_hedgehog",
+      "role": "ally",
+      "file": "05_felt_hedgehog.png",
+      "raw_bbox": [
+        446,
+        594
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_windup_soldier",
+      "role": "enemy",
+      "file": "06_windup_soldier.png",
+      "raw_bbox": [
+        384,
+        639
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_knit_bumblebee",
+      "role": "enemy",
+      "file": "07_knit_bumblebee.png",
+      "raw_bbox": [
+        458,
+        484
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_cardboard_fox",
+      "role": "enemy",
+      "file": "08_cardboard_fox.png",
+      "raw_bbox": [
+        493,
+        567
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_denim_ghost",
+      "role": "enemy",
+      "file": "09_denim_ghost.png",
+      "raw_bbox": [
+        444,
+        524
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_patchwork_dragon",
+      "role": "boss",
+      "file": "10_patchwork_dragon.png",
+      "raw_bbox": [
+        530,
+        671
+      ]
+    }
+  ]
+}

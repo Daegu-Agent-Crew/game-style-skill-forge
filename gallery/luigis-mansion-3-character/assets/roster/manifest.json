@@ -1,0 +1,106 @@
+{
+  "style": "luigis-mansion-3",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_green_hunter",
+      "role": "hero",
+      "file": "01_green_hunter.png",
+      "raw_bbox": [
+        516,
+        637
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_lime_goo_clone",
+      "role": "ally",
+      "file": "02_lime_goo_clone.png",
+      "raw_bbox": [
+        378,
+        599
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_red_bellhop",
+      "role": "ally",
+      "file": "03_red_bellhop.png",
+      "raw_bbox": [
+        264,
+        609
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_spiral_prof",
+      "role": "npc",
+      "file": "04_spiral_prof.png",
+      "raw_bbox": [
+        489,
+        605
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_ghost_pup",
+      "role": "companion",
+      "file": "05_ghost_pup.png",
+      "raw_bbox": [
+        405,
+        372
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_cyan_bellhop_ghost",
+      "role": "enemy",
+      "file": "06_cyan_bellhop_ghost.png",
+      "raw_bbox": [
+        608,
+        610
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_purple_chef_ghost",
+      "role": "enemy",
+      "file": "07_purple_chef_ghost.png",
+      "raw_bbox": [
+        393,
+        600
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_opera_phantom",
+      "role": "boss",
+      "file": "08_opera_phantom.png",
+      "raw_bbox": [
+        549,
+        658
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_knight_ghost",
+      "role": "enemy",
+      "file": "09_knight_ghost.png",
+      "raw_bbox": [
+        473,
+        662
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_violet_phantom_king",
+      "role": "boss",
+      "file": "10_violet_phantom_king.png",
+      "raw_bbox": [
+        536,
+        662
+      ]
+    }
+  ]
+}

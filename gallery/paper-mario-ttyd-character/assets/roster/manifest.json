@@ -1,0 +1,106 @@
+{
+  "style": "paper-mario-ttyd",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_mallet_hero",
+      "role": "hero",
+      "file": "01_mallet_hero.png",
+      "raw_bbox": [
+        472,
+        594
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_scholar_explorer",
+      "role": "ally",
+      "file": "02_scholar_explorer.png",
+      "raw_bbox": [
+        434,
+        598
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_origami_butterfly",
+      "role": "companion",
+      "file": "03_origami_butterfly.png",
+      "raw_bbox": [
+        438,
+        402
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_cardboard_knight",
+      "role": "ally",
+      "file": "04_cardboard_knight.png",
+      "raw_bbox": [
+        466,
+        630
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_star_wizard",
+      "role": "ally",
+      "file": "05_star_wizard.png",
+      "raw_bbox": [
+        459,
+        637
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_chestnut_minion",
+      "role": "enemy",
+      "file": "06_chestnut_minion.png",
+      "raw_bbox": [
+        419,
+        423
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_crane_warrior",
+      "role": "enemy",
+      "file": "07_crane_warrior.png",
+      "raw_bbox": [
+        557,
+        606
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_cardboard_golem",
+      "role": "enemy",
+      "file": "08_cardboard_golem.png",
+      "raw_bbox": [
+        532,
+        554
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_shadow_imp",
+      "role": "enemy",
+      "file": "09_shadow_imp.png",
+      "raw_bbox": [
+        355,
+        508
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_origami_dragon_king",
+      "role": "boss",
+      "file": "10_origami_dragon_king.png",
+      "raw_bbox": [
+        631,
+        682
+      ]
+    }
+  ]
+}

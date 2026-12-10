@@ -1,0 +1,106 @@
+{
+  "style": "super-mario-odyssey",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_fedora_explorer",
+      "role": "hero",
+      "file": "01_fedora_explorer.png",
+      "raw_bbox": [
+        384,
+        639
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_desert_nomad",
+      "role": "ally",
+      "file": "02_desert_nomad.png",
+      "raw_bbox": [
+        408,
+        644
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_tophat_spirit",
+      "role": "companion",
+      "file": "03_tophat_spirit.png",
+      "raw_bbox": [
+        433,
+        440
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_chef_traveler",
+      "role": "npc",
+      "file": "04_chef_traveler.png",
+      "raw_bbox": [
+        473,
+        671
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_cyber_courier",
+      "role": "ally",
+      "file": "05_cyber_courier.png",
+      "raw_bbox": [
+        296,
+        648
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_tuxedo_rabbit",
+      "role": "enemy",
+      "file": "06_tuxedo_rabbit.png",
+      "raw_bbox": [
+        388,
+        651
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_cactus_sentinel",
+      "role": "enemy",
+      "file": "07_cactus_sentinel.png",
+      "raw_bbox": [
+        471,
+        654
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_ice_knight",
+      "role": "enemy",
+      "file": "08_ice_knight.png",
+      "raw_bbox": [
+        529,
+        665
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_lava_smith",
+      "role": "enemy",
+      "file": "09_lava_smith.png",
+      "raw_bbox": [
+        519,
+        589
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_dragon_samurai",
+      "role": "boss",
+      "file": "10_dragon_samurai.png",
+      "raw_bbox": [
+        494,
+        695
+      ]
+    }
+  ]
+}

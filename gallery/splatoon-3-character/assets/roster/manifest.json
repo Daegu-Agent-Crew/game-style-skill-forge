@@ -1,0 +1,106 @@
+{
+  "style": "splatoon-3",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_lime_skater",
+      "role": "hero",
+      "file": "01_lime_skater.png",
+      "raw_bbox": [
+        413,
+        664
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_cyan_tanker",
+      "role": "hero",
+      "file": "02_cyan_tanker.png",
+      "raw_bbox": [
+        443,
+        658
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_pink_roller",
+      "role": "hero",
+      "file": "03_pink_roller.png",
+      "raw_bbox": [
+        426,
+        667
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_orange_dj_scout",
+      "role": "hero",
+      "file": "04_orange_dj_scout.png",
+      "raw_bbox": [
+        453,
+        662
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_yellow_marksman",
+      "role": "hero",
+      "file": "05_yellow_marksman.png",
+      "raw_bbox": [
+        384,
+        664
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_purple_rival",
+      "role": "rival",
+      "file": "06_purple_rival.png",
+      "raw_bbox": [
+        430,
+        695
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_crab_drone",
+      "role": "enemy",
+      "file": "07_crab_drone.png",
+      "raw_bbox": [
+        523,
+        559
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_neon_jelly",
+      "role": "mascot",
+      "file": "08_neon_jelly.png",
+      "raw_bbox": [
+        510,
+        514
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_teal_punk",
+      "role": "rival",
+      "file": "09_teal_punk.png",
+      "raw_bbox": [
+        382,
+        693
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_drum_mech_boss",
+      "role": "boss",
+      "file": "10_drum_mech_boss.png",
+      "raw_bbox": [
+        610,
+        639
+      ]
+    }
+  ]
+}

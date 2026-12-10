@@ -1,0 +1,106 @@
+{
+  "style": "mario-kart-8-deluxe",
+  "cell_size": 256,
+  "characters": [
+    {
+      "id": 1,
+      "slug": "01_red_ace_driver",
+      "role": "racer",
+      "file": "01_red_ace_driver.png",
+      "raw_bbox": [
+        438,
+        676
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "02_teal_speedster",
+      "role": "racer",
+      "file": "02_teal_speedster.png",
+      "raw_bbox": [
+        303,
+        675
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "03_bear_mechanic",
+      "role": "npc",
+      "file": "03_bear_mechanic.png",
+      "raw_bbox": [
+        404,
+        582
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "04_fox_drifter",
+      "role": "racer",
+      "file": "04_fox_drifter.png",
+      "raw_bbox": [
+        385,
+        686
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "05_pit_bot",
+      "role": "npc",
+      "file": "05_pit_bot.png",
+      "raw_bbox": [
+        471,
+        622
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "06_purple_rival_racer",
+      "role": "rival",
+      "file": "06_purple_rival_racer.png",
+      "raw_bbox": [
+        374,
+        692
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "07_cloud_referee",
+      "role": "npc",
+      "file": "07_cloud_referee.png",
+      "raw_bbox": [
+        514,
+        456
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "08_bomb_mascot",
+      "role": "hazard",
+      "file": "08_bomb_mascot.png",
+      "raw_bbox": [
+        504,
+        599
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "09_shell_racer",
+      "role": "rival",
+      "file": "09_shell_racer.png",
+      "raw_bbox": [
+        417,
+        588
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "10_gold_champion",
+      "role": "boss",
+      "file": "10_gold_champion.png",
+      "raw_bbox": [
+        496,
+        666
+      ]
+    }
+  ]
+}
